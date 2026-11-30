@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-29T17:09:16+08:00",
+  "updated": "2026-11-30T17:10:55+08:00",
   "categories": [
     "政治",
     "財經",
@@ -9,6 +9,86 @@
     "安全"
   ],
   "items": [
+    {
+      "status": "快訊・初步資訊",
+      "first_published": "2026-11-30T17:15:00+08:00",
+      "published": "2026-11-30T17:15:00+08:00",
+      "updated": null,
+      "tab": "tw",
+      "id": "tw-mohw-december-measures-1201",
+      "category": "健康醫療",
+      "title": "衛福部12月新制：健康幣滿1000幣12月1日起可兌換　健保新增擴大11項藥品給付",
+      "summary": "衛福部11月30日公布12月起的新制。據中央社報導，10月1日上路的健康幣，18歲以上民眾完成打疫苗、做篩檢等指定健康行為可累積，滿1000幣自12月1日起可到合作通路換健康商品，國健署表示細節12月1日記者會說明。健保部分，健保署表示12月起新增或擴大給付癌症藥物5項、非癌症藥物6項，並取消C型肝炎全口服新藥再次治療的次數限制。衛福部新聞稿另指出，12月1日起放寬乾癬、克隆氏症、類風濕性關節炎、僵直性脊椎炎等共7種自體免疫疾病的藥品給付條件。",
+      "who": "累積健康幣的18歲以上民眾；卵巢癌、乳癌、C型肝炎與7種自體免疫疾病等病人。",
+      "what": "滿1000健康幣可換健康商品；健保署表示共11項藥品新增或擴大給付，C型肝炎口服新藥重新治療不再限次數。",
+      "when": "2026年12月1日起（健康幣兌換細節由國健署12月1日說明）。",
+      "valid_until": "2026-12-01",
+      "evergreen": true,
+      "related": [
+        {
+          "id": "tw-ltc-login-card-1201"
+        }
+      ],
+      "sources": [
+        {
+          "name": "中央社",
+          "title": "衛福部12月新制　健康幣兌換、取消C肝新藥再治療限制",
+          "url": "https://www.cna.com.tw/news/ahel/202611300056.aspx"
+        },
+        {
+          "name": "衛生福利部",
+          "title": "健保放寬自體免疫疾病等多項藥品規定 再提升治療可近性",
+          "url": "https://www.mohw.gov.tw/cp-16-88633-1.html"
+        }
+      ]
+    },
+    {
+      "status": "快訊・初步資訊",
+      "first_published": "2026-11-30T17:15:00+08:00",
+      "published": "2026-11-30T17:15:00+08:00",
+      "updated": null,
+      "tab": "tw",
+      "id": "tw-yuanshan-interchange-ramp-closure-1205",
+      "category": "生活",
+      "title": "國道1號圓山交流道改善工程12月5日開工　濱江街往建國高架入口匝道封閉約2年半",
+      "summary": "台北市交通局11月30日表示，高速公路局為紓解國道1號圓山交流道往建國高架出口的壅塞，將於2026年12月5日到2029年4月26日施工，這段期間濱江街往建國北路高架的入口匝道封閉。交通局建議改道：可續行松江路、左轉民權東路再右轉建國北路上高架；大直往市區可經大直橋改走復興北路地下道；國道北上要往松江路的車輛建議改從建國高架出口下。交通局預估士林、北投往市區的車輛受影響最大，問題可撥高公局1968。",
+      "who": "平常從濱江街上建國高架的駕駛，特別是士林、北投往市區的車輛（據台北市交通局）。",
+      "what": "濱江街往建國北路高架入口匝道封閉，需依改道建議行駛。",
+      "when": "2026年12月5日至2029年4月26日。",
+      "sources": [
+        {
+          "name": "中央社",
+          "title": "因應國1圓山交流道改善工程 濱江街往建高匝道將封2年半",
+          "url": "https://www.cna.com.tw/news/aloc/202611300117.aspx"
+        }
+      ]
+    },
+    {
+      "status": "快訊・初步資訊",
+      "first_published": "2026-11-30T17:15:00+08:00",
+      "published": "2026-11-30T17:15:00+08:00",
+      "updated": null,
+      "tab": "tw",
+      "id": "tw-kaohsiung-gangshan-social-housing-1230",
+      "category": "生活",
+      "title": "高雄岡山大鵬九村社宅北基地318戶招租　12月30日至2027年1月28日受理",
+      "summary": "高雄市都發局11月30日公告，岡山大鵬九村社會住宅北基地釋出318戶，2026年12月30日上午8時到2027年1月28日下午5時30分受理申請，可線上、臨櫃或掛號郵寄，預計5月下旬陸續入住、6月1日起租。房型有套房192戶、一房63戶、二房42戶、三房21戶，租金分四級並含管理費，第一級（低收、中低收入戶）套房每月4950元。其中126戶保留給新婚2年內或育有未成年子女的婚育家庭，警消與原住民各保留16戶；南基地另行公告。",
+      "who": "想申請高雄岡山社宅的民眾，含婚育家庭、低收與中低收入戶。",
+      "what": "北基地開放318戶申請，低收與中低收入戶適用的第一級租金，套房每月4950元（據高雄市都發局）。",
+      "when": "2026年12月30日至2027年1月28日受理；預計2027年6月1日起租。",
+      "related": [
+        {
+          "id": "tw-kaohsiung-yawan-social-housing-1218"
+        }
+      ],
+      "sources": [
+        {
+          "name": "中央社",
+          "title": "高雄岡山社宅318戶招租　套房最低4950元起",
+          "url": "https://www.cna.com.tw/news/aloc/202611300080.aspx"
+        }
+      ]
+    },
     {
       "status": "快訊・初步資訊",
       "first_published": "2026-11-29T17:10:00+08:00",
@@ -122,69 +202,6 @@
           "name": "Times of India Business",
           "title": "US shuts United Fidelity Bank, marks biggest lender failure in over 2 years",
           "url": "https://timesofindia.indiatimes.com/business/international-business/us-shuts-united-fidelity-bank-marks-biggest-lender-failure-in-over-2-years/articleshow/136244271.cms"
-        }
-      ]
-    },
-    {
-      "id": "tw-election-return-extra-trains-1129",
-      "tab": "tw",
-      "category": "生活",
-      "status": "快訊・初步資訊",
-      "title": "選後返程疏運　高鐵11月29日再加開8班全車自由座、台鐵加開彰化往七堵區間快",
-      "summary": "據中央社報導，台灣高鐵11月28日表示，11月29日再加開8班全車自由座列車（商務車廂除外），南下3班、北上5班，其中南港與台中間往返各2班，另有1班北上8826次由台南站發車。高鐵統計，選舉疏運期間總計加開79班，29日北上列車超過100班，呼籲自由座旅客分流。台鐵公司同日表示，29日加開區間快6402次，下午2時45分由彰化出發，傍晚6時12分到台北，晚間6時49分抵七堵，時刻可在台鐵官網與「台鐵e訂通」App查詢。",
-      "who": "11月29日搭高鐵自由座或台鐵西部幹線北上的旅客。",
-      "what": "高鐵加開8班全車自由座（南下3、北上5）；台鐵加開區間快6402次彰化→七堵（據中央社引述兩家公司）。",
-      "when": "2026年11月29日。",
-      "first_published": "2026-11-28T17:15:00+08:00",
-      "published": "2026-11-28T17:15:00+08:00",
-      "updated": null,
-      "valid_until": "2026-11-29",
-      "sources": [
-        {
-          "name": "中央社",
-          "title": "高鐵加強疏運返鄉投票人潮　29日加開8班全車自由座",
-          "url": "https://www.cna.com.tw/news/ahel/202611280081.aspx"
-        },
-        {
-          "name": "中央社",
-          "title": "選後返工免擠車 台鐵29日下午再加開一列次區間快助疏運",
-          "url": "https://www.cna.com.tw/news/ahel/202611280073.aspx"
-        }
-      ],
-      "related": [
-        {
-          "id": "tw-thsr-free-seat-gate-control-1127"
-        }
-      ]
-    },
-    {
-      "id": "intl-norse-atlantic-bankruptcy-1127",
-      "tab": "intl",
-      "category": "生活",
-      "status": "快訊・初步資訊",
-      "title": "挪威Norse Atlantic航空11月27日聲請破產　取消所有後續航班",
-      "summary": "據英國衛報與中央社引述法新社報導，挪威低成本長程航空Norse Atlantic 11月27日向奧斯陸證券交易所提交文件，表示董事會決定聲請破產，所有後續航班取消、停止售票，英國子公司的航班也一併取消。公司在官網請旅客不要前往機場，並改向旅行社、訂票平台、保險公司或信用卡公司聯繫，客服電話、電子郵件與社群管道已停止服務。中央社報導，該公司稱12架波音787的租賃合約已被通知終止。兩家媒體均報導，燃油價格上漲是財務惡化原因之一。",
-      "who": "已訂Norse Atlantic（含英國子公司）航班的旅客與該公司員工。",
-      "what": "聲請破產；取消所有後續航班並停止售票；客服停止（據衛報）。",
-      "when": "2026年11月27日宣布。",
-      "first_published": "2026-11-28T17:15:00+08:00",
-      "published": "2026-11-28T17:15:00+08:00",
-      "updated": null,
-      "sources": [
-        {
-          "name": "The Guardian",
-          "title": "Norse Atlantic Airways files for bankruptcy and cancels all future flights",
-          "url": "https://www.theguardian.com/business/2026/nov/27/norse-atlantic-airways-files-for-bankruptcy-cancels-all-future-flights"
-        },
-        {
-          "name": "中央社",
-          "title": "不堪燃料價格大漲再倒1家　挪威北歐大西洋航空聲請破產",
-          "url": "https://www.cna.com.tw/news/aopl/202611270285.aspx"
-        }
-      ],
-      "related": [
-        {
-          "id": "intl-norse-atlantic-suspend-1126"
         }
       ]
     }
