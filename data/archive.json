@@ -1,6 +1,132 @@
 {
-  "updated": "2026-11-30T17:10:35+08:00",
+  "updated": "2026-12-01T17:09:47+08:00",
   "items": [
+    {
+      "status": "快訊・初步資訊",
+      "first_published": "2026-11-29T17:10:00+08:00",
+      "published": "2026-11-29T17:10:00+08:00",
+      "updated": null,
+      "id": "tw-cpc-oil-1130",
+      "tab": "tw",
+      "category": "財經",
+      "title": "中油：11月30日至12月6日汽柴油價格不調整　92無鉛每公升31.2元",
+      "summary": "據經濟部與中央社，台灣中油表示，11月30日零時起到12月6日晚上12時，汽油與柴油售價都不調整。這一週參考零售價為92無鉛每公升31.2元、95無鉛32.7元、98無鉛34.7元、超級柴油29.9元。中油說明，政府擴大減徵貨物稅（汽油吸收3.7元、柴油2.1元），中油另再吸收汽油1.8元、柴油3.2元，合計汽油每公升吸收5.5元、柴油5.3元。中油並稱2月28日到11月29日共擴大吸收約363.9億元。",
+      "who": "開車、騎機車加油的民眾與使用柴油的業者。",
+      "what": "11/30–12/6 汽柴油價格凍漲；92無鉛31.2元、95無鉛32.7元、98無鉛34.7元、超柴29.9元（每公升，據中油）。",
+      "when": "2026年11月30日至12月6日。",
+      "valid_until": "2026-12-06",
+      "sources": [
+        {
+          "name": "中央社",
+          "title": "中油30日起汽柴油價格不調整",
+          "url": "https://www.cna.com.tw/news/ahel/202611280091.aspx"
+        },
+        {
+          "name": "經濟部",
+          "title": "平穩物價 照顧民生 中油汽、柴油吸收5.5元及5.3元 11/30-12/6汽、柴油價格維持不調整",
+          "url": "https://www.moea.gov.tw/MNS/populace/news/News.aspx?kind=1&menu_id=40&news_id=124709"
+        }
+      ],
+      "archived": "2026-12-01T17:09:47+08:00",
+      "archive_reason": "過期：首次發布日已滿兩個日曆日"
+    },
+    {
+      "status": "快訊・初步資訊",
+      "first_published": "2026-11-29T17:10:00+08:00",
+      "published": "2026-11-29T17:10:00+08:00",
+      "updated": null,
+      "id": "tw-tpe-airport-road-works-1130",
+      "tab": "tw",
+      "category": "生活",
+      "title": "桃園機場航站南、北路11月30日起施工至2027年1月20日　部分車道與動線調整",
+      "summary": "據中央社引述桃園國際機場公司新聞稿，機場公司11月30日起進行埔心溪東側迴轉道整建，預計到2027年1月20日、工期52天，範圍為航站南路與北路約440公尺，施工期間仍可通行，但部分車道與行車動線會改變。工程分5階段，白天原則上午9時到下午5時施工，刨鋪與改道則排在晚間10時30分到隔天清晨5時。機場公司表示，遇天候不佳會順延，提醒旅客與接送車輛留意現場標誌並預留時間。",
+      "who": "開車往返桃園機場的旅客、接送車輛與通勤民眾。",
+      "what": "航站南、北路分5階段施工，部分車道與動線調整，仍維持通行（據桃園國際機場公司）。",
+      "when": "2026年11月30日至2027年1月20日（遇天候不佳順延）。",
+      "sources": [
+        {
+          "name": "中央社",
+          "title": "桃機航站南北路30日起施工 部分車道及動線調整",
+          "url": "https://www.cna.com.tw/news/ahel/202611290050.aspx"
+        }
+      ],
+      "archived": "2026-12-01T17:09:47+08:00",
+      "archive_reason": "過期：首次發布日已滿兩個日曆日"
+    },
+    {
+      "status": "快訊・初步資訊",
+      "first_published": "2026-11-29T17:10:00+08:00",
+      "published": "2026-11-29T17:10:00+08:00",
+      "updated": null,
+      "id": "tw-referendum-22-result-1128",
+      "tab": "tw",
+      "category": "政治",
+      "title": "全國性公投第22案「廢除非核家園」11月28日通過　經濟部：尊重結果",
+      "summary": "據公視報導，與九合一選舉同日舉行的全國性公投第22案「廢除非核家園」，同意票743萬4677票、多於不同意票約455萬票，且超過投票權人總額四分之一門檻，公投通過，投票率62.79%；最終結果以中選會公告為準。中央社報導，經濟部表示尊重結果，將持續推動二次能源轉型；行政院表示，核電議題仍依「核安無虞、核廢有解、社會共識」三原則審慎處理。提案的國民黨主張儘速重啟核能，環保團體則認為主文未說明具體政策（各方立場據公視）。",
+      "who": "全國民眾；涉及政府能源政策方向。",
+      "what": "公投第22案通過（同意743萬4677票，據公視）；經濟部、行政院表示依三原則審慎作業。",
+      "when": "2026年11月28日投開票。",
+      "sources": [
+        {
+          "name": "公視新聞",
+          "title": "廢除非核家園公投案通過 政院強調遵循三原則審慎作業",
+          "url": "https://news.pts.org.tw/article/837834"
+        },
+        {
+          "name": "中央社",
+          "title": "廢除非核家園公投通過 經部：核電議題依3原則審慎推動",
+          "url": "https://www.cna.com.tw/news/afe/202611280198.aspx"
+        }
+      ],
+      "archived": "2026-12-01T17:09:47+08:00",
+      "archive_reason": "過期：首次發布日已滿兩個日曆日"
+    },
+    {
+      "status": "快訊・初步資訊",
+      "first_published": "2026-11-29T17:10:00+08:00",
+      "published": "2026-11-29T17:10:00+08:00",
+      "updated": null,
+      "id": "intl-who-measles-deaths-2025-1129",
+      "tab": "intl",
+      "category": "健康醫療",
+      "title": "世界衛生組織：2025年全球麻疹死亡約7.2萬人創歷史新低　仍有2900萬兒童保護不足",
+      "summary": "據Africanews報導，世界衛生組織（WHO）估計，2025年全球約有7.2萬人死於麻疹，比2000年減少91%，為歷史新低；但同年仍有將近1000萬人感染。WHO表示，2025年全球兒童第一劑麻疹疫苗接種率84%、第二劑77%，約2900萬名兒童未接種或接種不完整，其中8成住在非洲與東地中海區域。59個國家去年發生大規模或造成嚴重衝擊的疫情，其中11國曾被認定已消除麻疹。WHO秘書長譚德塞呼籲每名兒童都接種兩劑。",
+      "who": "全球兒童與家長、各國衛生單位。",
+      "what": "2025年麻疹死亡約7.2萬人（較2000年減91%）；第一劑接種率84%、第二劑77%（據WHO）。",
+      "when": "2026年11月29日前後公布（Africanews報導）。",
+      "sources": [
+        {
+          "name": "Africanews",
+          "title": "Measles deaths hit historic low, WHO warns of vaccine gaps",
+          "url": "https://www.africanews.com/2026/11/29/measles-deaths-hit-historic-low-who-warns-of-vaccine-gaps/"
+        }
+      ],
+      "archived": "2026-12-01T17:09:47+08:00",
+      "archive_reason": "過期：首次發布日已滿兩個日曆日"
+    },
+    {
+      "status": "快訊・初步資訊",
+      "first_published": "2026-11-29T17:10:00+08:00",
+      "published": "2026-11-29T17:10:00+08:00",
+      "updated": null,
+      "id": "intl-us-united-fidelity-bank-closure-1127",
+      "tab": "intl",
+      "category": "財經",
+      "title": "美國監管機關11月27日關閉印第安納州United Fidelity銀行　存款由First Citizens承接",
+      "summary": "據印度時報引述路透社報導，美國貨幣監理署（OCC）於美國時間11月27日（週五）以財務狀況不安全為由關閉印第安納州的United Fidelity銀行，由聯邦存款保險公司（FDIC）擔任接管人，First Citizens銀行承接其全部放款與大部分存款及資產。依9月30日資料，該行資產約59億美元、存款約45億美元，是2024年4月以來規模最大的美國銀行倒閉案。FDIC估計存款保險基金將損失約18.3億美元，並表示存戶自動轉為First Citizens客戶，存款與保障不受影響。",
+      "who": "United Fidelity銀行存戶（印第安納、伊利諾、科羅拉多、佛羅里達等地22家分行）。",
+      "what": "銀行遭關閉、FDIC接管，First Citizens承接；存戶自動轉移，存款保障不變（據FDIC）。",
+      "when": "2026年11月27日（美國時間）。",
+      "sources": [
+        {
+          "name": "Times of India Business",
+          "title": "US shuts United Fidelity Bank, marks biggest lender failure in over 2 years",
+          "url": "https://timesofindia.indiatimes.com/business/international-business/us-shuts-united-fidelity-bank-marks-biggest-lender-failure-in-over-2-years/articleshow/136244271.cms"
+        }
+      ],
+      "archived": "2026-12-01T17:09:47+08:00",
+      "archive_reason": "過期：首次發布日已滿兩個日曆日"
+    },
     {
       "id": "tw-election-return-extra-trains-1129",
       "tab": "tw",
