@@ -1,6 +1,80 @@
 {
-  "updated": "2026-12-05T17:07:03+08:00",
+  "updated": "2026-12-06T17:05:05+08:00",
   "items": [
+    {
+      "status": "完整版",
+      "first_published": "2026-12-04T17:10:00+08:00",
+      "published": "2026-12-04T17:10:00+08:00",
+      "updated": null,
+      "tab": "tw",
+      "id": "tw-gdm-postpartum-glucose-1204",
+      "category": "健康醫療",
+      "title": "健保新增妊娠糖尿病產後3年追蹤　產後3年內每年1次血糖檢測",
+      "summary": "健保署在2026年12月4日的衛福部新聞稿說明，10月8日的健保支付標準會議已通過修改「孕產婦全程照護」方案：孕期診斷為妊娠糖尿病的產婦，除產後4到12週的口服葡萄糖耐量試驗外，產後3年內健保每年再給付1次血糖檢測，每次400點；若血糖偏高可轉介到糖尿病照護網絡。健保署估計約投入700萬元、1.4萬人受惠。新聞稿未寫明開始實施的日期。",
+      "who": "孕期被診斷為妊娠糖尿病的產婦。",
+      "what": "產後3年內健保每年給付1次血糖檢測，血糖偏高可轉介糖尿病照護（據健保署）。",
+      "when": "原新聞稿未載明開始實施日期。",
+      "sources": [
+        {
+          "name": "衛生福利部（健保署）",
+          "title": "妊娠糖尿病照護再升級 健保擴大產後連續3年血糖追蹤",
+          "url": "https://www.mohw.gov.tw/cp-16-88678-1.html"
+        }
+      ],
+      "archived": "2026-12-06T17:05:05+08:00",
+      "archive_reason": "過期：首次發布日已滿兩個日曆日"
+    },
+    {
+      "status": "快訊・初步資訊",
+      "first_published": "2026-12-04T17:10:00+08:00",
+      "published": "2026-12-04T17:10:00+08:00",
+      "updated": null,
+      "tab": "intl",
+      "id": "intl-rbi-repo-hike-1204",
+      "category": "財經",
+      "title": "印度央行升息2碼　政策利率調到6%",
+      "summary": "據《印度時報》報導，印度央行（RBI）貨幣政策委員會12月4日決定把附買回利率（repo rate）調高0.5個百分點到6%，是2022年9月以來首次一次升0.5個百分點。總裁馬賀崔（Sanjay Malhotra）說，整體通膨已超過6%的容忍上限，核心通膨由年初3.7%升到10月的4.5%，預估未來三季通膨仍在6%上下；央行同時把本年度經濟成長預測上調到7.5%。",
+      "who": "印度的貸款人、存款人與企業。",
+      "what": "政策利率由5.5%升到6%，房貸等借款成本跟著提高（據《印度時報》）。",
+      "when": "2026年12月4日宣布。",
+      "sources": [
+        {
+          "name": "Times of India",
+          "title": "RBI bites the bullet; raises repo rate by 50 bps; hikes growth, inflation forecasts",
+          "url": "https://timesofindia.indiatimes.com/business/india-business/rbi-bites-the-bullet-raises-repo-rate-by-50-bps-hikes-growth-inflation-forecasts/articleshow/136441198.cms"
+        }
+      ],
+      "archived": "2026-12-06T17:05:05+08:00",
+      "archive_reason": "過期：首次發布日已滿兩個日曆日"
+    },
+    {
+      "status": "快訊・初步資訊",
+      "first_published": "2026-12-04T17:10:00+08:00",
+      "published": "2026-12-04T17:10:00+08:00",
+      "updated": null,
+      "tab": "intl",
+      "id": "intl-airasia-carbon-surcharge-0115",
+      "category": "財經",
+      "title": "亞洲航空2027年1月15日起國際航班加收碳附加費　每人2到15令吉",
+      "summary": "據《海峽時報》報導，亞洲航空集團（AirAsia）12月4日發布聲明，2027年1月15日起所有由其銷售並營運的國際航班，每位乘客強制加收碳附加費：短程航線2到6令吉，AirAsia X長程航線5到15令吉，平躺式豪華座位加倍。適用AirAsia、AirAsia X、泰國亞航、泰國亞航X與印尼亞航。集團表示，這筆費用是為了履行國際民航組織（ICAO）的國際航空碳抵換與減量計畫（CORSIA）義務，收入用來購買碳權與永續航空燃油。",
+      "who": "搭乘亞洲航空集團國際航班的旅客。",
+      "what": "每人每段加收2到15令吉碳附加費，豪華平躺座位加倍（據亞洲航空聲明，《海峽時報》報導）。",
+      "when": "2027年1月15日起。",
+      "sources": [
+        {
+          "name": "The Straits Times",
+          "title": "AirAsia to enforce up to $4.60 carbon surcharge on international flights from Jan 15, 2027",
+          "url": "https://www.straitstimes.com/business/airasia-to-enforce-up-to-4-60-carbon-surcharge-on-international-flights-from-jan-15-2027"
+        },
+        {
+          "name": "CNA",
+          "title": "Malaysia's AirAsia to add carbon surcharge on international routes",
+          "url": "https://www.channelnewsasia.com/business/malaysia-airasia-carbon-surcharge-international-routes-6604421"
+        }
+      ],
+      "archived": "2026-12-06T17:05:05+08:00",
+      "archive_reason": "過期：首次發布日已滿兩個日曆日"
+    },
     {
       "status": "完整版",
       "first_published": "2026-12-03T17:04:00+08:00",
