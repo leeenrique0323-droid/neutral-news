@@ -1,6 +1,115 @@
 {
-  "updated": "2026-12-08T17:06:35+08:00",
+  "updated": "2026-12-09T17:12:58+08:00",
   "items": [
+    {
+      "id": "tw-labor-relief-loan-1218",
+      "tab": "tw",
+      "category": "工作",
+      "status": "完整版",
+      "title": "勞保紓困貸款12月18日起受理至2027年1月4日　每人最高10萬元、年利率2.335%",
+      "summary": "想申請勞保紓困貸款的勞工，可在2026年12月18日到2027年1月4日向土地銀行提出，網路、臨櫃、郵寄三種方式擇一。勞動部12月7日公告這項116年度貸款：每人最多借10萬元、分3年還，年利率目前2.335%，前6個月只付利息，第7個月起按月攤還本息。條件包括生活困難、勞保年資滿15年（算到2027年1月4日）、沒有欠繳勞保費與滯納金、沒借過或已還清；已領勞保老年給付、終身無工作能力失能給付或勞工保險補償金者不能申請（據勞保局）。勞保局提醒按時還款，以免日後保險給付被扣減。",
+      "who": "勞保年資滿15年、生活困難需要周轉的勞工。",
+      "what": "每人最高10萬元、貸款3年、年利率目前2.335%，前6個月只付息（據勞動部公告、勞保局說明）。",
+      "when": "2026年12月18日至2027年1月4日受理（網路申請12/18上午8時起至1/4晚上12時）。",
+      "valid_until": "2026-12-18",
+      "evergreen": true,
+      "sources": [
+        {
+          "name": "勞動部勞工保險局",
+          "title": "116年勞保紓困貸款將於115年12月18日開辦！最高可貸10萬元",
+          "url": "https://www.bli.gov.tw/0110406.html"
+        },
+        {
+          "name": "勞動部勞工保險局",
+          "title": "116年勞工保險被保險人紓困貸款開辦了！（申請說明）",
+          "url": "https://events.bli.gov.tw/Activities/202612_01/"
+        },
+        {
+          "name": "中央社",
+          "title": "勞工紓困貸款12/18起開辦　每人最高可貸10萬元",
+          "url": "https://www.cna.com.tw/news/ahel/202612070070.aspx"
+        }
+      ],
+      "first_published": "2026-12-07T17:05:00+08:00",
+      "published": "2026-12-07T17:05:00+08:00",
+      "updated": null,
+      "archived": "2026-12-09T17:12:58+08:00",
+      "archive_reason": "過期：首次發布日已滿兩個日曆日"
+    },
+    {
+      "id": "tw-steel-antidumping-probe-1207",
+      "tab": "tw",
+      "category": "財經",
+      "status": "快訊・初步資訊",
+      "title": "財政部12月7日起調查韓國、中國產特定冷軋扁軋鋼品是否傾銷",
+      "summary": "財政部12月7日公告，對韓國與中國產製進口的特定冷軋扁軋鋼品展開反傾銷調查；起因是中鋼申請課徵反傾銷稅、臨時反傾銷稅與回溯課徵。財政部關務署說明，依申請資料已有傾銷並損害台灣產業的合理懷疑。接下來經濟部須在接到通知隔天起40日內提出產業損害初步認定；若認定有損害，財政部再於70日內作傾銷初步認定，並決定是否臨時課稅。這類鋼品主要用在汽車、家電電子、建築裝潢等。利害關係人可在公告日起20天內向關務署提供書面意見（以上據中央社）。目前尚未課稅。",
+      "who": "進口冷軋鋼品的業者、汽車與家電等下游產業、國內鋼鐵業。",
+      "what": "展開反傾銷調查，尚未課稅；經濟部40日內作損害初步認定，財政部其後70日內作傾銷初步認定（據財政部關務署）。",
+      "when": "2026年12月7日公告展開調查；意見提供期限為公告日起20天內。",
+      "sources": [
+        {
+          "name": "中央社",
+          "title": "中鋼提反傾銷申請　財部12/7起調查韓中特定冷軋扁軋鋼品",
+          "url": "https://www.cna.com.tw/news/afe/202612070100.aspx"
+        }
+      ],
+      "first_published": "2026-12-07T17:05:00+08:00",
+      "published": "2026-12-07T17:05:00+08:00",
+      "updated": null,
+      "archived": "2026-12-09T17:12:58+08:00",
+      "archive_reason": "過期：首次發布日已滿兩個日曆日"
+    },
+    {
+      "id": "intl-un-humanitarian-appeal-2027",
+      "tab": "intl",
+      "category": "生活",
+      "status": "快訊・初步資訊",
+      "title": "聯合國發起2027年人道援助募款370億美元　目標援助41國1.48億人",
+      "summary": "聯合國人道事務協調廳（OCHA）12月7日發布《2027年全球人道概覽》，向捐助方募集370億美元，比上一年多40億美元，計畫在41個國家援助最急需的1.48億人，較今年多1,300萬人。OCHA估計全球約有2.34億人需要緊急援助，因此仍有數千萬人不在計畫內。金額最高的是巴勒斯坦被占領土46億美元，其次為蘇丹33億、敘利亞29億、烏克蘭27億美元。據法新社報導，2026年募款只到位45%，有3,100萬名原定援助對象沒有得到幫助（以上據France 24、Anadolu）。",
+      "who": "衝突、疫情與氣候災害地區需要援助的民眾，以及各國捐助方。",
+      "what": "募款370億美元、援助1.48億人、涵蓋41國（據OCHA）。",
+      "when": "2026年12月7日發布，為2027年度計畫。",
+      "sources": [
+        {
+          "name": "France 24",
+          "title": "UN appeals for $37 billion aid for 2027 as Ebola, wars, climate change fuel needs",
+          "url": "https://www.france24.com/en/africa/20261207-un-appeals-for-37-billion-aid-for-2027-as-ebola-wars-climate-change-fuel-needs"
+        },
+        {
+          "name": "Anadolu Agency",
+          "title": "UN launches $37B global humanitarian aid appeal for 2027",
+          "url": "https://www.aa.com.tr/en/economy/un-launches-37b-global-humanitarian-aid-appeal-for-2027/4150073"
+        }
+      ],
+      "first_published": "2026-12-07T17:05:00+08:00",
+      "published": "2026-12-07T17:05:00+08:00",
+      "updated": null,
+      "archived": "2026-12-09T17:12:58+08:00",
+      "archive_reason": "過期：首次發布日已滿兩個日曆日"
+    },
+    {
+      "id": "intl-qantas-covid-credit-settlement-1207",
+      "tab": "intl",
+      "category": "生活",
+      "status": "快訊・初步資訊",
+      "title": "澳洲法院核准澳航疫情取消航班集體訴訟和解　總額1.05億澳元、每人至少50澳元",
+      "summary": "澳洲聯邦法院12月7日核准澳洲航空（Qantas）一宗集體訴訟和解，總額1.05億澳元。原告是2020年1月1日至2022年11月1日間航班遭澳航取消、購買國內或國際機票的乘客，指澳航以飛行抵用金代替退款；澳航和解但未承認責任。扣除律師費、訴訟資金佣金等約3,915萬澳元後，約6,585萬澳元分給已登記的26萬多名成員，每人最少50澳元，實際金額依票價、等待時間與訂位數而定。登記成員預計在2027年1月22日前收到估算金額通知（以上據Times of India）。",
+      "who": "2020年至2022年間航班被澳航取消、且已登記參加集體訴訟的乘客。",
+      "what": "和解總額1.05億澳元，可分配約6,585萬澳元，每人至少50澳元（據Times of India引述法院判決）。",
+      "when": "2026年12月7日核准；2027年1月22日前寄出估算金額通知。",
+      "sources": [
+        {
+          "name": "Times of India",
+          "title": "Qantas passengers ... an Australian court has now approved an A$105 million settlement",
+          "url": "https://timesofindia.indiatimes.com/world/australia/qantas-passengers-whose-flights-were-cancelled-between-2020-and-2022-sued-the-airline-over-its-handling-of-refunds-an-australian-court-has-now-approved-an-a105-million-settlement-and-cut-legal-costs-by-a700000/articleshow/136520107.cms"
+        }
+      ],
+      "first_published": "2026-12-07T17:05:00+08:00",
+      "published": "2026-12-07T17:05:00+08:00",
+      "updated": null,
+      "archived": "2026-12-09T17:12:58+08:00",
+      "archive_reason": "過期：首次發布日已滿兩個日曆日"
+    },
     {
       "id": "tw-cpc-oil-1207",
       "tab": "tw",
