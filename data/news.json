@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-11T17:11:34+08:00",
+  "updated": "2026-12-12T17:05:19+08:00",
   "categories": [
     "政治",
     "財經",
@@ -9,94 +9,6 @@
     "安全"
   ],
   "items": [
-    {
-      "id": "intl-fed-hike-1209",
-      "tab": "intl",
-      "category": "財經",
-      "status": "完整版",
-      "title": "美國聯準會12月9日升息1碼至4%至4.25%　聲明稱通膨仍偏高",
-      "summary": "美國聯邦公開市場委員會（FOMC）12月9日以12票對0票通過，把聯邦資金利率目標區間調升0.25個百分點，至4%到4.25%（先前為3.75%至4.00%）。聲明表示經濟活動強勁、通膨仍偏高，此次升息有助通膨及時回到2%目標。據新加坡海峽時報報導，決策者預期2027年還會再升息數次；新加坡CNA（Channel NewsAsia）則報導，此決定是在總統川普公開要求降息的壓力下作出。主席華許說通膨過高（據CNA與海峽時報）。",
-      "who": "美元借貸者、投資人，以及受美國利率影響的金融市場。",
-      "what": "美國政策利率由3.75%至4.00%升至4%至4.25%（聯準會）。",
-      "when": "2026年12月9日（美國時間）決議，聯準會當日發布聲明。",
-      "sources": [
-        {
-          "name": "美國聯準會",
-          "title": "Federal Reserve issues FOMC statement（2026年12月9日）",
-          "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm"
-        },
-        {
-          "name": "CNA（新加坡）",
-          "title": "US Fed raises interest rates despite extraordinary Trump pressure",
-          "url": "https://www.channelnewsasia.com/world/us-fed-inflation-interest-rates-trump-pressure-6659911"
-        },
-        {
-          "name": "海峽時報",
-          "title": "US Fed raises rates, sees more hikes coming; Warsh says inflation is too high",
-          "url": "https://www.straitstimes.com/business/economy/us-fed-raises-rates-by-quarter-percentage-point-sees-multiple-hikes-in-2027"
-        }
-      ],
-      "related": [
-        {
-          "id": "intl-fed-hold-1029"
-        }
-      ],
-      "updated": null,
-      "first_published": "2026-12-10T17:10:00+08:00",
-      "published": "2026-12-10T17:10:00+08:00"
-    },
-    {
-      "id": "tw-military-drill-annual-116",
-      "tab": "tw",
-      "category": "生活",
-      "status": "完整版",
-      "title": "國防部證實：國軍教育召集116年起改為1年1次、每次14天",
-      "summary": "國防部12月9日發布新聞稿，證實國軍教育召集（教召）自民國116年（2027年）起調整為「1年1次、每次14天」，理由是因應敵情威脅、提升後備軍人對個人專長與職務的熟悉度。新聞稿同時回應流動浴廁預算：國防部表示教召場地結合戰術地區、會隨演訓變換位置，故租賃流動浴廁，並稱已做商情調查評估價格。國民黨立委馬文君則指出，116年度陸軍租用固定設施及流動浴廁經費由今年約1億7,667萬元增至約5億6,778萬元（據中央社）。預算尚在立法院審查。",
-      "who": "列管中的後備軍人，以及關心國防預算的民眾。",
-      "what": "116年起教召頻率調整為每年1次、每次14天（國防部）；流動浴廁預算金額另有立委與國防部不同說法，各自出處不同、不相加。",
-      "when": "國防部2026年12月9日發布；調整自民國116年（2027年）起適用。",
-      "sources": [
-        {
-          "name": "國防部",
-          "title": "國防部發布新聞稿，說明「國軍教育召集」調整規劃",
-          "url": "https://www.mnd.gov.tw/publication/88449"
-        },
-        {
-          "name": "中央社",
-          "title": "明年起教召1年1次14天　國防部：租流動浴廁符戰訓需求",
-          "url": "https://www.cna.com.tw/news/aipl/202612090259.aspx"
-        }
-      ],
-      "updated": null,
-      "first_published": "2026-12-10T17:10:00+08:00",
-      "published": "2026-12-10T17:10:00+08:00"
-    },
-    {
-      "id": "tw-wage-oct-1210",
-      "tab": "tw",
-      "category": "工作",
-      "status": "完整版",
-      "title": "主計總處：10月全時員工經常性薪資中位數41,482元　年增3.07%",
-      "summary": "行政院主計總處12月10日公布今年10月薪資統計。本國籍全時員工約754萬8千人，每月經常性薪資中位數41,482元、平均數52,622元，年增3.07%與2.90%；加上獎金、紅利與加班費等，總薪資平均數為65,176元，年增7.34%。部分工時員工經常性薪資中位數為15,674元。若把部分工時員工與產業移工一併計入，全體受僱員工經常性薪資中位數則為39,891元（主計總處）。不同口徑的數字各自獨立，不能相加或互相比較。",
-      "who": "工業及服務業受僱員工。",
-      "what": "官方公布10月薪資：全時員工經常性薪資中位數41,482元、平均數52,622元、總薪資平均數65,176元（主計總處）。",
-      "when": "統計月份為2026年10月，主計總處2026年12月10日公布。",
-      "sources": [
-        {
-          "name": "行政院主計總處",
-          "title": "115年10月工業及服務業本國籍全時員工人數為754萬8千人，經常性薪資中位數為41,482元，平均數為52,622元，分別年增3.07%及2.90%",
-          "url": "https://www.dgbas.gov.tw/News_Content.aspx?n=3602&s=236928"
-        }
-      ],
-      "related": [
-        {
-          "id": "tw-wage-sep-1111"
-        }
-      ],
-      "updated": null,
-      "first_published": "2026-12-10T17:10:00+08:00",
-      "published": "2026-12-10T17:10:00+08:00"
-    },
     {
       "id": "tw-tra-youth-discount-1211",
       "tab": "tw",
@@ -132,10 +44,15 @@
           "name": "中央社",
           "title": "11月總稅收3605億年增23.1%　證交稅511億連16紅",
           "url": "https://www.cna.com.tw/news/afe/202612110168.aspx"
+        },
+        {
+          "name": "財政部",
+          "title": "115年11月賦稅收入初步統計",
+          "url": "https://www.mof.gov.tw/singlehtml/384fb3077bb349ea973e7fc6f13b6974?cntId=1e69e0e06871463bb3f9f797b935c87f"
         }
       ],
-      "status": "快訊・初步資訊",
-      "updated": null,
+      "status": "完整版",
+      "updated": "2026-12-12T17:04:00+08:00",
       "first_published": "2026-12-11T17:11:00+08:00",
       "published": "2026-12-11T17:11:00+08:00"
     },
@@ -153,10 +70,15 @@
           "name": "中央社",
           "title": "拍攝職安新制2027年上路　職安署、影視局推指引與工作手冊",
           "url": "https://www.cna.com.tw/news/acul/202612110079.aspx"
+        },
+        {
+          "name": "勞動部",
+          "title": "勞動部與文化部攜手強化影視作業安全 同步發布安全衛生管理指引及工作手冊",
+          "url": "https://www.mol.gov.tw/1607/1632/1633/102561/"
         }
       ],
       "status": "快訊・初步資訊",
-      "updated": null,
+      "updated": "2026-12-12T17:04:00+08:00",
       "first_published": "2026-12-11T17:11:00+08:00",
       "published": "2026-12-11T17:11:00+08:00"
     },
@@ -227,6 +149,147 @@
       "updated": null,
       "first_published": "2026-12-11T17:11:00+08:00",
       "published": "2026-12-11T17:11:00+08:00"
+    },
+    {
+      "id": "tw-nurse-ratio-law-1211",
+      "tab": "tw",
+      "category": "健康醫療",
+      "status": "完整版",
+      "title": "三班護病比納入《醫療機構設置標準》　醫學中心2027年5月1日起先實施",
+      "summary": "衛福部12月11日發布修正《醫療機構設置標準》，把2024年3月起實施的三班護病比標準寫入法規。醫學中心白班1比6、小夜1比9、大夜1比11；區域醫院為1比7、1比11、1比13；地區醫院為1比10、1比13、1比15。實施分階段：醫學中心2027年5月1日起，區域醫院2028年1月1日起，地區醫院與花東、離島、原住民族及公告資源不足地區2028年5月1日起（衛福部）。",
+      "who": "醫院護理人員與住院病人；醫學中心、區域醫院、地區醫院。",
+      "what": "三班護病比標準正式入法，各層級醫院急性一般病床須依規定配置護理人力（衛福部）。",
+      "when": "2026年12月11日發布修正；醫學中心2027年5月1日、區域醫院2028年1月1日、地區醫院等2028年5月1日起實施。",
+      "sources": [
+        {
+          "name": "衛生福利部",
+          "title": "衛福部修正《醫療機構設置標準》 三班護病比正式入法公告",
+          "url": "https://www.mohw.gov.tw/cp-16-88751-1.html"
+        },
+        {
+          "name": "中央社",
+          "title": "三班護病比正式入法　醫學中心2027年5月率先上路",
+          "url": "https://www.cna.com.tw/news/ahel/202612120076.aspx"
+        }
+      ],
+      "updated": null,
+      "first_published": "2026-12-12T17:04:00+08:00",
+      "published": "2026-12-12T17:04:00+08:00"
+    },
+    {
+      "id": "tw-child-care-subsidy-2027",
+      "tab": "tw",
+      "category": "工作",
+      "status": "完整版",
+      "title": "勞動部：2027年企業托育補助元旦起開放線上申請　托兒設施補助上限提高到150萬元",
+      "summary": "勞動部12月11日表示，2026年度企業托育補助申請已超過千件；2027年度新制預計1月1日上路，並開放線上申請。主要調整：新增專任護理人員、廚工與行政人員人事費補助，每人每月最高6,000元、每人每年最高7萬2,000元，各類最多補助1人、合計最多3人；已設置托兒設施的每年補助上限由100萬元提高為150萬元（勞動部）。",
+      "who": "設有或打算設置托兒設施的事業單位，以及受僱員工。",
+      "what": "企業托育補助新增人事費項目，托兒設施每年補助上限由100萬元提高到150萬元（勞動部）。",
+      "when": "2026年12月11日公布；2027年1月1日預計上路並開放線上申請。",
+      "sources": [
+        {
+          "name": "勞動部",
+          "title": "115年度企業托育補助今年申請突破千件，116年度企業托育再升級，明年元旦起開放線上申請",
+          "url": "https://www.mol.gov.tw/1607/1632/1633/102520/"
+        }
+      ],
+      "updated": null,
+      "first_published": "2026-12-12T17:04:00+08:00",
+      "published": "2026-12-12T17:04:00+08:00"
+    },
+    {
+      "id": "tw-cwa-rain-wind-1212",
+      "tab": "tw",
+      "category": "安全",
+      "status": "完整版",
+      "title": "氣象署發布豪雨特報與陸上強風特報　宜蘭局部大雨或豪雨，12日23時前有效",
+      "summary": "中央氣象署12月12日12時55分發布豪雨特報：東北季風影響，宜蘭縣有局部大雨或豪雨，北海岸有局部大雨機率，低窪地區慎防積水，山區慎防坍方及落石；另於16時28分發布陸上強風特報（黃色燈號），涵蓋新北、桃園、屏東、宜蘭、澎湖、連江等地局部地區。兩項特報有效至12日23時（中央氣象署）。",
+      "who": "宜蘭縣、北海岸、新北市、桃園市、屏東縣、澎湖縣、連江縣等地民眾。",
+      "what": "宜蘭縣局部大雨或豪雨；多地平均風6級以上或陣風8級以上機率（中央氣象署）。",
+      "when": "豪雨特報2026年12月12日12時55分發布、陸上強風特報16時28分發布，均有效至當日23時。",
+      "sources": [
+        {
+          "name": "中央氣象署",
+          "title": "豪雨特報",
+          "url": "https://www.cwa.gov.tw/V8/C/P/Warning/W26.html"
+        },
+        {
+          "name": "中央氣象署",
+          "title": "陸上強風特報",
+          "url": "https://www.cwa.gov.tw/V8/C/P/Warning/W25.html"
+        }
+      ],
+      "updated": null,
+      "first_published": "2026-12-12T17:04:00+08:00",
+      "published": "2026-12-12T17:04:00+08:00"
+    },
+    {
+      "id": "intl-maryland-cyber-emergency-1211",
+      "tab": "intl",
+      "category": "安全",
+      "status": "快訊・初步資訊",
+      "title": "美國馬里蘭州宣布網路攻擊緊急狀態　失業保險入口網站離線",
+      "summary": "馬里蘭州州長摩爾（Wes Moore）12月11日（週五）宣布，因AI驅動的網路攻擊進入緊急狀態。據安納托利亞通訊社報導，州政府稱這是美國首個為此類攻擊宣布緊急狀態的州；失業保險系統BEACON入口網站當天仍離線，居民無法提出新的失業給付申請或確認每週申請。同一報導另提到，勤業眾信（Deloitte）員工薪資與個資遭入侵，公司稱客戶與客戶系統未受影響。",
+      "who": "馬里蘭州領取或申請失業給付的居民。",
+      "what": "州長宣布緊急狀態；BEACON失業保險入口網站離線，無法提出新申請或確認每週申請（安納托利亞通訊社）。",
+      "when": "2026年12月11日（週五，美國時間）宣布。",
+      "sources": [
+        {
+          "name": "Anadolu Agency",
+          "title": "Maryland declares state of emergency over AI-driven cyberattacks",
+          "url": "https://www.aa.com.tr/en/americas/maryland-declares-state-of-emergency-over-ai-driven-cyberattacks/4156422"
+        },
+        {
+          "name": "CNA Singapore",
+          "title": "Maryland governor declares state of emergency amid cyberattacks on unemployment insurance system",
+          "url": "https://www.channelnewsasia.com/business/maryland-governor-declares-state-emergency-amid-cyberattacks-unemployment-insurance-system-6711551"
+        }
+      ],
+      "updated": null,
+      "first_published": "2026-12-12T17:04:00+08:00",
+      "published": "2026-12-12T17:04:00+08:00"
+    },
+    {
+      "id": "intl-ryanair-breach-1211",
+      "tab": "intl",
+      "category": "安全",
+      "status": "快訊・初步資訊",
+      "title": "瑞安航空證實第三方支付業者資料外洩　約50萬名客戶個資受影響",
+      "summary": "瑞安航空（Ryanair）12月11日（週五）發表聲明，證實經由第三方支付業者Apexx發生資料外洩，約50萬名客戶個資受影響；據半島電視台引述公司說法，未外洩付款資訊。瑞安表示正通知受影響客戶，並採取措施保護這些訂位，且在問題完全解決前Apexx不會處理瑞安的任何付款。同一報導另提到，Wizz Air稱有未經授權第三方取得與客戶帳號相關的電子郵件地址。",
+      "who": "瑞安航空客戶。",
+      "what": "約50萬名客戶個資外洩，航空公司稱未涉及付款資訊（瑞安航空聲明，據半島電視台）。",
+      "when": "2026年12月11日（週五）發表聲明。",
+      "sources": [
+        {
+          "name": "Al Jazeera English",
+          "title": "Ryanair confirms data breach affecting 500,000 customers",
+          "url": "https://www.aljazeera.com/news/2026/12/12/ryanair-confirms-data-breach-affecting-500000-customers"
+        }
+      ],
+      "updated": null,
+      "first_published": "2026-12-12T17:04:00+08:00",
+      "published": "2026-12-12T17:04:00+08:00"
+    },
+    {
+      "id": "intl-serbia-explosives-plant-1212",
+      "tab": "intl",
+      "category": "安全",
+      "status": "快訊・初步資訊",
+      "title": "塞爾維亞炸藥工廠爆炸　據報約300人受傷、地方宣布緊急狀態",
+      "summary": "塞爾維亞一處名為「第一火花」（Prva Iskra）的炸藥工廠，在12月12日凌晨約3時30分傳出巨大爆炸，位置距首都貝爾格勒約28公里。據法新社引述醫護人士，約有300人受傷；當地的歐布瑞諾瓦奇市政府已宣布進入緊急狀態，要求巴瑞克（Baric）聚落居民立刻離開，醫院也在準備收治傷患。實際傷亡與起因尚待官方進一步說明（中央社綜合法新社、美聯社報導）。",
+      "who": "貝爾格勒西南方歐布瑞諾瓦奇市居民。",
+      "what": "炸藥工廠爆炸，當地宣布緊急狀態、附近聚落居民須撤離；傷者約300人（法新社，據中央社）。",
+      "when": "2026年12月12日凌晨約3時30分（當地時間，據美聯社，中央社綜合報導）。",
+      "sources": [
+        {
+          "name": "中央社",
+          "title": "塞爾維亞炸藥廠傳爆炸300傷　當局宣布緊急狀態居民急撤",
+          "url": "https://www.cna.com.tw/news/aopl/202612120097.aspx"
+        }
+      ],
+      "updated": null,
+      "first_published": "2026-12-12T17:04:00+08:00",
+      "published": "2026-12-12T17:04:00+08:00"
     }
   ]
 }

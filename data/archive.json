@@ -1,6 +1,100 @@
 {
-  "updated": "2026-12-11T17:11:10+08:00",
+  "updated": "2026-12-12T17:04:43+08:00",
   "items": [
+    {
+      "id": "intl-fed-hike-1209",
+      "tab": "intl",
+      "category": "財經",
+      "status": "完整版",
+      "title": "美國聯準會12月9日升息1碼至4%至4.25%　聲明稱通膨仍偏高",
+      "summary": "美國聯邦公開市場委員會（FOMC）12月9日以12票對0票通過，把聯邦資金利率目標區間調升0.25個百分點，至4%到4.25%（先前為3.75%至4.00%）。聲明表示經濟活動強勁、通膨仍偏高，此次升息有助通膨及時回到2%目標。據新加坡海峽時報報導，決策者預期2027年還會再升息數次；新加坡CNA（Channel NewsAsia）則報導，此決定是在總統川普公開要求降息的壓力下作出。主席華許說通膨過高（據CNA與海峽時報）。",
+      "who": "美元借貸者、投資人，以及受美國利率影響的金融市場。",
+      "what": "美國政策利率由3.75%至4.00%升至4%至4.25%（聯準會）。",
+      "when": "2026年12月9日（美國時間）決議，聯準會當日發布聲明。",
+      "sources": [
+        {
+          "name": "美國聯準會",
+          "title": "Federal Reserve issues FOMC statement（2026年12月9日）",
+          "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm"
+        },
+        {
+          "name": "CNA（新加坡）",
+          "title": "US Fed raises interest rates despite extraordinary Trump pressure",
+          "url": "https://www.channelnewsasia.com/world/us-fed-inflation-interest-rates-trump-pressure-6659911"
+        },
+        {
+          "name": "海峽時報",
+          "title": "US Fed raises rates, sees more hikes coming; Warsh says inflation is too high",
+          "url": "https://www.straitstimes.com/business/economy/us-fed-raises-rates-by-quarter-percentage-point-sees-multiple-hikes-in-2027"
+        }
+      ],
+      "related": [
+        {
+          "id": "intl-fed-hold-1029"
+        }
+      ],
+      "updated": null,
+      "first_published": "2026-12-10T17:10:00+08:00",
+      "published": "2026-12-10T17:10:00+08:00",
+      "archived": "2026-12-12T17:04:43+08:00",
+      "archive_reason": "過期：首次發布日已滿兩個日曆日"
+    },
+    {
+      "id": "tw-military-drill-annual-116",
+      "tab": "tw",
+      "category": "生活",
+      "status": "完整版",
+      "title": "國防部證實：國軍教育召集116年起改為1年1次、每次14天",
+      "summary": "國防部12月9日發布新聞稿，證實國軍教育召集（教召）自民國116年（2027年）起調整為「1年1次、每次14天」，理由是因應敵情威脅、提升後備軍人對個人專長與職務的熟悉度。新聞稿同時回應流動浴廁預算：國防部表示教召場地結合戰術地區、會隨演訓變換位置，故租賃流動浴廁，並稱已做商情調查評估價格。國民黨立委馬文君則指出，116年度陸軍租用固定設施及流動浴廁經費由今年約1億7,667萬元增至約5億6,778萬元（據中央社）。預算尚在立法院審查。",
+      "who": "列管中的後備軍人，以及關心國防預算的民眾。",
+      "what": "116年起教召頻率調整為每年1次、每次14天（國防部）；流動浴廁預算金額另有立委與國防部不同說法，各自出處不同、不相加。",
+      "when": "國防部2026年12月9日發布；調整自民國116年（2027年）起適用。",
+      "sources": [
+        {
+          "name": "國防部",
+          "title": "國防部發布新聞稿，說明「國軍教育召集」調整規劃",
+          "url": "https://www.mnd.gov.tw/publication/88449"
+        },
+        {
+          "name": "中央社",
+          "title": "明年起教召1年1次14天　國防部：租流動浴廁符戰訓需求",
+          "url": "https://www.cna.com.tw/news/aipl/202612090259.aspx"
+        }
+      ],
+      "updated": null,
+      "first_published": "2026-12-10T17:10:00+08:00",
+      "published": "2026-12-10T17:10:00+08:00",
+      "archived": "2026-12-12T17:04:43+08:00",
+      "archive_reason": "過期：首次發布日已滿兩個日曆日"
+    },
+    {
+      "id": "tw-wage-oct-1210",
+      "tab": "tw",
+      "category": "工作",
+      "status": "完整版",
+      "title": "主計總處：10月全時員工經常性薪資中位數41,482元　年增3.07%",
+      "summary": "行政院主計總處12月10日公布今年10月薪資統計。本國籍全時員工約754萬8千人，每月經常性薪資中位數41,482元、平均數52,622元，年增3.07%與2.90%；加上獎金、紅利與加班費等，總薪資平均數為65,176元，年增7.34%。部分工時員工經常性薪資中位數為15,674元。若把部分工時員工與產業移工一併計入，全體受僱員工經常性薪資中位數則為39,891元（主計總處）。不同口徑的數字各自獨立，不能相加或互相比較。",
+      "who": "工業及服務業受僱員工。",
+      "what": "官方公布10月薪資：全時員工經常性薪資中位數41,482元、平均數52,622元、總薪資平均數65,176元（主計總處）。",
+      "when": "統計月份為2026年10月，主計總處2026年12月10日公布。",
+      "sources": [
+        {
+          "name": "行政院主計總處",
+          "title": "115年10月工業及服務業本國籍全時員工人數為754萬8千人，經常性薪資中位數為41,482元，平均數為52,622元，分別年增3.07%及2.90%",
+          "url": "https://www.dgbas.gov.tw/News_Content.aspx?n=3602&s=236928"
+        }
+      ],
+      "related": [
+        {
+          "id": "tw-wage-sep-1111"
+        }
+      ],
+      "updated": null,
+      "first_published": "2026-12-10T17:10:00+08:00",
+      "published": "2026-12-10T17:10:00+08:00",
+      "archived": "2026-12-12T17:04:43+08:00",
+      "archive_reason": "過期：首次發布日已滿兩個日曆日"
+    },
     {
       "id": "tw-taipei-station-no-sitting-1209",
       "tab": "tw",
