@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-13T17:09:42+08:00",
+  "updated": "2026-12-13T09:15:00+08:00",
   "categories": [
     "政治",
     "財經",
@@ -46,32 +46,42 @@
       "id": "tw-rent-subsidy-116-0101",
       "tab": "tw",
       "category": "財經",
-      "title": "116年300億元中央擴大租金補貼：新申請戶2027年1月1日上午9時起受理，舊戶免重新申請",
-      "summary": "高雄市都發局12月13日表示，內政部國土管理署已公告，2027年（民國116年）中央擴大租金補貼的新申請案，自1月1日上午9時起開放受理。去年已核定、租約涵蓋2027年的舊戶，由系統帶入資料，不必重新申請，但仍要經地方政府再審；租約只到2026年底者須補2027年租約。家庭成員持有逾40平方公尺共有住宅，或承租頂樓加蓋、違建、無保存登記建物者，不符資格（以上據中央社報導高雄市政府說明）。",
+      "title": "116年300億元中央擴大租金補貼：新申請戶2027年1月1日上午9時起受理，舊戶免另外申請",
+      "summary": "據內政部國土管理署公告，2027年（民國116年）新申請戶自1月1日（週五）上午9時起受理，到12月31日（週五）下午5時止，以線上申請為主。舊戶由國土署直接帶入、免另外申請，但須在原租約消滅後3個月內補上2027年仍有效的新租約。家庭成員個別持有未滿40平方公尺的共有房屋、且其他共有人非家庭成員，才算無自有房屋（剛好40平方公尺不算）。頂樓加蓋、違建等不符資格，據中央社報導高雄市政府說明。",
       "who": "想申請租金補貼的租屋族，以及已領補貼的舊戶。",
-      "what": "新戶2027年1月1日上午9時起可申請；舊戶租約涵蓋2027年者免重新申請；資格限制見摘要（據高雄市政府，中央社報導）。",
-      "when": "2027年1月1日上午9時起受理新申請案。",
+      "what": "新戶2027年1月1日上午9時至12月31日下午5時可申請；舊戶由國土署帶入、免另外申請，但要補2027年仍有效的新租約（據內政部國土管理署公告）。",
+      "when": "2027年1月1日上午9時起至12月31日下午5時止受理。",
       "sources": [
         {
           "name": "中央社",
           "title": "高雄116年中央擴大租金補貼　新戶元旦開放申請",
           "url": "https://www.cna.com.tw/news/aloc/202612130071.aspx"
+        },
+        {
+          "name": "內政部國土管理署（行政院公報）",
+          "title": "116年300億元中央擴大租金補貼專案計畫租金補貼受理申請公告",
+          "url": "https://gazette.nat.gov.tw/egFront/eguploadpubWrapper?metaid=168845&file=/EG_FileManager/eguploadpub/eg032189/ch02/type3/gov10/num5/Eg.htm"
         }
       ],
-      "status": "快訊・初步資訊",
-      "updated": null,
+      "status": "完整版",
+      "updated": "2026-12-13T09:15:00+08:00",
       "first_published": "2026-12-13T17:09:00+08:00",
-      "published": "2026-12-13T17:09:00+08:00"
+      "published": "2026-12-13T17:09:00+08:00",
+      "corrected": {
+        "date": "2026-12-13",
+        "type": "事實更正",
+        "note": "共有住宅條件改為照國土署公告原文（未滿40平方公尺且其他共有人非家庭成員），並補上受理截止時間與舊戶補租約期限。"
+      }
     },
     {
       "id": "intl-canada-india-trade-deal-1213",
       "tab": "intl",
       "category": "財經",
-      "title": "加拿大與印度宣布貿易協議　總理卡尼稱逾95%貿易的關稅將調降或取消",
-      "summary": "加拿大總理卡尼12月13日（週六，據AFP報導）在歡迎來訪的印度總理莫迪時表示，兩國達成協議，逾95%的貿易關稅將被調降或取消。兩位領導人當時未公布細節；莫迪稱此協議是雙邊經濟關係的歷史里程碑，涵蓋能源、國防與投資等領域。AFP引述資料，兩國去年商品與服務貿易額為303億加幣，雙方承諾2030年前把貿易額擴大到逾一倍、700億加幣。",
+      "title": "加拿大與印度宣布完成貿易協議談判　總理卡尼稱95%以上貿易的關稅將調降或取消",
+      "summary": "加拿大總理卡尼12月12日（週六晚間，渥太華時間）在歡迎來訪的印度總理莫迪時宣布，兩國完成貿易協議談判，95%以上貿易的關稅將調降或取消。協議還要定稿、尚未簽署，細節未公布；CBC引貿易部長說文本正做法律審查。簽署時間說法不一：CBC稱預計年底前，Indian Express引官員稱目標2027年。AFP稱2025年雙邊商品與服務貿易額303億加幣，雙方承諾2030年前擴大到700億加幣。",
       "who": "加拿大與印度的進出口業者及相關產業。",
-      "what": "逾95%貿易的關稅將調降或取消；細節尚未公布，協議需待後續文本與生效程序（AFP，經《黎明報》刊出）。",
-      "when": "協議於12月13日（週六）宣布；生效日期原報導未載明。",
+      "what": "宣布完成談判，95%以上貿易的關稅將調降或取消；協議尚待定稿與簽署，細節未公布（AFP、CBC）。",
+      "when": "12月12日（週六，渥太華時間）宣布完成談判；簽署與生效日期未定，各報導說法不一。",
       "sources": [
         {
           "name": "Dawn（AFP）",
@@ -82,12 +92,27 @@
           "name": "CNA Singapore",
           "title": "Canada, India agree to slash or eliminate most tariffs: Carney",
           "url": "https://www.channelnewsasia.com/world/indian-prime-minister-canada-trade-deal-6712346"
+        },
+        {
+          "name": "CBC News",
+          "title": "Carney says Canada has concluded free trade negotiations with India as PM Modi visits",
+          "url": "https://www.cbc.ca/news/politics/carney-canada-india-modi-bilateral-meeting-diplomatic-ties-9.7459282"
+        },
+        {
+          "name": "The Indian Express",
+          "title": "India, Canada wrap up trade deal talks, targets Rs 4.6 lakh crore bilateral trade by 2030",
+          "url": "https://indianexpress.com/article/india/india-canada-trade-deal-rs-4-66-lakh-crore-bilateral-2030-modi-carney-11003536/"
         }
       ],
       "status": "快訊・初步資訊",
-      "updated": null,
+      "updated": "2026-12-13T09:15:00+08:00",
       "first_published": "2026-12-13T17:09:00+08:00",
-      "published": "2026-12-13T17:09:00+08:00"
+      "published": "2026-12-13T17:09:00+08:00",
+      "corrected": {
+        "date": "2026-12-13",
+        "type": "事實更正",
+        "note": "改為「宣布完成談判、尚未簽署」，宣布日改為12月12日（渥太華時間），「去年」改為2025年。"
+      }
     },
     {
       "id": "tw-nurse-ratio-law-1211",

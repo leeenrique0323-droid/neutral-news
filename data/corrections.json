@@ -352,6 +352,24 @@
       "url": "https://english.aawsat.com/node/5351325",
       "what_was_wrong": "協議日期寫成12月11日凌晨前後、談判時間寫成12月10日至11日；AFP原文是週三（12月9日）開始談判、週四（12月10日）凌晨達成。摘要也沒寫明協議還要成員國與歐洲議會分別通過才會成為法律。",
       "correction": "改為12月10日凌晨達成，並補上尚待成員國與歐洲議會分別通過、預計明年完成。"
+    },
+    {
+      "date": "2026-12-13",
+      "type": "事實更正",
+      "item_title": "116年300億元中央擴大租金補貼：新申請戶2027年1月1日上午9時起受理，舊戶免另外申請",
+      "item_id": "tw-rent-subsidy-116-0101",
+      "url": "https://gazette.nat.gov.tw/egFront/eguploadpubWrapper?metaid=168845&file=/EG_FileManager/eguploadpub/eg032189/ch02/type3/gov10/num5/Eg.htm",
+      "what_was_wrong": "原稿依中央社轉述寫成「共有住宅逾40平方公尺不符資格」。國土署公告原文是家庭成員個別持有面積「未滿四十平方公尺之共有房屋，且其他共有人非家庭成員」才視為無自有房屋，所以剛好40平方公尺也不符，且須其他共有人非家庭成員。原稿也未寫受理截止時間（2027年12月31日下午5時）與舊戶須在原租約消滅後3個月內補2027年仍有效的新租約。",
+      "correction": "改照國土署公告原文，補上受理截止時間、以線上申請為主與舊戶補租約期限，並加入公告為來源，升級為完整版。"
+    },
+    {
+      "date": "2026-12-13",
+      "type": "事實更正",
+      "item_title": "加拿大與印度宣布完成貿易協議談判　總理卡尼稱95%以上貿易的關稅將調降或取消",
+      "item_id": "intl-canada-india-trade-deal-1213",
+      "url": "https://www.cbc.ca/news/politics/carney-canada-india-modi-bilateral-meeting-diplomatic-ties-9.7459282",
+      "what_was_wrong": "原稿寫成「宣布貿易協議」、日期寫12月13日，也沒說明尚未簽署。CBC原文：卡尼12月12日（週六晚間）宣布兩國完成談判，協議仍需定稿。原稿的「去年」是照AFP 12月13日報導，應明寫為2025年。",
+      "correction": "標題與摘要改為「宣布完成貿易協議談判」，宣布日改為12月12日，註明尚未簽署、簽署時間各報導說法不一，並補上CBC與Indian Express來源。"
     }
   ]
 }
