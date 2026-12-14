@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-13T09:15:00+08:00",
+  "updated": "2026-12-14T17:05:55+08:00",
   "categories": [
     "政治",
     "財經",
@@ -9,6 +9,89 @@
     "安全"
   ],
   "items": [
+    {
+      "id": "tw-nhi-glp1-1214",
+      "tab": "tw",
+      "category": "健康醫療",
+      "status": "快訊・初步資訊",
+      "title": "健保署：2027年1月1日起放寬第2型糖尿病GLP-1藥物給付　糖化血色素門檻由8.5%降至8.0%",
+      "summary": "健保署參議張惠萍向媒體說明，第2型糖尿病GLP-1類藥物（如含semaglutide成分的胰妥讚）給付條件，自116年（2027年）1月1日起放寬：特定患者的糖化血色素門檻由高於8.5%調為高於8.0%，並明列心血管疾病相關給付條件。健保署預估約2,600名病人受惠、增加藥費約1.24億元；胰妥讚支付價由每支3,585元調為3,283元。目前僅有媒體轉述，尚未開啟健保署公告原文。",
+      "who": "符合條件、使用GLP-1類藥物的第2型糖尿病患者（健保署預估約2,600人）。",
+      "what": "特定患者使用GLP-1藥物的血糖指標（糖化血色素）條件，由大於8.5%調整為大於8.0%，心血管疾病相關條件明確化；胰妥讚每支支付價由3,585元調為3,283元（健保署參議張惠萍，據中央社、聯合報）。",
+      "when": "2027年（116年）1月1日起生效。",
+      "sources": [
+        {
+          "name": "中央社",
+          "title": "健保放寬糖尿病GLP-1藥物給付　116年上路逾千人受惠",
+          "url": "https://www.cna.com.tw/news/ahel/202612140120.aspx"
+        },
+        {
+          "name": "聯合新聞網",
+          "title": "糖友治療福音！健保明年放寬GLP-1藥物給付 2600人受惠、挹注1.24億元",
+          "url": "https://udn.com/news/story/7266/9939271"
+        }
+      ],
+      "updated": null,
+      "first_published": "2026-12-14T17:05:00+08:00",
+      "published": "2026-12-14T17:05:00+08:00"
+    },
+    {
+      "id": "intl-japan-food-tax-cut-1214",
+      "tab": "intl",
+      "category": "財經",
+      "status": "完整版",
+      "title": "日本國會通過法案：2027年4月起食品消費稅由8%降至1%、為期兩年，並設現金補助",
+      "summary": "日本國會12月14日通過法案，自2027年4月起兩年內把食品消費稅調降到1%，並設與收入掛鉤的現金補助。海峽時報報導，參議院表決結果為126票對117票，稅率原為8%，這是1989年導入消費稅以來首度調降；補助每人2027、2028年度最高2.5萬日圓，2029年度起提高到10萬日圓，約3,400萬人可能適用。海峽時報稱預估兩年稅收減少約10兆日圓，政府尚未說明補足財源的方式。",
+      "who": "日本消費者、領取補助的中低收入勞工，以及食品與餐飲業者。",
+      "what": "食品消費稅降至1%、為期兩年；收入掛鉤現金補助（海峽時報、中央社引讀賣新聞）。",
+      "when": "2027年4月起實施，12月14日通過。",
+      "sources": [
+        {
+          "name": "中央社",
+          "title": "日本參議院通過減稅法案　消費稅將首度調降",
+          "url": "https://www.cna.com.tw/news/aopl/202612140102.aspx"
+        },
+        {
+          "name": "Straits Times",
+          "title": "Japan enacts 2-year food tax cut, cash aid amid rising prices",
+          "url": "https://www.straitstimes.com/asia/east-asia/japan-enacts-2-year-food-tax-cut-cash-aid-amid-rising-prices"
+        }
+      ],
+      "updated": null,
+      "first_published": "2026-12-14T17:05:00+08:00",
+      "published": "2026-12-14T17:05:00+08:00"
+    },
+    {
+      "id": "intl-china-gansu-quake-1214",
+      "tab": "intl",
+      "category": "安全",
+      "status": "快訊・初步資訊",
+      "title": "中國甘肅白銀市會寧縣地震　據中國官媒報導至少61人死亡、121人受傷",
+      "summary": "BBC報導，中國官媒稱12月14日當地時間5時13分，甘肅省白銀市會寧縣發生地震，震源深度10公里。罹難者至少61人，其中59人在甘肅、2人在寧夏；央視稱傷者增至121人，約44人疑受困，新華社稱逾6,300間房屋受損。地震規模：BBC引中國當局為5.8；Dawn報導中國通報5.8，但其標題寫5.4，未說明測定機構。甘肅省撥款2,000萬人民幣救災。搜救受降雪與低溫影響。",
+      "who": "甘肅省白銀市會寧縣及寧夏部分地區居民。",
+      "what": "地震造成至少61人死亡、121人受傷，房屋受損，搜救進行中（BBC引中國官媒；傷者數據為央視、損毀房屋為新華社）。",
+      "when": "2026年12月14日當地時間5時13分發生。",
+      "sources": [
+        {
+          "name": "BBC",
+          "title": "China earthquake kills 61 as rescuers search for survivors in freezing weather",
+          "url": "https://www.bbc.co.uk/news/articles/c6p9d30727jro"
+        },
+        {
+          "name": "Dawn",
+          "title": "5.4-magnitude earthquake in northwestern China kills 61, injures 121",
+          "url": "https://www.dawn.com/news/2051146/54-magnitude-earthquake-in-northwestern-china-kills-61-injures-121"
+        },
+        {
+          "name": "Bangkok Post",
+          "title": "China earthquake kills 61, injures 121",
+          "url": "https://www.bangkokpost.com/world/3372205/china-earthquake-kills-61-injures-121"
+        }
+      ],
+      "updated": null,
+      "first_published": "2026-12-14T17:05:00+08:00",
+      "published": "2026-12-14T17:05:00+08:00"
+    },
     {
       "id": "tw-cpc-oil-1214",
       "tab": "tw",
@@ -113,147 +196,6 @@
         "type": "事實更正",
         "note": "改為「宣布完成談判、尚未簽署」，宣布日改為12月12日（渥太華時間），「去年」改為2025年。"
       }
-    },
-    {
-      "id": "tw-nurse-ratio-law-1211",
-      "tab": "tw",
-      "category": "健康醫療",
-      "status": "完整版",
-      "title": "三班護病比納入《醫療機構設置標準》　醫學中心2027年5月1日起先實施",
-      "summary": "衛福部12月11日發布修正《醫療機構設置標準》，把2024年3月起實施的三班護病比標準寫入法規。醫學中心白班1比6、小夜1比9、大夜1比11；區域醫院為1比7、1比11、1比13；地區醫院為1比10、1比13、1比15。實施分階段：醫學中心2027年5月1日起，區域醫院2028年1月1日起，地區醫院與花東、離島、原住民族及公告資源不足地區2028年5月1日起（衛福部）。",
-      "who": "醫院護理人員與住院病人；醫學中心、區域醫院、地區醫院。",
-      "what": "三班護病比標準正式入法，各層級醫院急性一般病床須依規定配置護理人力（衛福部）。",
-      "when": "2026年12月11日發布修正；醫學中心2027年5月1日、區域醫院2028年1月1日、地區醫院等2028年5月1日起實施。",
-      "sources": [
-        {
-          "name": "衛生福利部",
-          "title": "衛福部修正《醫療機構設置標準》 三班護病比正式入法公告",
-          "url": "https://www.mohw.gov.tw/cp-16-88751-1.html"
-        },
-        {
-          "name": "中央社",
-          "title": "三班護病比正式入法　醫學中心2027年5月率先上路",
-          "url": "https://www.cna.com.tw/news/ahel/202612120076.aspx"
-        }
-      ],
-      "updated": null,
-      "first_published": "2026-12-12T17:04:00+08:00",
-      "published": "2026-12-12T17:04:00+08:00"
-    },
-    {
-      "id": "tw-child-care-subsidy-2027",
-      "tab": "tw",
-      "category": "工作",
-      "status": "完整版",
-      "title": "勞動部：2027年企業托育補助元旦起開放線上申請　托兒設施補助上限提高到150萬元",
-      "summary": "勞動部12月11日表示，2026年度企業托育補助申請已超過千件；2027年度新制預計1月1日上路，並開放線上申請。主要調整：新增專任護理人員、廚工與行政人員人事費補助，每人每月最高6,000元、每人每年最高7萬2,000元，各類最多補助1人、合計最多3人；已設置托兒設施的每年補助上限由100萬元提高為150萬元（勞動部）。",
-      "who": "設有或打算設置托兒設施的事業單位，以及受僱員工。",
-      "what": "企業托育補助新增人事費項目，托兒設施每年補助上限由100萬元提高到150萬元（勞動部）。",
-      "when": "2026年12月11日公布；2027年1月1日預計上路並開放線上申請。",
-      "sources": [
-        {
-          "name": "勞動部",
-          "title": "115年度企業托育補助今年申請突破千件，116年度企業托育再升級，明年元旦起開放線上申請",
-          "url": "https://www.mol.gov.tw/1607/1632/1633/102520/"
-        }
-      ],
-      "updated": null,
-      "first_published": "2026-12-12T17:04:00+08:00",
-      "published": "2026-12-12T17:04:00+08:00"
-    },
-    {
-      "id": "tw-cwa-rain-wind-1212",
-      "tab": "tw",
-      "category": "安全",
-      "status": "完整版",
-      "title": "氣象署發布豪雨特報與陸上強風特報　宜蘭局部大雨或豪雨，12日23時前有效",
-      "summary": "中央氣象署12月12日12時55分發布豪雨特報：東北季風影響，宜蘭縣有局部大雨或豪雨，北海岸有局部大雨機率，低窪地區慎防積水，山區慎防坍方及落石；另於16時28分發布陸上強風特報（黃色燈號），涵蓋新北、桃園、屏東、宜蘭、澎湖、連江等地局部地區。兩項特報有效至12日23時（中央氣象署）。",
-      "who": "宜蘭縣、北海岸、新北市、桃園市、屏東縣、澎湖縣、連江縣等地民眾。",
-      "what": "宜蘭縣局部大雨或豪雨；多地平均風6級以上或陣風8級以上機率（中央氣象署）。",
-      "when": "豪雨特報2026年12月12日12時55分發布、陸上強風特報16時28分發布，均有效至當日23時。",
-      "sources": [
-        {
-          "name": "中央氣象署",
-          "title": "豪雨特報",
-          "url": "https://www.cwa.gov.tw/V8/C/P/Warning/W26.html"
-        },
-        {
-          "name": "中央氣象署",
-          "title": "陸上強風特報",
-          "url": "https://www.cwa.gov.tw/V8/C/P/Warning/W25.html"
-        }
-      ],
-      "updated": null,
-      "first_published": "2026-12-12T17:04:00+08:00",
-      "published": "2026-12-12T17:04:00+08:00"
-    },
-    {
-      "id": "intl-maryland-cyber-emergency-1211",
-      "tab": "intl",
-      "category": "安全",
-      "status": "快訊・初步資訊",
-      "title": "美國馬里蘭州宣布網路攻擊緊急狀態　失業保險入口網站離線",
-      "summary": "馬里蘭州州長摩爾（Wes Moore）12月11日（週五）宣布，因AI驅動的網路攻擊進入緊急狀態。據安納托利亞通訊社報導，州政府稱這是美國首個為此類攻擊宣布緊急狀態的州；失業保險系統BEACON入口網站當天仍離線，居民無法提出新的失業給付申請或確認每週申請。同一報導另提到，勤業眾信（Deloitte）員工薪資與個資遭入侵，公司稱客戶與客戶系統未受影響。",
-      "who": "馬里蘭州領取或申請失業給付的居民。",
-      "what": "州長宣布緊急狀態；BEACON失業保險入口網站離線，無法提出新申請或確認每週申請（安納托利亞通訊社）。",
-      "when": "2026年12月11日（週五，美國時間）宣布。",
-      "sources": [
-        {
-          "name": "Anadolu Agency",
-          "title": "Maryland declares state of emergency over AI-driven cyberattacks",
-          "url": "https://www.aa.com.tr/en/americas/maryland-declares-state-of-emergency-over-ai-driven-cyberattacks/4156422"
-        },
-        {
-          "name": "CNA Singapore",
-          "title": "Maryland governor declares state of emergency amid cyberattacks on unemployment insurance system",
-          "url": "https://www.channelnewsasia.com/business/maryland-governor-declares-state-emergency-amid-cyberattacks-unemployment-insurance-system-6711551"
-        }
-      ],
-      "updated": null,
-      "first_published": "2026-12-12T17:04:00+08:00",
-      "published": "2026-12-12T17:04:00+08:00"
-    },
-    {
-      "id": "intl-ryanair-breach-1211",
-      "tab": "intl",
-      "category": "安全",
-      "status": "快訊・初步資訊",
-      "title": "瑞安航空證實第三方支付業者資料外洩　約50萬名客戶個資受影響",
-      "summary": "瑞安航空（Ryanair）12月11日（週五）發表聲明，證實經由第三方支付業者Apexx發生資料外洩，約50萬名客戶個資受影響；據半島電視台引述公司說法，未外洩付款資訊。瑞安表示正通知受影響客戶，並採取措施保護這些訂位，且在問題完全解決前Apexx不會處理瑞安的任何付款。同一報導另提到，Wizz Air稱有未經授權第三方取得與客戶帳號相關的電子郵件地址。",
-      "who": "瑞安航空客戶。",
-      "what": "約50萬名客戶個資外洩，航空公司稱未涉及付款資訊（瑞安航空聲明，據半島電視台）。",
-      "when": "2026年12月11日（週五）發表聲明。",
-      "sources": [
-        {
-          "name": "Al Jazeera English",
-          "title": "Ryanair confirms data breach affecting 500,000 customers",
-          "url": "https://www.aljazeera.com/news/2026/12/12/ryanair-confirms-data-breach-affecting-500000-customers"
-        }
-      ],
-      "updated": null,
-      "first_published": "2026-12-12T17:04:00+08:00",
-      "published": "2026-12-12T17:04:00+08:00"
-    },
-    {
-      "id": "intl-serbia-explosives-plant-1212",
-      "tab": "intl",
-      "category": "安全",
-      "status": "快訊・初步資訊",
-      "title": "塞爾維亞炸藥工廠爆炸　據報約300人受傷、地方宣布緊急狀態",
-      "summary": "塞爾維亞一處名為「第一火花」（Prva Iskra）的炸藥工廠，在12月12日凌晨約3時30分傳出巨大爆炸，位置距首都貝爾格勒約28公里。據法新社引述醫護人士，約有300人受傷；當地的歐布瑞諾瓦奇市政府已宣布進入緊急狀態，要求巴瑞克（Baric）聚落居民立刻離開，醫院也在準備收治傷患。實際傷亡與起因尚待官方進一步說明（中央社綜合法新社、美聯社報導）。",
-      "who": "貝爾格勒西南方歐布瑞諾瓦奇市居民。",
-      "what": "炸藥工廠爆炸，當地宣布緊急狀態、附近聚落居民須撤離；傷者約300人（法新社，據中央社）。",
-      "when": "2026年12月12日凌晨約3時30分（當地時間，據美聯社，中央社綜合報導）。",
-      "sources": [
-        {
-          "name": "中央社",
-          "title": "塞爾維亞炸藥廠傳爆炸300傷　當局宣布緊急狀態居民急撤",
-          "url": "https://www.cna.com.tw/news/aopl/202612120097.aspx"
-        }
-      ],
-      "updated": null,
-      "first_published": "2026-12-12T17:04:00+08:00",
-      "published": "2026-12-12T17:04:00+08:00"
     }
   ]
 }
