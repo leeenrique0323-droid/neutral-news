@@ -379,6 +379,24 @@
       "url": "https://udn.com/news/story/7266/9939271",
       "what_was_wrong": "原稿標題與摘要寫成「放寬第2型糖尿病GLP-1藥物給付」，容易讓人以為整類GLP-1藥物都放寬。聯合報與太報引健保署參議張惠萍的說法：這次放寬的是含semaglutide成分的注射劑（如胰妥讚），其他同類藥品要等藥廠同意擴增給付，健保署才依程序辦理。原稿也把門檻寫成「大於8.5%調整為大於8.0%」，來源原文為「高於」。",
       "correction": "標題、摘要、分項改為只指胰妥讚（semaglutide），註明其他同類藥品尚待藥廠同意；門檻改為「高於8.5%調為高於8.0%」；補上太報來源。"
+    },
+    {
+      "date": "2026-12-15",
+      "type": "用語調整",
+      "item_title": "國防部：2027年起教育召集改為每年1次、每次14天　被選上者連續4年受召，滿4次不再召",
+      "item_id": "tw-reservist-training-yearly-116",
+      "url": "https://www.cna.com.tw/news/aipl/202612150104.aspx",
+      "what_was_wrong": "原分類為「生活」。國防政策項目，改歸政治。",
+      "correction": "分類改為「政治」，標題與內文未改。"
+    },
+    {
+      "date": "2026-12-15",
+      "type": "用語調整",
+      "item_title": "美國在G20峰會期間與印度、越南簽署臨時貿易協定　越南將取消多數美國商品關稅",
+      "item_id": "intl-us-india-vietnam-trade-deals-1215",
+      "url": "https://www.bbc.co.uk/news/articles/cm62pex2d7q0o",
+      "what_was_wrong": "原分類為「財經」。美越協定含約10億美元國防裝備採購與核反應器技術合作，依含安全內容歸政治的處理改歸政治。",
+      "correction": "分類改為「政治」，標題與內文未改。"
     }
   ]
 }
