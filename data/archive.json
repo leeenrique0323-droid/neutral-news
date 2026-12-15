@@ -1,6 +1,117 @@
 {
-  "updated": "2026-12-14T17:05:28+08:00",
+  "updated": "2026-12-15T17:05:56+08:00",
   "items": [
+    {
+      "id": "tw-cpc-oil-1214",
+      "tab": "tw",
+      "category": "財經",
+      "title": "中油：12月14日至20日汽柴油價格不調整　92無鉛每公升31.2元",
+      "summary": "中油12月12日宣布，14日零時起到20日晚上12時，汽油、柴油牌價都維持不變：92無鉛31.2元、95無鉛32.7元、98無鉛34.7元、超級柴油29.9元（每公升）。據經濟部發布的中油新聞稿，政府擴大減徵貨物稅，加上中油本週再補貼，汽油合計吸收5.4元、柴油5.1元；2月28日至12月13日專案穩定措施累計吸收約378.3億元，國內油價已31度凍漲、6度緩漲。",
+      "who": "開車、騎機車加油的民眾與使用柴油的業者。",
+      "what": "12/14–12/20 汽柴油價格凍漲；92無鉛31.2元、95無鉛32.7元、98無鉛34.7元、超柴29.9元（每公升，據中油）。",
+      "when": "2026年12月14日零時至12月20日晚上12時。",
+      "sources": [
+        {
+          "name": "中央社",
+          "title": "國際油價震盪　中油：14日起汽柴油價格不調整",
+          "url": "https://www.cna.com.tw/news/ahel/202612120127.aspx"
+        },
+        {
+          "name": "經濟部（台灣中油新聞稿）",
+          "title": "平穩物價 照顧民生 中油汽、柴油吸收5.4元及5.1元 12/14-12/20汽、柴油價格維持不調整",
+          "url": "https://www.moea.gov.tw/MNS/populace/news/News.aspx?kind=1&menu_id=40&news_id=124833"
+        }
+      ],
+      "status": "完整版",
+      "updated": null,
+      "first_published": "2026-12-13T17:09:00+08:00",
+      "published": "2026-12-13T17:09:00+08:00",
+      "valid_until": "2026-12-20",
+      "evergreen": true,
+      "related": [
+        {
+          "id": "tw-cpc-oil-1207"
+        }
+      ],
+      "archived": "2026-12-15T17:05:56+08:00",
+      "archive_reason": "過期：首次發布日已滿兩個日曆日"
+    },
+    {
+      "id": "tw-rent-subsidy-116-0101",
+      "tab": "tw",
+      "category": "財經",
+      "title": "116年300億元中央擴大租金補貼：新申請戶2027年1月1日上午9時起受理，舊戶免另外申請",
+      "summary": "據內政部國土管理署公告，2027年（民國116年）新申請戶自1月1日（週五）上午9時起受理，到12月31日（週五）下午5時止，以線上申請為主。舊戶由國土署直接帶入、免另外申請，但須在原租約消滅後3個月內補上2027年仍有效的新租約。家庭成員個別持有未滿40平方公尺的共有房屋、且其他共有人非家庭成員，才算無自有房屋（剛好40平方公尺不算）。頂樓加蓋、違建等不符資格，據中央社報導高雄市政府說明。",
+      "who": "想申請租金補貼的租屋族，以及已領補貼的舊戶。",
+      "what": "新戶2027年1月1日上午9時至12月31日下午5時可申請；舊戶由國土署帶入、免另外申請，但要補2027年仍有效的新租約（據內政部國土管理署公告）。",
+      "when": "2027年1月1日上午9時起至12月31日下午5時止受理。",
+      "sources": [
+        {
+          "name": "中央社",
+          "title": "高雄116年中央擴大租金補貼　新戶元旦開放申請",
+          "url": "https://www.cna.com.tw/news/aloc/202612130071.aspx"
+        },
+        {
+          "name": "內政部國土管理署（行政院公報）",
+          "title": "116年300億元中央擴大租金補貼專案計畫租金補貼受理申請公告",
+          "url": "https://gazette.nat.gov.tw/egFront/eguploadpubWrapper?metaid=168845&file=/EG_FileManager/eguploadpub/eg032189/ch02/type3/gov10/num5/Eg.htm"
+        }
+      ],
+      "status": "完整版",
+      "updated": "2026-12-13T09:15:00+08:00",
+      "first_published": "2026-12-13T17:09:00+08:00",
+      "published": "2026-12-13T17:09:00+08:00",
+      "corrected": {
+        "date": "2026-12-13",
+        "type": "事實更正",
+        "note": "共有住宅條件改為照國土署公告原文（未滿40平方公尺且其他共有人非家庭成員），並補上受理截止時間與舊戶補租約期限。"
+      },
+      "archived": "2026-12-15T17:05:56+08:00",
+      "archive_reason": "過期：首次發布日已滿兩個日曆日"
+    },
+    {
+      "id": "intl-canada-india-trade-deal-1213",
+      "tab": "intl",
+      "category": "財經",
+      "title": "加拿大與印度宣布完成貿易協議談判　總理卡尼稱95%以上貿易的關稅將調降或取消",
+      "summary": "加拿大總理卡尼12月12日（週六晚間，渥太華時間）在歡迎來訪的印度總理莫迪時宣布，兩國完成貿易協議談判，95%以上貿易的關稅將調降或取消。協議還要定稿、尚未簽署，細節未公布；CBC引貿易部長說文本正做法律審查。簽署時間說法不一：CBC稱預計年底前，Indian Express引官員稱目標2027年。AFP稱2025年雙邊商品與服務貿易額303億加幣，雙方承諾2030年前擴大到700億加幣。",
+      "who": "加拿大與印度的進出口業者及相關產業。",
+      "what": "宣布完成談判，95%以上貿易的關稅將調降或取消；協議尚待定稿與簽署，細節未公布（AFP、CBC）。",
+      "when": "12月12日（週六，渥太華時間）宣布完成談判；簽署與生效日期未定，各報導說法不一。",
+      "sources": [
+        {
+          "name": "Dawn（AFP）",
+          "title": "Canada, India agree to slash or eliminate most tariffs: Carney",
+          "url": "https://www.dawn.com/news/2050935/canada-india-agree-to-slash-or-eliminate-most-tariffs-carney"
+        },
+        {
+          "name": "CNA Singapore",
+          "title": "Canada, India agree to slash or eliminate most tariffs: Carney",
+          "url": "https://www.channelnewsasia.com/world/indian-prime-minister-canada-trade-deal-6712346"
+        },
+        {
+          "name": "CBC News",
+          "title": "Carney says Canada has concluded free trade negotiations with India as PM Modi visits",
+          "url": "https://www.cbc.ca/news/politics/carney-canada-india-modi-bilateral-meeting-diplomatic-ties-9.7459282"
+        },
+        {
+          "name": "The Indian Express",
+          "title": "India, Canada wrap up trade deal talks, targets Rs 4.6 lakh crore bilateral trade by 2030",
+          "url": "https://indianexpress.com/article/india/india-canada-trade-deal-rs-4-66-lakh-crore-bilateral-2030-modi-carney-11003536/"
+        }
+      ],
+      "status": "快訊・初步資訊",
+      "updated": "2026-12-13T09:15:00+08:00",
+      "first_published": "2026-12-13T17:09:00+08:00",
+      "published": "2026-12-13T17:09:00+08:00",
+      "corrected": {
+        "date": "2026-12-13",
+        "type": "事實更正",
+        "note": "改為「宣布完成談判、尚未簽署」，宣布日改為12月12日（渥太華時間），「去年」改為2025年。"
+      },
+      "archived": "2026-12-15T17:05:56+08:00",
+      "archive_reason": "過期：首次發布日已滿兩個日曆日"
+    },
     {
       "id": "tw-nurse-ratio-law-1211",
       "tab": "tw",

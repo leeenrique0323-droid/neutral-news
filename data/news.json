@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-14T17:05:55+08:00",
+  "updated": "2026-12-15T17:06:25+08:00",
   "categories": [
     "政治",
     "財經",
@@ -9,6 +9,105 @@
     "安全"
   ],
   "items": [
+    {
+      "id": "tw-cdc-flu-vaccine-65-0105",
+      "tab": "tw",
+      "category": "健康醫療",
+      "status": "完整版",
+      "title": "疾管署：2027年1月5日起　公費加強型流感疫苗擴大到全國65歲以上、本季還沒打流感疫苗的長者",
+      "summary": "疾管署12月15日宣布放寬公費加強型流感疫苗資格：自2027年1月5日起，由原本只提供安養、長期照顧（服務）等機構內的65歲以上長者，擴大為全國65歲以上、本季尚未接種流感疫苗的長者，也就是民國51年12月31日（含）以前出生者。疾管署說明，加強型疫苗是把抗原含量提高到標準型的4倍或加入佐劑，以引發較強的免疫反應；本季疫苗10月1日開打，到12月14日為止沒有嚴重不良事件通報。疾管署統計，本季已累計流感併發重症990例、死亡246例。",
+      "who": "全國65歲以上、本季尚未接種流感疫苗的長者（民國51年12月31日以前出生）。",
+      "what": "公費加強型流感疫苗對象，由機構內的65歲以上長者，放寬為全國65歲以上、本季還沒接種流感疫苗者（疾管署）。",
+      "when": "2027年1月5日起。",
+      "sources": [
+        {
+          "name": "衛生福利部",
+          "title": "2027年1月5日起擴大加強型流感疫苗公費對象至全國 65 歲以上尚未接種本季流感疫苗之長者",
+          "url": "https://www.mohw.gov.tw/cp-16-88772-1.html"
+        }
+      ],
+      "updated": null,
+      "first_published": "2026-12-15T17:05:00+08:00",
+      "published": "2026-12-15T17:05:00+08:00"
+    },
+    {
+      "id": "tw-reservist-training-yearly-116",
+      "tab": "tw",
+      "category": "生活",
+      "status": "快訊・初步資訊",
+      "title": "國防部：2027年起教育召集改為每年1次、每次14天　被選上者連續4年受召，滿4次不再召",
+      "summary": "據中央社報導，國防部全民防衛動員署副署長吳來益12月15日在記者會說明，國軍教育召集自2027年起由每2年1次改成每年1次、每次14天，被選充者會連續4年受召，累計滿4次後系統即解除選充，不會有第5次。選員依部隊需求，由電腦按階級、專長、退伍年限與召訓紀錄媒合，不是抽籤。跨縣市受召者隨召集令附乘車票證，目前沒有規劃高鐵票證。國防部每年12月上網公告次年度期程，12月下旬寄發預告書。目前僅見媒體報導，尚未開啟國防部公告原文。",
+      "who": "被選充教育召集的後備軍人。",
+      "what": "教召頻率由每2年1次改為每年1次、每次14天，連續4年、滿4次後不再召集；跨縣市召集附乘車票證（國防部全民防衛動員署副署長吳來益，據中央社）。",
+      "when": "2027年（116年）起；每年12月公告次年度期程、12月下旬寄發預告書。",
+      "sources": [
+        {
+          "name": "中央社",
+          "title": "教召116年起改為1年1次 選員方式、交通補助一次看",
+          "url": "https://www.cna.com.tw/news/aipl/202612150104.aspx"
+        },
+        {
+          "name": "中央社",
+          "title": "國軍教召明年起1年1次連續4年 國防部：維持三不變",
+          "url": "https://www.cna.com.tw/news/aipl/202612150099.aspx"
+        }
+      ],
+      "updated": null,
+      "first_published": "2026-12-15T17:05:00+08:00",
+      "published": "2026-12-15T17:05:00+08:00"
+    },
+    {
+      "id": "intl-us-india-vietnam-trade-deals-1215",
+      "tab": "intl",
+      "category": "財經",
+      "status": "快訊・初步資訊",
+      "title": "美國在G20峰會期間與印度、越南簽署臨時貿易協定　越南將取消多數美國商品關稅",
+      "summary": "BBC報導，美國總統川普12月15日在邁阿密G20峰會場邊，分別與印度、越南簽署臨時貿易協定。公視引雙方聯合聲明與白宮說明：越南將取消大多數美國工業與農產品的進口關稅，並採購20架波音新機；BBC報導美方對越南商品的稅率川普未說明。印度方面，川普稱協定價值至少5,000億美元；據DW，印度商工部長戈亞爾表示乳製品、禽肉、穀物等敏感農產品受保護，美國貿易代表署先前宣布協定完成後印度商品關稅上限為17%。",
+      "who": "美國、印度、越南的進出口業者與相關產業。",
+      "what": "越南取消大多數美國工、農產品進口關稅並採購波音飛機（公視引聯合聲明、白宮；BBC）；美印簽署臨時協定，川普稱價值至少5,000億美元（BBC、DW）。",
+      "when": "2026年12月15日簽署（G20峰會期間，美國邁阿密）。",
+      "sources": [
+        {
+          "name": "BBC",
+          "title": "US signs trade deals with Vietnam and India at G20",
+          "url": "https://www.bbc.co.uk/news/articles/cm62pex2d7q0o"
+        },
+        {
+          "name": "公視新聞",
+          "title": "取消美製品關稅、採購波音飛機 美國越南貿易協定重點一次看",
+          "url": "https://news.pts.org.tw/article/840127"
+        },
+        {
+          "name": "DW",
+          "title": "India and US sign interim trade deal, eye $500 billion target by 2030",
+          "url": "https://www.dw.com/en/india-and-us-sign-interim-trade-deal-eye-500-billion-target-by-2030/live-80225792"
+        }
+      ],
+      "updated": null,
+      "first_published": "2026-12-15T17:05:00+08:00",
+      "published": "2026-12-15T17:05:00+08:00"
+    },
+    {
+      "id": "intl-peru-dengue-emergency-1214",
+      "tab": "intl",
+      "category": "健康醫療",
+      "status": "快訊・初步資訊",
+      "title": "秘魯因登革熱病例激增宣布衛生緊急狀態　涵蓋全國、為期90天",
+      "summary": "Asharq Al-Awsat引法新社報導，秘魯12月13日（週日）宣布衛生緊急狀態，措施刊登在政府公報，為期90天，範圍包括全國24個大區（departments）與鄰近首都利馬的卡亞俄省，要求採取行動防止疫情擴大。秘魯衛生部資料顯示，截至12月10日登革熱通報154,415例、193人死亡；前一年為39,211例、56人死亡。衛生官員認為病例增加與聖嬰現象帶來的高溫和降雨有關。",
+      "who": "秘魯全國居民。",
+      "what": "宣布為期90天的衛生緊急狀態，涵蓋24個大區與卡亞俄省（據Asharq Al-Awsat引法新社；病例數為秘魯衛生部資料）。",
+      "when": "2026年12月13日（當地時間週日）宣布，為期90天。",
+      "sources": [
+        {
+          "name": "Asharq Al-Awsat",
+          "title": "Peru Declares 90-day Health Emergency over Dengue",
+          "url": "https://english.aawsat.com/node/5352464"
+        }
+      ],
+      "updated": null,
+      "first_published": "2026-12-15T17:05:00+08:00",
+      "published": "2026-12-15T17:05:00+08:00"
+    },
     {
       "id": "tw-nhi-glp1-1214",
       "tab": "tw",
@@ -94,7 +193,7 @@
       "title": "中國甘肅白銀市會寧縣地震　據中國官媒報導至少61人死亡、121人受傷",
       "summary": "BBC報導，中國官媒稱12月14日當地時間5時13分，甘肅省白銀市會寧縣發生地震，震源深度10公里。中央社引官方消息：甘肅59人罹難、116人受傷，寧夏2人罹難、5人受傷，合計61死、121傷；新華社稱逾6,300間房屋受損。規模：中國地震台網測定5.8，美國地質調查所（USGS）測得5.4（據3News）。甘肅省撥款2,000萬人民幣救災，搜救受降雪與低溫影響。",
       "who": "甘肅省白銀市會寧縣及寧夏部分地區居民。",
-      "what": "地震造成至少61人死亡（甘肅59、寧夏2）、121人受傷（甘肅116、寧夏5），房屋受損，搜救進行中（BBC、中央社引官方消息；損毀房屋為新華社）。",
+      "what": "地震造成至少61人死亡（甘肅59、寧夏2）、121人受傷（甘肅116、寧夏5），房屋受損，搜救進行中（BBC、中央社引官方消息；損毀房屋為新華社）。公視12月15日報導最新統計62人罹難、100多人受傷，逾7千人無家可歸（公視綜合報導）。",
       "when": "2026年12月14日當地時間5時13分發生。",
       "sources": [
         {
@@ -121,116 +220,16 @@
           "name": "3News",
           "title": "Earthquake in northwest China kills at least 39 in Gansu and Ningxia",
           "url": "https://3news.com/news/world/china-earthquake-northwest-39-dead"
+        },
+        {
+          "name": "公視新聞",
+          "title": "中國甘肅規模5.8地震已釀62死 災區降雪、道路結冰救援難",
+          "url": "https://news.pts.org.tw/article/840061"
         }
       ],
-      "updated": "2026-12-14T17:11:07+08:00",
+      "updated": "2026-12-15T17:05:00+08:00",
       "first_published": "2026-12-14T17:05:00+08:00",
       "published": "2026-12-14T17:05:00+08:00"
-    },
-    {
-      "id": "tw-cpc-oil-1214",
-      "tab": "tw",
-      "category": "財經",
-      "title": "中油：12月14日至20日汽柴油價格不調整　92無鉛每公升31.2元",
-      "summary": "中油12月12日宣布，14日零時起到20日晚上12時，汽油、柴油牌價都維持不變：92無鉛31.2元、95無鉛32.7元、98無鉛34.7元、超級柴油29.9元（每公升）。據經濟部發布的中油新聞稿，政府擴大減徵貨物稅，加上中油本週再補貼，汽油合計吸收5.4元、柴油5.1元；2月28日至12月13日專案穩定措施累計吸收約378.3億元，國內油價已31度凍漲、6度緩漲。",
-      "who": "開車、騎機車加油的民眾與使用柴油的業者。",
-      "what": "12/14–12/20 汽柴油價格凍漲；92無鉛31.2元、95無鉛32.7元、98無鉛34.7元、超柴29.9元（每公升，據中油）。",
-      "when": "2026年12月14日零時至12月20日晚上12時。",
-      "sources": [
-        {
-          "name": "中央社",
-          "title": "國際油價震盪　中油：14日起汽柴油價格不調整",
-          "url": "https://www.cna.com.tw/news/ahel/202612120127.aspx"
-        },
-        {
-          "name": "經濟部（台灣中油新聞稿）",
-          "title": "平穩物價 照顧民生 中油汽、柴油吸收5.4元及5.1元 12/14-12/20汽、柴油價格維持不調整",
-          "url": "https://www.moea.gov.tw/MNS/populace/news/News.aspx?kind=1&menu_id=40&news_id=124833"
-        }
-      ],
-      "status": "完整版",
-      "updated": null,
-      "first_published": "2026-12-13T17:09:00+08:00",
-      "published": "2026-12-13T17:09:00+08:00",
-      "valid_until": "2026-12-20",
-      "evergreen": true,
-      "related": [
-        {
-          "id": "tw-cpc-oil-1207"
-        }
-      ]
-    },
-    {
-      "id": "tw-rent-subsidy-116-0101",
-      "tab": "tw",
-      "category": "財經",
-      "title": "116年300億元中央擴大租金補貼：新申請戶2027年1月1日上午9時起受理，舊戶免另外申請",
-      "summary": "據內政部國土管理署公告，2027年（民國116年）新申請戶自1月1日（週五）上午9時起受理，到12月31日（週五）下午5時止，以線上申請為主。舊戶由國土署直接帶入、免另外申請，但須在原租約消滅後3個月內補上2027年仍有效的新租約。家庭成員個別持有未滿40平方公尺的共有房屋、且其他共有人非家庭成員，才算無自有房屋（剛好40平方公尺不算）。頂樓加蓋、違建等不符資格，據中央社報導高雄市政府說明。",
-      "who": "想申請租金補貼的租屋族，以及已領補貼的舊戶。",
-      "what": "新戶2027年1月1日上午9時至12月31日下午5時可申請；舊戶由國土署帶入、免另外申請，但要補2027年仍有效的新租約（據內政部國土管理署公告）。",
-      "when": "2027年1月1日上午9時起至12月31日下午5時止受理。",
-      "sources": [
-        {
-          "name": "中央社",
-          "title": "高雄116年中央擴大租金補貼　新戶元旦開放申請",
-          "url": "https://www.cna.com.tw/news/aloc/202612130071.aspx"
-        },
-        {
-          "name": "內政部國土管理署（行政院公報）",
-          "title": "116年300億元中央擴大租金補貼專案計畫租金補貼受理申請公告",
-          "url": "https://gazette.nat.gov.tw/egFront/eguploadpubWrapper?metaid=168845&file=/EG_FileManager/eguploadpub/eg032189/ch02/type3/gov10/num5/Eg.htm"
-        }
-      ],
-      "status": "完整版",
-      "updated": "2026-12-13T09:15:00+08:00",
-      "first_published": "2026-12-13T17:09:00+08:00",
-      "published": "2026-12-13T17:09:00+08:00",
-      "corrected": {
-        "date": "2026-12-13",
-        "type": "事實更正",
-        "note": "共有住宅條件改為照國土署公告原文（未滿40平方公尺且其他共有人非家庭成員），並補上受理截止時間與舊戶補租約期限。"
-      }
-    },
-    {
-      "id": "intl-canada-india-trade-deal-1213",
-      "tab": "intl",
-      "category": "財經",
-      "title": "加拿大與印度宣布完成貿易協議談判　總理卡尼稱95%以上貿易的關稅將調降或取消",
-      "summary": "加拿大總理卡尼12月12日（週六晚間，渥太華時間）在歡迎來訪的印度總理莫迪時宣布，兩國完成貿易協議談判，95%以上貿易的關稅將調降或取消。協議還要定稿、尚未簽署，細節未公布；CBC引貿易部長說文本正做法律審查。簽署時間說法不一：CBC稱預計年底前，Indian Express引官員稱目標2027年。AFP稱2025年雙邊商品與服務貿易額303億加幣，雙方承諾2030年前擴大到700億加幣。",
-      "who": "加拿大與印度的進出口業者及相關產業。",
-      "what": "宣布完成談判，95%以上貿易的關稅將調降或取消；協議尚待定稿與簽署，細節未公布（AFP、CBC）。",
-      "when": "12月12日（週六，渥太華時間）宣布完成談判；簽署與生效日期未定，各報導說法不一。",
-      "sources": [
-        {
-          "name": "Dawn（AFP）",
-          "title": "Canada, India agree to slash or eliminate most tariffs: Carney",
-          "url": "https://www.dawn.com/news/2050935/canada-india-agree-to-slash-or-eliminate-most-tariffs-carney"
-        },
-        {
-          "name": "CNA Singapore",
-          "title": "Canada, India agree to slash or eliminate most tariffs: Carney",
-          "url": "https://www.channelnewsasia.com/world/indian-prime-minister-canada-trade-deal-6712346"
-        },
-        {
-          "name": "CBC News",
-          "title": "Carney says Canada has concluded free trade negotiations with India as PM Modi visits",
-          "url": "https://www.cbc.ca/news/politics/carney-canada-india-modi-bilateral-meeting-diplomatic-ties-9.7459282"
-        },
-        {
-          "name": "The Indian Express",
-          "title": "India, Canada wrap up trade deal talks, targets Rs 4.6 lakh crore bilateral trade by 2030",
-          "url": "https://indianexpress.com/article/india/india-canada-trade-deal-rs-4-66-lakh-crore-bilateral-2030-modi-carney-11003536/"
-        }
-      ],
-      "status": "快訊・初步資訊",
-      "updated": "2026-12-13T09:15:00+08:00",
-      "first_published": "2026-12-13T17:09:00+08:00",
-      "published": "2026-12-13T17:09:00+08:00",
-      "corrected": {
-        "date": "2026-12-13",
-        "type": "事實更正",
-        "note": "改為「宣布完成談判、尚未簽署」，宣布日改為12月12日（渥太華時間），「去年」改為2025年。"
-      }
     }
   ]
 }
