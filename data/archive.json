@@ -1,6 +1,135 @@
 {
-  "updated": "2026-12-15T17:05:56+08:00",
+  "updated": "2026-12-16T17:08:15+08:00",
   "items": [
+    {
+      "id": "tw-nhi-glp1-1214",
+      "tab": "tw",
+      "category": "健康醫療",
+      "status": "快訊・初步資訊",
+      "title": "健保署：2027年1月1日起放寬第2型糖尿病用藥胰妥讚（semaglutide）給付　糖化血色素門檻由高於8.5%調為高於8.0%",
+      "summary": "健保署參議張惠萍向媒體說明：第2型糖尿病用藥胰妥讚（含semaglutide成分的注射劑，商品名Ozempic）的給付條件，自2027年1月1日起放寬，特定患者的糖化血色素（HbA1c）給付門檻由高於8.5%調為高於8.0%，心血管疾病相關條件也明確化。健保署預估約2,600人受惠、增加藥費約1.24億元，胰妥讚每支支付價由3,585元調為3,283元。其他同類藥品要待藥廠同意擴增給付，健保署才依程序辦理。目前僅有媒體轉述，尚未開啟健保署公告原文。",
+      "who": "符合給付條件、使用胰妥讚（semaglutide注射劑）的第2型糖尿病患者（健保署預估約2,600人）。",
+      "what": "特定患者的糖化血色素（HbA1c）給付門檻由高於8.5%調為高於8.0%，心血管疾病相關給付條件明確化；胰妥讚每支支付價由3,585元調為3,283元（健保署參議張惠萍，據中央社、聯合報、太報）。",
+      "when": "2027年（116年）1月1日起生效。",
+      "sources": [
+        {
+          "name": "中央社",
+          "title": "健保放寬糖尿病GLP-1藥物給付　116年上路逾千人受惠",
+          "url": "https://www.cna.com.tw/news/ahel/202612140120.aspx"
+        },
+        {
+          "name": "聯合新聞網",
+          "title": "糖友治療福音！健保明年放寬GLP-1藥物給付 2600人受惠、挹注1.24億元",
+          "url": "https://udn.com/news/story/7266/9939271"
+        },
+        {
+          "name": "太報",
+          "title": "健保擴大糖尿病用藥給付！估2600人受惠　藥費增1.24億",
+          "url": "https://www.taisounds.com/news/content/92/315141"
+        }
+      ],
+      "updated": "2026-12-14T17:11:07+08:00",
+      "first_published": "2026-12-14T17:05:00+08:00",
+      "published": "2026-12-14T17:05:00+08:00",
+      "corrected": {
+        "date": "2026-12-14",
+        "type": "事實更正",
+        "note": "標題與內文原寫成「GLP-1藥物」整類放寬，改為只限含semaglutide成分的胰妥讚；門檻用詞改為「高於」。"
+      },
+      "archived": "2026-12-16T17:08:15+08:00",
+      "archive_reason": "過期：首次發布日已滿兩個日曆日"
+    },
+    {
+      "id": "intl-japan-food-tax-cut-1214",
+      "tab": "intl",
+      "category": "財經",
+      "status": "完整版",
+      "title": "日本國會通過法案：2027年4月起食品消費稅由8%降至1%、為期兩年，並設現金補助",
+      "summary": "日本國會12月14日通過法案，自2027年4月起兩年內把食品消費稅調降到1%，並設與收入掛鉤的現金補助。參議院表決為126票對117票；補助每人2027、2028年度最高2.5萬日圓，2029年度起提高到10萬日圓，約3,400萬人可能適用。海峽時報稱預估兩年稅收減少約10兆日圓，屬媒體估計，政府尚未說明補足財源的方式。餐廳內用餐點稅率仍為10%（NHK）；Japan Times稱適用範圍為食品與不含酒精的飲料。",
+      "who": "日本消費者、領取補助的中低收入勞工，以及食品與餐飲業者。",
+      "what": "食品消費稅降至1%、為期兩年；收入掛鉤現金補助；餐廳內用餐點仍為10%（海峽時報、NHK、Japan Times、Japan Forward）。",
+      "when": "2027年4月起實施，12月14日通過。",
+      "sources": [
+        {
+          "name": "中央社",
+          "title": "日本參議院通過減稅法案　消費稅將首度調降",
+          "url": "https://www.cna.com.tw/news/aopl/202612140102.aspx"
+        },
+        {
+          "name": "Straits Times",
+          "title": "Japan enacts 2-year food tax cut, cash aid amid rising prices",
+          "url": "https://www.straitstimes.com/asia/east-asia/japan-enacts-2-year-food-tax-cut-cash-aid-amid-rising-prices"
+        },
+        {
+          "name": "Japan Times",
+          "title": "Takaichi's consumption tax cut bill clears Upper House despite committee rejection",
+          "url": "https://www.japantimes.co.jp/news/2026/12/14/japan/politics/tax-cut-bill-passed-in-upper-house/"
+        },
+        {
+          "name": "Japan Forward",
+          "title": "Food Tax Cut Becomes Law After Rare Upper House Reversal",
+          "url": "https://japan-forward.com/japan-enacts-first-consumption-tax-cut-rare-upper-house-reversal/"
+        },
+        {
+          "name": "NHK WORLD-JAPAN",
+          "title": "Japan nears passage of consumption tax cut on food",
+          "url": "https://www3.nhk.or.jp/nhkworld/news/20261211de90438/"
+        }
+      ],
+      "updated": "2026-12-14T17:11:07+08:00",
+      "first_published": "2026-12-14T17:05:00+08:00",
+      "published": "2026-12-14T17:05:00+08:00",
+      "archived": "2026-12-16T17:08:15+08:00",
+      "archive_reason": "過期：首次發布日已滿兩個日曆日"
+    },
+    {
+      "id": "intl-china-gansu-quake-1214",
+      "tab": "intl",
+      "category": "安全",
+      "status": "快訊・初步資訊",
+      "title": "中國甘肅白銀市會寧縣地震　據中國官媒報導至少61人死亡、121人受傷",
+      "summary": "BBC報導，中國官媒稱12月14日當地時間5時13分，甘肅省白銀市會寧縣發生地震，震源深度10公里。中央社引官方消息：甘肅59人罹難、116人受傷，寧夏2人罹難、5人受傷，合計61死、121傷；新華社稱逾6,300間房屋受損。規模：中國地震台網測定5.8，美國地質調查所（USGS）測得5.4（據3News）。甘肅省撥款2,000萬人民幣救災，搜救受降雪與低溫影響。",
+      "who": "甘肅省白銀市會寧縣及寧夏部分地區居民。",
+      "what": "地震造成至少61人死亡（甘肅59、寧夏2）、121人受傷（甘肅116、寧夏5），房屋受損，搜救進行中（BBC、中央社引官方消息；損毀房屋為新華社）。公視12月15日報導最新統計62人罹難、100多人受傷，逾7千人無家可歸（公視綜合報導）。",
+      "when": "2026年12月14日當地時間5時13分發生。",
+      "sources": [
+        {
+          "name": "BBC",
+          "title": "China earthquake kills 61 as rescuers search for survivors in freezing weather",
+          "url": "https://www.bbc.co.uk/news/articles/c6p9d30727jro"
+        },
+        {
+          "name": "Dawn",
+          "title": "5.4-magnitude earthquake in northwestern China kills 61, injures 121",
+          "url": "https://www.dawn.com/news/2051146/54-magnitude-earthquake-in-northwestern-china-kills-61-injures-121"
+        },
+        {
+          "name": "Bangkok Post",
+          "title": "China earthquake kills 61, injures 121",
+          "url": "https://www.bangkokpost.com/world/3372205/china-earthquake-kills-61-injures-121"
+        },
+        {
+          "name": "中央社",
+          "title": "甘肅會寧5.8規模地震　增至61人罹難121人受傷",
+          "url": "https://www.cna.com.tw/news/acn/202612140132.aspx"
+        },
+        {
+          "name": "3News",
+          "title": "Earthquake in northwest China kills at least 39 in Gansu and Ningxia",
+          "url": "https://3news.com/news/world/china-earthquake-northwest-39-dead"
+        },
+        {
+          "name": "公視新聞",
+          "title": "中國甘肅規模5.8地震已釀62死 災區降雪、道路結冰救援難",
+          "url": "https://news.pts.org.tw/article/840061"
+        }
+      ],
+      "updated": "2026-12-15T17:05:00+08:00",
+      "first_published": "2026-12-14T17:05:00+08:00",
+      "published": "2026-12-14T17:05:00+08:00",
+      "archived": "2026-12-16T17:08:15+08:00",
+      "archive_reason": "過期：首次發布日已滿兩個日曆日"
+    },
     {
       "id": "tw-cpc-oil-1214",
       "tab": "tw",
