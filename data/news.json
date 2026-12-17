@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-16T17:08:15+08:00",
+  "updated": "2026-12-17T17:09:05+08:00",
   "categories": [
     "政治",
     "財經",
@@ -9,6 +9,110 @@
     "安全"
   ],
   "items": [
+    {
+      "id": "tw-social-allowance-raise-1228",
+      "tab": "tw",
+      "category": "財經",
+      "status": "完整版",
+      "title": "老農津貼、國民年金與六大社福津貼調增並追溯到2026年7月　差額12月28日至31日免申請匯入",
+      "summary": "行政院12月17日拍板，國民年金、老農津貼與六大社福津貼等8項給付一起調高，並追溯自2026年7月1日起算，衛福部估約318萬人受惠，經費215億元由中央負擔。據農業部，老農津貼每月由8,110元調為1萬元，7至11月差額最多9,450元於12月28日至30日補發。據衛福部，國民年金老年等基本保障由4,049元調為5,000元，身障年金基本保障由5,437元調為6,715元；六大社福津貼調增23.5%，弱勢兒少每人每月至少5,000元。差額由勞保局等直接匯入原帳戶，不必申請。",
+      "who": "領取老農津貼、國民年金基本保障與六大社福津貼的民眾（衛福部估約318萬人）。",
+      "what": "8項社福津貼調增並追溯至2026年7月1日；差額主動匯入原領款帳戶，免申請（據衛福部、農業部）。",
+      "when": "差額於2026年12月28日至31日入帳（老農津貼12月28日至30日）；老農津貼12月份1萬元於2027年1月20日發放（據農業部）。",
+      "sources": [
+        {
+          "name": "衛生福利部",
+          "title": "社福津貼全面調增 318萬人受惠 追溯今年7月起調增 免申請、年底前入帳",
+          "url": "https://www.mohw.gov.tw/cp-16-88782-1.html"
+        },
+        {
+          "name": "農業部",
+          "title": "老農津貼追溯自115年7月起調增至1萬元 差額補發將於年底前入帳",
+          "url": "https://www.moa.gov.tw/theme_data.php?theme=news&sub_theme=agri&id=10366"
+        },
+        {
+          "name": "中央社",
+          "title": "老農、身障等8大社福津貼28日起補發 調增金額、入帳方式一次了解",
+          "url": "https://www.cna.com.tw/news/ahel/202612170124.aspx"
+        }
+      ],
+      "updated": null,
+      "first_published": "2026-12-17T17:08:00+08:00",
+      "published": "2026-12-17T17:08:00+08:00"
+    },
+    {
+      "id": "intl-eu-india-trade-deal-1216",
+      "tab": "intl",
+      "category": "財經",
+      "status": "快訊・初步資訊",
+      "title": "歐盟與印度在布魯塞爾簽署貿易協定　仍須歐洲議會批准",
+      "summary": "據BBC與France 24，歐盟與印度12月16日在布魯塞爾簽署談判近20年的貿易協定。BBC報導，協定將開放超過96%的歐盟輸印度貿易與99%的印度輸歐盟貿易，涵蓋近20億人口的市場；協定仍須歐洲議會同意。France 24指出，電機設備、汽車、紡織與農食品產業可望受影響。",
+      "who": "歐盟27國與印度的出口商、進口商與消費者。",
+      "what": "歐盟與印度簽署貿易協定，大幅降低雙邊貿易障礙；尚待歐洲議會批准（據BBC）。",
+      "when": "2026年12月16日於布魯塞爾簽署；生效日未公布。",
+      "sources": [
+        {
+          "name": "BBC News",
+          "title": "India and EU sign 'mother of all deals' as Trump reshapes global trade",
+          "url": "https://www.bbc.co.uk/news/articles/c61wrrqwve1do"
+        },
+        {
+          "name": "France 24",
+          "title": "EU, India sign 'mother of all trade deals'",
+          "url": "https://www.france24.com/en/eu-india-sign-mother-of-all-trade-deals"
+        }
+      ],
+      "updated": null,
+      "first_published": "2026-12-17T17:08:00+08:00",
+      "published": "2026-12-17T17:08:00+08:00"
+    },
+    {
+      "id": "intl-indonesia-rate-hike-1216",
+      "tab": "intl",
+      "category": "財經",
+      "status": "快訊・初步資訊",
+      "title": "印尼央行連續第2個月升息0.25個百分點　基準利率調至6.25%",
+      "summary": "據海峽時報轉載路透社報導，印尼央行12月16日將7天期附買回利率調高0.25個百分點至6.25%，另外兩項政策利率也同幅調高，是連續第二個月升息，自5月以來累計升息1.5個百分點。印尼央行副總裁Destry Damayanti表示，此舉是為穩定她認為被低估的印尼盾，並防範2027年的輸入性通膨。印尼11月通膨率為3.01%。",
+      "who": "印尼的借款人、存款人與企業。",
+      "what": "印尼央行升息0.25個百分點，基準利率6.25%（據海峽時報／路透社）。",
+      "when": "2026年12月16日宣布。",
+      "sources": [
+        {
+          "name": "The Straits Times",
+          "title": "Indonesia central bank surprises with rate hike to defend ‘too cheap’ rupiah",
+          "url": "https://www.straitstimes.com/business/indonesia-central-bank-surprises-with-rate-hike-to-defend-too-cheap-rupiah"
+        }
+      ],
+      "related": [
+        {
+          "id": "intl-indonesia-rate-hike-1118"
+        }
+      ],
+      "updated": null,
+      "first_published": "2026-12-17T17:08:00+08:00",
+      "published": "2026-12-17T17:08:00+08:00"
+    },
+    {
+      "id": "intl-nigeria-grid-blackout-1216",
+      "tab": "intl",
+      "category": "生活",
+      "status": "快訊・初步資訊",
+      "title": "奈及利亞全國電網崩潰　全國停電",
+      "summary": "據BBC報導，奈及利亞獨立系統營運機構（NISO）表示，全國電網於當地時間12月16日13時05分崩潰，起因是4條輸電線同時跳脫，使電網失去超過838百萬瓦發電量，影響全國逾2.4億人口。NISO表示正在恢復供電並穩定系統；恢復時間尚未公布。BBC指出，奈及利亞電網在2026年1月曾於4天內兩度崩潰。",
+      "who": "奈及利亞全國民眾與企業。",
+      "what": "全國電網崩潰造成全國停電，電力營運機構正在搶修（據BBC引述NISO）。",
+      "when": "2026年12月16日當地時間13時05分開始；恢復時間未公布。",
+      "sources": [
+        {
+          "name": "BBC News",
+          "title": "Nigeria hit by nationwide blackout after power grid collapse",
+          "url": "https://www.bbc.co.uk/news/articles/cqx2eegnde7zo"
+        }
+      ],
+      "updated": null,
+      "first_published": "2026-12-17T17:08:00+08:00",
+      "published": "2026-12-17T17:08:00+08:00"
+    },
     {
       "id": "tw-traffic-fine-road-safety-0101",
       "tab": "tw",
@@ -86,115 +190,6 @@
       "updated": null,
       "first_published": "2026-12-16T17:07:00+08:00",
       "published": "2026-12-16T17:07:00+08:00"
-    },
-    {
-      "id": "tw-cdc-flu-vaccine-65-0105",
-      "tab": "tw",
-      "category": "健康醫療",
-      "status": "完整版",
-      "title": "疾管署：2027年1月5日起　公費加強型流感疫苗擴大到全國65歲以上、本季還沒打流感疫苗的長者",
-      "summary": "疾管署12月15日宣布放寬公費加強型流感疫苗資格：自2027年1月5日起，由原本只提供安養、長期照顧（服務）等機構內的65歲以上長者，擴大為全國65歲以上、本季尚未接種流感疫苗的長者，也就是民國51年12月31日（含）以前出生者。疾管署說明，加強型疫苗是把抗原含量提高到標準型的4倍或加入佐劑，以引發較強的免疫反應；本季疫苗10月1日開打，到12月14日為止沒有嚴重不良事件通報。疾管署統計，本季已累計流感併發重症990例、死亡246例。",
-      "who": "全國65歲以上、本季尚未接種流感疫苗的長者（民國51年12月31日以前出生）。",
-      "what": "公費加強型流感疫苗對象，由機構內的65歲以上長者，放寬為全國65歲以上、本季還沒接種流感疫苗者（疾管署）。",
-      "when": "2027年1月5日起。",
-      "sources": [
-        {
-          "name": "衛生福利部",
-          "title": "2027年1月5日起擴大加強型流感疫苗公費對象至全國 65 歲以上尚未接種本季流感疫苗之長者",
-          "url": "https://www.mohw.gov.tw/cp-16-88772-1.html"
-        }
-      ],
-      "updated": null,
-      "first_published": "2026-12-15T17:05:00+08:00",
-      "published": "2026-12-15T17:05:00+08:00"
-    },
-    {
-      "id": "tw-reservist-training-yearly-116",
-      "tab": "tw",
-      "category": "政治",
-      "status": "快訊・初步資訊",
-      "title": "國防部：2027年起教育召集改為每年1次、每次14天　被選上者連續4年受召，滿4次不再召",
-      "summary": "據中央社報導，國防部全民防衛動員署副署長吳來益12月15日在記者會說明，國軍教育召集自2027年起由每2年1次改成每年1次、每次14天，被選充者會連續4年受召，累計滿4次後系統即解除選充，不會有第5次。選員依部隊需求，由電腦按階級、專長、退伍年限與召訓紀錄媒合，不是抽籤。跨縣市受召者隨召集令附乘車票證，目前沒有規劃高鐵票證。國防部每年12月上網公告次年度期程，12月下旬寄發預告書。目前僅見媒體報導，尚未開啟國防部公告原文。",
-      "who": "被選充教育召集的後備軍人。",
-      "what": "教召頻率由每2年1次改為每年1次、每次14天，連續4年、滿4次後不再召集；跨縣市召集附乘車票證（國防部全民防衛動員署副署長吳來益，據中央社）。",
-      "when": "2027年（116年）起；每年12月公告次年度期程、12月下旬寄發預告書。",
-      "sources": [
-        {
-          "name": "中央社",
-          "title": "教召116年起改為1年1次 選員方式、交通補助一次看",
-          "url": "https://www.cna.com.tw/news/aipl/202612150104.aspx"
-        },
-        {
-          "name": "中央社",
-          "title": "國軍教召明年起1年1次連續4年 國防部：維持三不變",
-          "url": "https://www.cna.com.tw/news/aipl/202612150099.aspx"
-        }
-      ],
-      "updated": null,
-      "first_published": "2026-12-15T17:05:00+08:00",
-      "published": "2026-12-15T17:05:00+08:00",
-      "corrected": {
-        "date": "2026-12-15",
-        "type": "用語調整",
-        "note": "分類由「生活」改為「政治」；國防政策項目，改歸政治。標題與內文未改。"
-      }
-    },
-    {
-      "id": "intl-us-india-vietnam-trade-deals-1215",
-      "tab": "intl",
-      "category": "政治",
-      "status": "快訊・初步資訊",
-      "title": "美國在G20峰會期間與印度、越南簽署臨時貿易協定　越南將取消多數美國商品關稅",
-      "summary": "BBC報導，美國總統川普12月15日在邁阿密G20峰會場邊，分別與印度、越南簽署臨時貿易協定。公視引雙方聯合聲明與白宮說明：越南將取消大多數美國工業與農產品的進口關稅，並採購20架波音新機；BBC報導美方對越南商品的稅率川普未說明。印度方面，川普稱協定價值至少5,000億美元；據DW，印度商工部長戈亞爾表示乳製品、禽肉、穀物等敏感農產品受保護，美國貿易代表署先前宣布協定完成後印度商品關稅上限為17%。",
-      "who": "美國、印度、越南的進出口業者與相關產業。",
-      "what": "越南取消大多數美國工、農產品進口關稅並採購波音飛機（公視引聯合聲明、白宮；BBC）；美印簽署臨時協定，川普稱價值至少5,000億美元（BBC、DW）。",
-      "when": "2026年12月15日簽署（G20峰會期間，美國邁阿密）。",
-      "sources": [
-        {
-          "name": "BBC",
-          "title": "US signs trade deals with Vietnam and India at G20",
-          "url": "https://www.bbc.co.uk/news/articles/cm62pex2d7q0o"
-        },
-        {
-          "name": "公視新聞",
-          "title": "取消美製品關稅、採購波音飛機 美國越南貿易協定重點一次看",
-          "url": "https://news.pts.org.tw/article/840127"
-        },
-        {
-          "name": "DW",
-          "title": "India and US sign interim trade deal, eye $500 billion target by 2030",
-          "url": "https://www.dw.com/en/india-and-us-sign-interim-trade-deal-eye-500-billion-target-by-2030/live-80225792"
-        }
-      ],
-      "updated": null,
-      "first_published": "2026-12-15T17:05:00+08:00",
-      "published": "2026-12-15T17:05:00+08:00",
-      "corrected": {
-        "date": "2026-12-15",
-        "type": "用語調整",
-        "note": "分類由「財經」改為「政治」；美越協定含約10億美元國防裝備採購與核反應器技術合作，依含安全內容歸政治的處理改歸政治。標題與內文未改。"
-      }
-    },
-    {
-      "id": "intl-peru-dengue-emergency-1214",
-      "tab": "intl",
-      "category": "健康醫療",
-      "status": "快訊・初步資訊",
-      "title": "秘魯因登革熱病例激增宣布衛生緊急狀態　涵蓋全國、為期90天",
-      "summary": "Asharq Al-Awsat引法新社報導，秘魯12月13日（週日）宣布衛生緊急狀態，措施刊登在政府公報，為期90天，範圍包括全國24個大區（departments）與鄰近首都利馬的卡亞俄省，要求採取行動防止疫情擴大。秘魯衛生部資料顯示，截至12月10日登革熱通報154,415例、193人死亡；前一年為39,211例、56人死亡。衛生官員認為病例增加與聖嬰現象帶來的高溫和降雨有關。",
-      "who": "秘魯全國居民。",
-      "what": "宣布為期90天的衛生緊急狀態，涵蓋24個大區與卡亞俄省（據Asharq Al-Awsat引法新社；病例數為秘魯衛生部資料）。",
-      "when": "2026年12月13日（當地時間週日）宣布，為期90天。",
-      "sources": [
-        {
-          "name": "Asharq Al-Awsat",
-          "title": "Peru Declares 90-day Health Emergency over Dengue",
-          "url": "https://english.aawsat.com/node/5352464"
-        }
-      ],
-      "updated": null,
-      "first_published": "2026-12-15T17:05:00+08:00",
-      "published": "2026-12-15T17:05:00+08:00"
     }
   ]
 }
