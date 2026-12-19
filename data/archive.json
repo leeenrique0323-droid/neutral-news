@@ -1,6 +1,118 @@
 {
-  "updated": "2026-12-18T17:11:02+08:00",
+  "updated": "2026-12-19T17:06:08+08:00",
   "items": [
+    {
+      "id": "tw-social-allowance-raise-1228",
+      "tab": "tw",
+      "category": "財經",
+      "status": "完整版",
+      "title": "老農津貼、國民年金與六大社福津貼調增並追溯到2026年7月　差額12月28日至31日免申請匯入",
+      "summary": "行政院12月17日拍板，國民年金、老農津貼與六大社福津貼等8項給付一起調高，並追溯自2026年7月1日起算，衛福部估約318萬人受惠，經費215億元由中央負擔。據農業部，老農津貼每月由8,110元調為1萬元，7至11月差額最多9,450元於12月28日至30日補發。據衛福部，國民年金老年等基本保障由4,049元調為5,000元，身障年金基本保障由5,437元調為6,715元；六大社福津貼調增23.5%，弱勢兒少每人每月至少5,000元。差額由勞保局等直接匯入原帳戶，不必申請。",
+      "who": "領取老農津貼、國民年金基本保障與六大社福津貼的民眾（衛福部估約318萬人）。",
+      "what": "8項社福津貼調增並追溯至2026年7月1日；差額主動匯入原領款帳戶，免申請（據衛福部、農業部）。",
+      "when": "差額於2026年12月28日至31日入帳（老農津貼12月28日至30日）；老農津貼12月份1萬元於2027年1月20日發放（據農業部）。",
+      "sources": [
+        {
+          "name": "衛生福利部",
+          "title": "社福津貼全面調增 318萬人受惠 追溯今年7月起調增 免申請、年底前入帳",
+          "url": "https://www.mohw.gov.tw/cp-16-88782-1.html"
+        },
+        {
+          "name": "農業部",
+          "title": "老農津貼追溯自115年7月起調增至1萬元 差額補發將於年底前入帳",
+          "url": "https://www.moa.gov.tw/theme_data.php?theme=news&sub_theme=agri&id=10366"
+        },
+        {
+          "name": "中央社",
+          "title": "老農、身障等8大社福津貼28日起補發 調增金額、入帳方式一次了解",
+          "url": "https://www.cna.com.tw/news/ahel/202612170124.aspx"
+        }
+      ],
+      "updated": null,
+      "first_published": "2026-12-17T17:08:00+08:00",
+      "published": "2026-12-17T17:08:00+08:00",
+      "archived": "2026-12-19T17:06:08+08:00",
+      "archive_reason": "過期：首次發布日已滿兩個日曆日"
+    },
+    {
+      "id": "intl-eu-india-trade-deal-1216",
+      "tab": "intl",
+      "category": "財經",
+      "status": "快訊・初步資訊",
+      "title": "歐盟與印度在布魯塞爾簽署貿易協定　仍須歐洲議會批准",
+      "summary": "據BBC與France 24，歐盟與印度12月16日在布魯塞爾簽署談判近20年的貿易協定。BBC報導，協定將開放超過96%的歐盟輸印度貿易與99%的印度輸歐盟貿易，涵蓋近20億人口的市場；協定仍須歐洲議會同意。France 24指出，電機設備、汽車、紡織與農食品產業可望受影響。",
+      "who": "歐盟27國與印度的出口商、進口商與消費者。",
+      "what": "歐盟與印度簽署貿易協定，大幅降低雙邊貿易障礙；尚待歐洲議會批准（據BBC）。",
+      "when": "2026年12月16日於布魯塞爾簽署；生效日未公布。",
+      "sources": [
+        {
+          "name": "BBC News",
+          "title": "India and EU sign 'mother of all deals' as Trump reshapes global trade",
+          "url": "https://www.bbc.co.uk/news/articles/c61wrrqwve1do"
+        },
+        {
+          "name": "France 24",
+          "title": "EU, India sign 'mother of all trade deals'",
+          "url": "https://www.france24.com/en/eu-india-sign-mother-of-all-trade-deals"
+        }
+      ],
+      "updated": null,
+      "first_published": "2026-12-17T17:08:00+08:00",
+      "published": "2026-12-17T17:08:00+08:00",
+      "archived": "2026-12-19T17:06:08+08:00",
+      "archive_reason": "過期：首次發布日已滿兩個日曆日"
+    },
+    {
+      "id": "intl-indonesia-rate-hike-1216",
+      "tab": "intl",
+      "category": "財經",
+      "status": "快訊・初步資訊",
+      "title": "印尼央行連續第2個月升息0.25個百分點　基準利率調至6.25%",
+      "summary": "據海峽時報轉載路透社報導，印尼央行12月16日將7天期附買回利率調高0.25個百分點至6.25%，另外兩項政策利率也同幅調高，是連續第二個月升息，自5月以來累計升息1.5個百分點。印尼央行副總裁Destry Damayanti表示，此舉是為穩定她認為被低估的印尼盾，並防範2027年的輸入性通膨。印尼11月通膨率為3.01%。",
+      "who": "印尼的借款人、存款人與企業。",
+      "what": "印尼央行升息0.25個百分點，基準利率6.25%（據海峽時報／路透社）。",
+      "when": "2026年12月16日宣布。",
+      "sources": [
+        {
+          "name": "The Straits Times",
+          "title": "Indonesia central bank surprises with rate hike to defend ‘too cheap’ rupiah",
+          "url": "https://www.straitstimes.com/business/indonesia-central-bank-surprises-with-rate-hike-to-defend-too-cheap-rupiah"
+        }
+      ],
+      "related": [
+        {
+          "id": "intl-indonesia-rate-hike-1118"
+        }
+      ],
+      "updated": null,
+      "first_published": "2026-12-17T17:08:00+08:00",
+      "published": "2026-12-17T17:08:00+08:00",
+      "archived": "2026-12-19T17:06:08+08:00",
+      "archive_reason": "過期：首次發布日已滿兩個日曆日"
+    },
+    {
+      "id": "intl-nigeria-grid-blackout-1216",
+      "tab": "intl",
+      "category": "生活",
+      "status": "快訊・初步資訊",
+      "title": "奈及利亞全國電網崩潰　全國停電",
+      "summary": "據BBC報導，奈及利亞獨立系統營運機構（NISO）表示，全國電網於當地時間12月16日13時05分崩潰，起因是4條輸電線同時跳脫，使電網失去超過838百萬瓦發電量，影響全國逾2.4億人口。NISO表示正在恢復供電並穩定系統；恢復時間尚未公布。BBC指出，奈及利亞電網在2026年1月曾於4天內兩度崩潰。",
+      "who": "奈及利亞全國民眾與企業。",
+      "what": "全國電網崩潰造成全國停電，電力營運機構正在搶修（據BBC引述NISO）。",
+      "when": "2026年12月16日當地時間13時05分開始；恢復時間未公布。",
+      "sources": [
+        {
+          "name": "BBC News",
+          "title": "Nigeria hit by nationwide blackout after power grid collapse",
+          "url": "https://www.bbc.co.uk/news/articles/cqx2eegnde7zo"
+        }
+      ],
+      "updated": null,
+      "first_published": "2026-12-17T17:08:00+08:00",
+      "published": "2026-12-17T17:08:00+08:00",
+      "archived": "2026-12-19T17:06:08+08:00",
+      "archive_reason": "過期：首次發布日已滿兩個日曆日"
+    },
     {
       "id": "tw-traffic-fine-road-safety-0101",
       "tab": "tw",
