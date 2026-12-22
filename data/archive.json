@@ -1,6 +1,229 @@
 {
-  "updated": "2026-12-21T17:12:37+08:00",
+  "updated": "2026-12-22T17:07:59+08:00",
   "items": [
+    {
+      "id": "tw-fuel-price-freeze-1221",
+      "tab": "tw",
+      "category": "財經",
+      "status": "完整版",
+      "title": "12月21日起中油與台塑石化汽柴油均不調整　中油累計32度凍漲",
+      "summary": "經濟部轉載台灣中油公告，2026年12月21日凌晨0時至27日24時，汽柴油零售價維持不變：92無鉛每公升31.2元、95無鉛32.7元、98無鉛34.7元、超級柴油29.9元。本期政府擴大減徵貨物稅吸收汽柴油各3.7元與2.1元，中油另行加碼吸收0.8元及2.1元，合計吸收4.5元與4.2元；自2月28日至12月20日止，中油累計擴大吸收約383.2億元，國內油價共32度凍漲、6度緩漲。據中央社，台塑石化加盟站21日凌晨1時起亦不變，連14週凍漲，超級柴油為29.7元。",
+      "who": "全台汽機車與柴油車輛用油民眾及運輸業者。",
+      "what": "中油與台塑石化12月21日起汽柴油均維持原價，92無鉛31.2元、95無鉛32.7元、98無鉛34.7元，超級柴油中油29.9元、台塑29.7元（據經濟部／中油、中央社）。",
+      "when": "2026年12月21日凌晨起（中油0時至27日24時、台塑1時起）。",
+      "valid_until": "2026-12-27",
+      "sources": [
+        {
+          "name": "中央社",
+          "title": "中油：21日起汽柴油價格不調整　累計吸收約383億元",
+          "url": "https://www.cna.com.tw/news/afe/202612190152.aspx"
+        },
+        {
+          "name": "經濟部",
+          "title": "平穩物價 照顧民生 中油汽、柴油吸收4.5元及4.2元 12/21-12/27汽、柴油價格維持不調整 國內油價已32度凍漲",
+          "url": "https://www.moea.gov.tw/MNS/populace/news/News.aspx?kind=1&menu_id=40&news_id=124897"
+        },
+        {
+          "name": "中央社",
+          "title": "台塑石化：21日起汽柴油不漲價",
+          "url": "https://www.cna.com.tw/news/afe/202612200079.aspx"
+        }
+      ],
+      "updated": null,
+      "first_published": "2026-12-20T17:06:00+08:00",
+      "published": "2026-12-20T17:06:00+08:00",
+      "archived": "2026-12-22T17:07:59+08:00",
+      "archive_reason": "過期：首次發布日已滿兩個日曆日"
+    },
+    {
+      "id": "tw-taoyuan-apartment-repair-1031",
+      "tab": "tw",
+      "category": "生活",
+      "status": "快訊・初步資訊",
+      "title": "桃園舊公寓微型修繕補助延至2027年10月31日　已受理58件",
+      "summary": "據中央社引述桃園市政府建管處12月20日新聞稿，桃園舊公寓微型修繕補助申請期程延至2027年10月31日（民國116年10月31日），協助老舊公寓修繕公共空間並成立自主管理組織。補助涵蓋樓梯間粉刷、清洗水塔、清理化糞池及更換對講機等項目。建管處統計目前共受理58案，其中28案已完成管理組織報備並申領行政作業費，共用設施修繕有6案進入評估、4案結案補助。桃園市府並將公寓大廈修繕補助總預算由新台幣4,200萬元提高至8,000萬元。",
+      "who": "桃園市符合資格的老舊公寓住戶及社區。",
+      "what": "老舊公寓公設修繕（如清洗水塔、更新對講機、粉刷樓梯間與清化糞池）補助延至2027年10月31日截止（據中央社引述桃園市建管處）。",
+      "when": "受理期限延至2027年10月31日。",
+      "sources": [
+        {
+          "name": "中央社",
+          "title": "桃園舊公寓微型修繕補助　延長至116年10月底",
+          "url": "https://www.cna.com.tw/news/aloc/202612200088.aspx"
+        }
+      ],
+      "updated": null,
+      "first_published": "2026-12-20T17:06:00+08:00",
+      "published": "2026-12-20T17:06:00+08:00",
+      "archived": "2026-12-22T17:07:59+08:00",
+      "archive_reason": "過期：首次發布日已滿兩個日曆日"
+    },
+    {
+      "id": "tw-theme-park-shuttle-guide-1220",
+      "tab": "tw",
+      "category": "安全",
+      "status": "快訊・初步資訊",
+      "title": "觀光署訂定遊園車自主管理指引　納管25家觀光遊樂業園區車輛",
+      "summary": "針對2026年3月南投杉林溪園區電動接駁車墜谷造成1死7傷事故，據中央社報導，交通部觀光署已訂定觀光遊樂業遊園車自主管理指引並函知縣市政府與業者，將目前領有執照且營運中的25家觀光遊樂業園區遊園車納入管理，內容涵蓋車輛養護、駕駛培訓、場域動線及保險等項目。觀光署指出，業者均已依指引訂出安全規範，待法制作業完備後將正式公告並由中央與地方督導；另預計2027年下半年訂定管理注意事項，是否增訂罰則待研究案結束後評估。",
+      "who": "全台25家領有觀光遊樂業執照的遊樂園區業者及搭乘園區接駁車的遊客。",
+      "what": "觀光署已訂定遊園車自主管理指引並函發地方政府及25家業者，涵蓋車輛、駕駛訓練、場域與保險，後續待法制作業完成後對外公告（據中央社）。",
+      "when": "2026年12月20日報導；管理注意事項預計2027年下半年訂定。",
+      "sources": [
+        {
+          "name": "中央社",
+          "title": "遊園車管理指引出爐 納管25家業者車輛",
+          "url": "https://www.cna.com.tw/news/ahel/202612200019.aspx"
+        }
+      ],
+      "updated": null,
+      "first_published": "2026-12-20T17:06:00+08:00",
+      "published": "2026-12-20T17:06:00+08:00",
+      "archived": "2026-12-22T17:07:59+08:00",
+      "archive_reason": "過期：首次發布日已滿兩個日曆日"
+    },
+    {
+      "id": "intl-us-small-importer-tariff-refund-1218",
+      "tab": "intl",
+      "category": "財經",
+      "status": "快訊・初步資訊",
+      "title": "美法院命60天內更新退稅系統　中小進口商可望追回最高300億美元關稅",
+      "summary": "據Korea Herald報導，美國曼哈頓聯邦法院法官伊頓（Richard Eaton）於12月18日下令聯邦政府在60天內調整電子退稅系統，開放先前被排除的中小進口商申請退還遭美國最高法院判為違法課徵的《國際緊急經濟權力法》（IEEPA）關稅。川普政府同日同意啟動相關作業，這項裁定可望讓數萬家未個別提告的中小企業追回最高300億美元稅款。美政府於法庭文件指出正評估就先前裁定上訴，但法官表明不傾向因上訴暫緩退稅實施。",
+      "who": "曾繳納美國IEEPA關稅但先前未能透過系統申請退稅的中小型進口商。",
+      "what": "美國聯邦法院命政府60天內更新電子退稅系統，讓未個別提告的中小進口商可申請退回違法課徵的IEEPA關稅，總額最高估達300億美元（據Korea Herald）。",
+      "when": "2026年12月18日裁定，須於60天內完成系統更新。",
+      "sources": [
+        {
+          "name": "Korea Herald",
+          "title": "US to expand Trump tariff refunds for small importers",
+          "url": "https://www.koreaherald.com/article/10974986"
+        }
+      ],
+      "updated": null,
+      "first_published": "2026-12-20T17:06:00+08:00",
+      "published": "2026-12-20T17:06:00+08:00",
+      "archived": "2026-12-22T17:07:59+08:00",
+      "archive_reason": "過期：首次發布日已滿兩個日曆日"
+    },
+    {
+      "id": "intl-australia-home-affairs-cyber-1220",
+      "tab": "intl",
+      "category": "安全",
+      "status": "快訊・初步資訊",
+      "title": "澳洲內政部遭網路攻擊　暫關部分非核心線上表單與入口網站",
+      "summary": "據中央社及英國《衛報》報導，澳洲內政部12月20日在官網發布公告，證實正處理一起波及部分「非核心」線上服務的資安事件；為求審慎，調查期間已暫時下線部分線上表單與入口網站，並在可行範圍提供替代管道讓民眾繼續辦理業務。前一日澳洲大型零售商Kmart與連鎖超市Aldi亦分別通報遇駭；《衛報》指出，近數週全澳已有超過60家機構與企業遭網路攻擊波及，聯邦當局正追查是否與犯罪組織有關。",
+      "who": "使用澳洲內政部線上表單與入口網站的民眾與申請人。",
+      "what": "澳洲內政部因網路安全事件預防性暫時關閉部分非核心線上表單與入口網站，並安排替代措施（據中央社、衛報）。",
+      "when": "2026年12月20日公告。",
+      "sources": [
+        {
+          "name": "中央社",
+          "title": "澳洲內政部遇網攻　暫關部分線上表單與入口網站",
+          "url": "https://www.cna.com.tw/news/aopl/202612200025.aspx"
+        },
+        {
+          "name": "The Guardian",
+          "title": "Home affairs, Aldi, Kmart among latest affected by cyber-attacks as Australia braces for more",
+          "url": "https://www.theguardian.com/australia-news/2026/dec/20/home-affairs-aldi-kmart-among-latest-affected-by-cyber-attacks-as-australia-braces-for-more"
+        }
+      ],
+      "updated": null,
+      "first_published": "2026-12-20T17:06:00+08:00",
+      "published": "2026-12-20T17:06:00+08:00",
+      "archived": "2026-12-22T17:07:59+08:00",
+      "archive_reason": "過期：首次發布日已滿兩個日曆日"
+    },
+    {
+      "id": "intl-jac-maextro-ev-recall-1219",
+      "tab": "intl",
+      "category": "安全",
+      "status": "快訊・初步資訊",
+      "title": "中國江淮汽車召回25,321輛尊界電動車　因煞車踏板設計瑕疵",
+      "summary": "據《南華早報》引述中國國家市場監督管理總局12月19日公告，安徽江淮汽車（JAC）因煞車踏板設計瑕疵，已開始召回25,321輛與華為合作的高階電動車品牌尊界（Maextro）車輛。受影響車款包含2025年4月至2026年9月生產的21,161輛S800轎車，以及2026年7月至10月生產的3,667輛V800多用途車與493輛V680車型。監管單位表示，該瑕疵於極端條件下恐致煞車踏板失效，江淮汽車將為車主免費更換零組件。",
+      "who": "購買受影響批次尊界（Maextro）S800、V800及V680車款的車主。",
+      "what": "江淮汽車因煞車踏板設計瑕疵召回25,321輛尊界電動車並免費更換受影響零件（據南華早報引述中國國家市場監管總局）。",
+      "when": "2026年12月19日公告啟動召回。",
+      "sources": [
+        {
+          "name": "SCMP",
+          "title": "JAC recalls over 25,000 Huawei-backed Maextro luxury EVs over brake pedal flaw",
+          "url": "https://www.scmp.com/business/china-business/article/3378749/jac-recalls-over-25000-huawei-backed-maextro-luxury-evs-over-brake-pedal-flaw"
+        }
+      ],
+      "updated": null,
+      "first_published": "2026-12-20T17:06:00+08:00",
+      "published": "2026-12-20T17:06:00+08:00",
+      "archived": "2026-12-22T17:07:59+08:00",
+      "archive_reason": "過期：首次發布日已滿兩個日曆日"
+    },
+    {
+      "id": "intl-imf-drc-755m-ebola-1218",
+      "tab": "intl",
+      "category": "財經",
+      "status": "快訊・初步資訊",
+      "title": "IMF批准撥付剛果民主共和國約7.55億美元融資　支援伊波拉疫情應對",
+      "summary": "據Africanews報導，國際貨幣基金（IMF）於12月18日完成對剛果民主共和國兩項貸款方案的審查，核准釋出約7.55億美元資金，另含增額3.9975億特別提款權（SDR），用於因應伊波拉疫情與強化未來公衛緊急整備。據通報數據，這波由罕見本迪布焦（Bundibugyo）病毒株引起的疫情已致逾1.3萬人染疫、逾6,000人死亡，目前尚無獲准疫苗或療法。IMF並促請剛果政府控管公共支出及增加稅收，指出該國債務風險維持中度。",
+      "who": "剛果民主共和國政府、醫療防疫體系及當地民眾。",
+      "what": "IMF核准撥付剛果民主共和國約7.55億美元融資，支援伊波拉疫情應對與財政穩定（據Africanews）。",
+      "when": "2026年12月18日核准。",
+      "sources": [
+        {
+          "name": "Africanews",
+          "title": "IMF unlocks 755 million dollars for DR Congo amid Ebola outbreak",
+          "url": "https://www.africanews.com/2026/12/19/imf-unlocks-755-million-dollars-for-dr-congo-amid-ebola-outbreak/"
+        }
+      ],
+      "updated": null,
+      "first_published": "2026-12-20T17:06:00+08:00",
+      "published": "2026-12-20T17:06:00+08:00",
+      "archived": "2026-12-22T17:07:59+08:00",
+      "archive_reason": "過期：首次發布日已滿兩個日曆日"
+    },
+    {
+      "id": "intl-pakistan-fuel-subsidy-end-1220",
+      "tab": "intl",
+      "category": "財經",
+      "status": "快訊・初步資訊",
+      "title": "巴基斯坦12月20日結束燃料補貼計畫　累計發放約800億盧比補助",
+      "summary": "據巴基斯坦《黎明報》引述該國資訊科技與電信部12月19日宣布，為緩和中東局勢導致油價攀升而推動的總理燃料補貼計畫，自12月20日起正式終止。政府官員稱，總理夏巴茲・夏立夫於12月14日會議評估國際油市大致回穩後拍板退場，並否認此決定源於IMF施壓。該部發言人指出，補貼自2026年9月13日開辦以來，原估經費500億盧比，最終發放約800億巴基斯坦盧比，嘉惠全國約2,000萬戶家庭（約1億人）。",
+      "who": "巴基斯坦原本登記領取燃料補貼的約2,000萬戶家庭與機車騎士。",
+      "what": "巴基斯坦總理燃料補貼計畫於12月20日終止，累計提供約800億盧比補助（據黎明報）。",
+      "when": "2026年12月20日終止。",
+      "sources": [
+        {
+          "name": "Dawn",
+          "title": "Fuel subsidy ends today; funds held for future shocks",
+          "url": "https://www.dawn.com/news/2052509/fuel-subsidy-ends-today-funds-held-for-future-shocks"
+        }
+      ],
+      "updated": null,
+      "first_published": "2026-12-20T17:06:00+08:00",
+      "published": "2026-12-20T17:06:00+08:00",
+      "archived": "2026-12-22T17:07:59+08:00",
+      "archive_reason": "過期：首次發布日已滿兩個日曆日"
+    },
+    {
+      "id": "intl-ecuador-el-nino-floods-1219",
+      "tab": "intl",
+      "category": "安全",
+      "status": "快訊・初步資訊",
+      "title": "強烈聖嬰現象釀厄瓜多爾連日豪雨暴洪　至少12人喪生",
+      "summary": "據英國《衛報》引述美聯社報導，強烈聖嬰現象在厄瓜多爾引發連日暴雨與暴洪，西部馬納比省（Manabí）12月18日傳出嚴重災情：沿海城鎮聖維森特（San Vicente）多戶民宅遭洪水沖毀，至少9人罹難；鄰近港市曼塔（Manta）另有3人喪生，合計至少12死。總統諾波亞（Daniel Noboa）表示，消防、警方與軍隊已在聖維森特展開搜救，政府亦向受災的艾斯美拉達斯、聖艾蓮娜等省及加拉巴哥群島家庭提供財務與人道援助。",
+      "who": "厄瓜多爾馬納比省及多處受豪雨洪災影響的沿海與離島居民。",
+      "what": "聖嬰現象引發豪雨暴洪造成厄瓜多爾至少12人死亡，當局展開搜救並啟動受災家庭財務與人道援助（據衛報引述美聯社）。",
+      "when": "2026年12月18日災情、12月19日報導。",
+      "sources": [
+        {
+          "name": "The Guardian",
+          "title": "At least 12 dead in Ecuador after catastrophic rains fuelled by El Niño",
+          "url": "https://www.theguardian.com/world/2026/dec/19/many-dead-ecuador-catastrophic-rains-el-nino"
+        }
+      ],
+      "updated": null,
+      "first_published": "2026-12-20T17:06:00+08:00",
+      "published": "2026-12-20T17:06:00+08:00",
+      "archived": "2026-12-22T17:07:59+08:00",
+      "archive_reason": "過期：首次發布日已滿兩個日曆日"
+    },
     {
       "id": "tw-cdc-xinjiang-mers-1219",
       "tab": "tw",
