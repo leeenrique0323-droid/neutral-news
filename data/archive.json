@@ -1,6 +1,192 @@
 {
-  "updated": "2026-12-22T17:07:59+08:00",
+  "updated": "2026-12-23T17:14:00+08:00",
   "items": [
+    {
+      "id": "tw-tra-holiday-extra-trains-1222",
+      "tab": "tw",
+      "category": "生活",
+      "status": "快訊・初步資訊",
+      "title": "行憲紀念日與元旦連假台鐵再加開10列新自強號　12月22日0時開放訂票",
+      "summary": "據中央社引述台鐵公司12月21日新聞稿，考量行憲紀念日與元旦兩個3天連假的疏運需求，台鐵將於2026年12月24、27、28、31日及2027年1月3、4日，在東、西線全線再增開10列次EMU3000型新自強號（行憲紀念日連假6列次、元旦連假4列次）。旅客可自2026年12月22日0時起，透過官網、「台鐵e訂通」APP、超商及電話語音同步訂票。台鐵原先已規劃兩連假分別加開111列次及139列次各級列車。",
+      "who": "規劃於2026年行憲紀念日連假及2027年元旦連假搭乘台鐵之旅客。",
+      "what": "台鐵再加開EMU3000型新自強號10列次（行憲紀念日連假6列次、元旦連假4列次），12月22日凌晨0時起開放網路、APP「台鐵e訂通」、超商及電話語音訂票（據中央社引述台鐵新聞稿）。",
+      "when": "2026年12月22日凌晨0時起開放訂票；加開行駛日為2026年12月24、27、28、31日及2027年1月3、4日。",
+      "valid_until": null,
+      "sources": [
+        {
+          "name": "中央社",
+          "title": "行憲紀念日連假與元旦連假 台鐵加開10列自強號",
+          "url": "https://www.cna.com.tw/news/ahel/202612210022.aspx"
+        }
+      ],
+      "updated": null,
+      "first_published": "2026-12-21T17:12:00+08:00",
+      "published": "2026-12-21T17:12:00+08:00"
+    },
+    {
+      "id": "tw-tourism-travel-agency-list-1221",
+      "tab": "tw",
+      "category": "生活",
+      "status": "快訊・初步資訊",
+      "title": "觀光署公布2026年旅行社名單　1家勒令停業、13家廢照、37家停業中",
+      "summary": "據中央社報導，交通部觀光署依《發展觀光條例》第43條公告2026年1月1日至12月20日旅行業營運狀況，共14家遭勒令停業或廢照、37家仍在停業中。其中歐巴馬旅行社因未繳足保證金遭勒令停業，且自12月4日起列為票據拒絕往來戶；另有13家遭廢止或撤銷執照（較9月名單新增豐睿旅行社）、2家保證金遭扣押、23家核准解散。觀光署提醒民眾出遊前可至官網查詢名單，慎防AI語音冒充客服詐騙，有疑慮可撥165專線。",
+      "who": "規劃寒假、春節或近期參團及向旅行社購買旅遊商品之民眾。",
+      "what": "交通部觀光署公告2026年1月1日至12月20日旅行業名單，計1家勒令停業、13家廢照或撤照、37家停業中、23家核准解散，民眾出遊前可上官網查詢確認（據中央社、交通部觀光署）。",
+      "when": "2026年12月21日公告（統計期間為2026年1月1日至12月20日）。",
+      "valid_until": null,
+      "sources": [
+        {
+          "name": "中央社",
+          "title": "14家旅行業者遭勒令停業或廢照 37家停業中",
+          "url": "https://www.cna.com.tw/news/ahel/202612210049.aspx"
+        },
+        {
+          "name": "交通部觀光署",
+          "title": "旅行業廢止或撤銷、勒令停業、票據所拒絕往來、保證金經扣押或執行、依法申請停業、依法核准解散名單",
+          "url": "https://admin.taiwan.net.tw/businessinfo/FilePage?a=24373"
+        }
+      ],
+      "updated": null,
+      "first_published": "2026-12-21T17:12:00+08:00",
+      "published": "2026-12-21T17:12:00+08:00"
+    },
+    {
+      "id": "tw-construction-migrant-workers-1221",
+      "tab": "tw",
+      "category": "工作",
+      "status": "快訊・初步資訊",
+      "title": "勞動部小組同意先開放1萬名一般營造業移工　後續視失聯率分階段放行",
+      "summary": "據中央社報導，內政部國土署向勞動部提案新增2.5萬名一般營造業移工名額，勞動部12月21日召開跨國勞動力政策協商諮詢小組會議討論。勞動部勞動力發展署署長黃齡玉表示，因營建業移工失聯率已自2023年（民國112年）的6.36%降至4.42%，委員同意先開放1萬名；後續若預防失聯措施見效、失聯率降至3.5%再開放8,000名，降至3%再開放7,000名。會議另同意國土署增聘約200名移工，從事營造業工地廢棄物及資源物回收處理工作。據統計，目前營造業移工總數約3.6萬人，其中一般營造業約1.1萬人。",
+      "who": "台灣一般營造業雇主、工地廢棄物回收處理業者及相關從業人員。",
+      "what": "勞動部跨國勞動力政策協商諮詢小組同意先開放1萬名一般營造業移工（後續視失聯率降至3.5%、3%分階段再放行8,000名與7,000名），另同意增聘約200名移工從事工地廢棄物回收處理（據中央社）。",
+      "when": "2026年12月21日會議決議，實際開放申請時程待主管機關後續公告。",
+      "valid_until": null,
+      "sources": [
+        {
+          "name": "中央社",
+          "title": "國土署提增一般營造移工2.5萬名 勞動部分階段放行",
+          "url": "https://www.cna.com.tw/news/ahel/202612210123.aspx"
+        }
+      ],
+      "updated": null,
+      "first_published": "2026-12-21T17:12:00+08:00",
+      "published": "2026-12-21T17:12:00+08:00"
+    },
+    {
+      "id": "intl-jaguar-ipace-charge-limit-1220",
+      "tab": "intl",
+      "category": "安全",
+      "status": "快訊・初步資訊",
+      "title": "捷豹I-Pace電動車因電池起火風險　英國約1.77萬輛永久限充至90%",
+      "summary": "據英國《衛報》報導，車廠捷豹路虎（JLR）通知部分2019至2021年出廠的I-Pace電動車車主，因高壓電池組存在「熱過載」（thermal overload）起火風險，須進行永久性軟體更新，將電池最高充電容量限制在90%。英國約有17,700輛I-Pace受影響，單次充電最大續航里程最多將減少約25英里（40公里）。車廠先前於今年4月曾發布暫時性警示，要求車主避免充電超過90%並遠離建築物停放，如今改為永久軟體限制措施。",
+      "who": "2019至2021年出廠之捷豹（Jaguar）I-Pace電動車車主（英國約17,700輛受影響）。",
+      "what": "捷豹路虎因高壓電池熱過載起火風險，對部分I-Pace電動車實施永久軟體更新，將充電上限固定於90%，續航里程最多減少約40公里（據The Guardian）。",
+      "when": "2026年12月20日報導，車廠已發函通知受影響車主。",
+      "valid_until": null,
+      "sources": [
+        {
+          "name": "The Guardian",
+          "title": "Thousands of Jaguar owners face EV charging limit over battery fire fears",
+          "url": "https://www.theguardian.com/business/2026/dec/20/jaguar-i-pace-ev-car-owners-charging-limit-battery-fire-risk"
+        }
+      ],
+      "updated": null,
+      "first_published": "2026-12-21T17:12:00+08:00",
+      "published": "2026-12-21T17:12:00+08:00"
+    },
+    {
+      "id": "intl-korea-kepco-rate-freeze-q1",
+      "tab": "intl",
+      "category": "財經",
+      "status": "快訊・初步資訊",
+      "title": "韓國電力公社宣布2027年第一季電價凍漲　燃料費調整單價連19季維持上限",
+      "summary": "據韓聯社報導，韓國國營韓國電力公社（KEPCO）12月21日宣布，儘管燃料成本上升且財務承壓，2027年第一季（1月至3月）電價維持不調整。作為電價關鍵組成項目的燃料費調整單價，將繼續維持在每度電（kWh）5韓元的上限，為2022年第三季以來連續第19季維持同一水準。據韓聯社引述數據，KEPCO今年1至9月淨利年減50.4%至3.63兆韓元（約27億美元），含發電子公司在內之合併總負債達209.6兆韓元。",
+      "who": "韓國全國電力用戶及企業。",
+      "what": "韓國電力公社宣布2027年第一季電價維持不調整，燃料費調整單價連續第19季維持每度5韓元上限（據Yonhap）。",
+      "when": "2026年12月21日宣布，適用2027年1月至3月。",
+      "valid_until": null,
+      "sources": [
+        {
+          "name": "Yonhap",
+          "title": "KEPCO to keep electricity rates frozen for Q1 despite rising costs",
+          "url": "https://en.yna.co.kr/view/AEN20261221001200320"
+        }
+      ],
+      "updated": null,
+      "first_published": "2026-12-21T17:12:00+08:00",
+      "published": "2026-12-21T17:12:00+08:00"
+    },
+    {
+      "id": "intl-korea-khnp-data-leak-1220",
+      "tab": "intl",
+      "category": "安全",
+      "status": "快訊・初步資訊",
+      "title": "韓國水電與核電公司遭網攻　約1.7萬名員工個資外洩、核電廠資料未受波及",
+      "summary": "據韓聯社報導，韓國國營核電營運商韓國水電與核電公司（KHNP）12月20日表示，於12月17日依政府要求執行緊急資安檢查時，發現駭客利用電子採購網站的身分驗證漏洞，於12月12日上午8時43分竊取約17,000名員工的姓名、員工編號與部門等個資。KHNP強調，核電廠安全控制網路與合作廠商核心資料皆運行於完全隔離的封閉網路，未受此次網際網路端攻擊波及；公司已通知受影響員工、封鎖惡意IP、暫停相關服務並通報主管機關。",
+      "who": "韓國水電與核電公司約17,000名員工。",
+      "what": "韓國水電與核電公司電子採購網站遭駭客入侵，導致約1.7萬名員工個資外洩，官方表示核電廠核心安全控制系統與合作商資料未受影響（據Yonhap）。",
+      "when": "2026年12月12日發生外洩、12月20日公布。",
+      "valid_until": null,
+      "sources": [
+        {
+          "name": "Yonhap",
+          "title": "(LEAD) Personal info of KHNP employees leaked, but data on nuclear power plants secure",
+          "url": "https://en.yna.co.kr/view/AEN20261220003051315"
+        }
+      ],
+      "updated": null,
+      "first_published": "2026-12-21T17:12:00+08:00",
+      "published": "2026-12-21T17:12:00+08:00"
+    },
+    {
+      "id": "intl-iran-govt-shutdown-energy-1222",
+      "tab": "intl",
+      "category": "生活",
+      "status": "快訊・初步資訊",
+      "title": "因應冬季天然氣短缺　伊朗宣布12月22日全國政府機關與學校停班停課一天",
+      "summary": "據新加坡亞洲新聞台（CNA）與土耳其安納杜魯新聞社引述伊朗國營電視台及官方伊通社（IRNA）報導，伊朗內閣為節約冬季能源與因應天然氣供應短缺，決議2026年12月22日（週二）全國政府機關與公營機構停班一天；指定銀行分行、必要公共服務與執法機關維持運作。教育機構方面，國營電視台稱大學改採線上授課、其餘各級學校停課。伊朗政府發言人莫哈傑拉尼（Fatemeh Mohajerani）表示，這是伊朗本月第三次全國性停班措施。",
+      "who": "伊朗全國公部門人員、學校師生及需洽公之民眾。",
+      "what": "伊朗內閣因冬季能源短缺，宣布12月22日全國政府機關與公營機構停班一天、各級學校停課或改線上授課，指定銀行與必要公共服務維持運作（據CNA Singapore、Anadolu Agency）。",
+      "when": "2026年12月22日（週二）實施。",
+      "valid_until": "2026-12-22",
+      "sources": [
+        {
+          "name": "CNA Singapore",
+          "title": "Iran to shut government on Tuesday to conserve fuel: State TV",
+          "url": "https://www.channelnewsasia.com/world/iran-shut-government-tuesday-conserve-fuel-6728246"
+        },
+        {
+          "name": "Anadolu Agency",
+          "title": "Iran to close government offices nationwide Tuesday to conserve energy",
+          "url": "https://www.aa.com.tr/en/middle-east/iran-to-close-government-offices-nationwide-tuesday-to-conserve-energy/4165544"
+        }
+      ],
+      "updated": null,
+      "first_published": "2026-12-21T17:12:00+08:00",
+      "published": "2026-12-21T17:12:00+08:00"
+    },
+    {
+      "id": "intl-australia-catastrophic-bushfire-1222",
+      "tab": "intl",
+      "category": "安全",
+      "status": "快訊・初步資訊",
+      "title": "澳洲南部熱浪氣溫估破攝氏40度　南澳發布「災難級」野火警報、維州部分地區禁火",
+      "summary": "據英國《衛報》與澳聯社（AAP）報導，澳洲今夏第三波熱浪襲擊南部各州，南澳州（South Australia）消防當局針對12月22日（週二）發布部分地區「災難級」（catastrophic）野火警戒，並部署約40架消防飛機待命，以因應極端高溫與強陣風。維多利亞州（Victoria）墨爾本預估22日高溫達攝氏41度，該州馬利（Mallee）、威默拉（Wimmera）等地區已發布全面禁火令（total fire ban）。",
+      "who": "澳洲南澳州、維多利亞州、新南威爾斯州、西澳州及塔斯馬尼亞州居民與旅客。",
+      "what": "澳洲南部受熱浪侵襲，南澳對12月22日發布部分地區「災難級」野火警戒並部署約40架消防飛機，維州墨爾本預估高溫達41度且部分地區實施全面禁火令（據The Guardian）。",
+      "when": "2026年12月21日發布警戒，預計12月22日達高峰。",
+      "valid_until": "2026-12-22",
+      "sources": [
+        {
+          "name": "The Guardian",
+          "title": "Catastrophic bushfire conditions for parts of Australia with temperatures set to climb past 40C",
+          "url": "https://www.theguardian.com/australia-news/2026/dec/21/pre-christmas-heatwave-warnings-for-five-australian-states-with-temperatures-set-to-climb-past-40c"
+        }
+      ],
+      "updated": null,
+      "first_published": "2026-12-21T17:12:00+08:00",
+      "published": "2026-12-21T17:12:00+08:00"
+    },
     {
       "id": "tw-fuel-price-freeze-1221",
       "tab": "tw",
