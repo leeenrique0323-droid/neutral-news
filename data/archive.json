@@ -1,6 +1,377 @@
 {
-  "updated": "2026-12-25T17:13:48+08:00",
+  "updated": "2026-12-26T17:13:02+08:00",
   "items": [
+    {
+      "id": "tw-2027-jan-new-policies-0101",
+      "tab": "tw",
+      "category": "生活",
+      "status": "快訊・初步資訊",
+      "title": "行政院通過2027年元旦新制　最低工資調至3萬900元、兒少成長津貼與育兒假同步上路",
+      "summary": "據行政院12月24日新聞稿與中央社報導，行政院會通過「2027年元月起實施之重大政策及惠民措施」。元旦起最低工資月薪升至3萬900元、時薪205元（約261萬餘人受惠）；軍公教待遇通案調增4%（約73萬人受惠）；0至18歲兒少每月發放5,000元成長津貼（約306.6萬人受惠，滿6歲起半現金、半專戶投資）。勞工產假延至14週、陪產檢及陪產假增至14天、育兒留停年齡提高至8歲以下並推6+3個月津貼，另調高綜所稅扣除額（約711萬戶減稅215億元）。",
+      "who": "全台受僱勞工、軍公教人員、育有0至18歲子女之家庭及綜合所得稅申報戶。",
+      "what": "2027年1月1日起調升最低工資與軍公教待遇、開辦0至18歲兒少成長津貼、擴大產假與育兒留停措施並調整綜所稅減稅額度（據行政院與中央社）。",
+      "when": "2027年1月1日起陸續實施；綜所稅扣除額調整適用於2027年5月申報。",
+      "valid_until": null,
+      "sources": [
+        {
+          "name": "行政院",
+          "title": "明年元月多項福國利民新措施上路 卓揆：讓國人獲得更多支持與照顧、共享經濟成長果實",
+          "url": "https://www.ey.gov.tw/Page/9277F759E41CCD91//01737ba8-3033-444a-bd57-9712cdef5e17"
+        },
+        {
+          "name": "中央社",
+          "title": "2027年元旦新制　最低工資破3萬、軍公教調薪與成長津貼上路",
+          "url": "https://www.cna.com.tw/news/aipl/202612240169.aspx"
+        }
+      ],
+      "updated": null,
+      "first_published": "2026-12-24T17:08:00+08:00",
+      "published": "2026-12-24T17:08:00+08:00",
+      "archived": "2026-12-26T17:13:02+08:00",
+      "archive_reason": "過期：首次發布日已滿兩個日曆日"
+    },
+    {
+      "id": "tw-teacher-maternity-leave-72d-0101",
+      "tab": "tw",
+      "category": "工作",
+      "status": "快訊・初步資訊",
+      "title": "教師請假規則修正2027年元旦上路　產假延至72天、陪產檢及陪產假增為14天",
+      "summary": "據中央社12月24日引述教育部說明，配合立法院11月13日三讀《性別平等工作法》，教育部完成修正《教師請假規則》，自2027年1月1日起教師假別比照勞工：扣除例假日之產假（娩假）由42天增為72天、陪產檢及陪產假由7天倍增至14天，育兒留職停薪子女年齡上限由3歲提高至8歲以下，每名子女並可請60天育兒假（按日扣薪但得依法申請津貼）。另2027年起教師資格考改為每年辦理2次，公幼及非營利教保人員加薪4%，準公幼最低月薪增6,000元，一般私幼每人每月獲政府2,000元支持金。",
+      "who": "各級學校教師、有意報考教師資格考者及公私立幼兒園教保人員。",
+      "what": "教師產假延至72天、陪產檢及陪產假增為14天、育兒留停子女年齡提高至8歲以下，並同步調整教保人員薪資與支持金（據中央社引述教育部）。",
+      "when": "2027年1月1日正式施行。",
+      "valid_until": null,
+      "sources": [
+        {
+          "name": "中央社",
+          "title": "教師產假延長為72天　116年1月新制上路",
+          "url": "https://www.cna.com.tw/news/ahel/202612240108.aspx"
+        }
+      ],
+      "updated": null,
+      "first_published": "2026-12-24T17:08:00+08:00",
+      "published": "2026-12-24T17:08:00+08:00",
+      "archived": "2026-12-26T17:13:02+08:00",
+      "archive_reason": "過期：首次發布日已滿兩個日曆日"
+    },
+    {
+      "id": "tw-foodpanda-base-pay-1228",
+      "tab": "tw",
+      "category": "工作",
+      "status": "快訊・初步資訊",
+      "title": "foodpanda宣布12月28日起調升外送員基本報酬　每單45元調至47.1元",
+      "summary": "據中央社12月24日報導，因應勞動部2027年最低工資調升，外送平台foodpanda宣布提前自2026年12月28日起調整外送員計酬標準：每筆訂單基本報酬由新台幣45元提高至47.1元，每分鐘報酬換算基準亦自每小時245元調整為256.25元依比例計算。平台並表示將維持達標與全能夥伴任務等獎勵機制，並視勞動市場變化檢視報酬結構。",
+      "who": "foodpanda外送合作夥伴。",
+      "what": "foodpanda外送員每筆訂單基本報酬由45元調高至47.1元，每分鐘報酬換算基準改按時薪256.25元比例計給（據中央社）。",
+      "when": "2026年12月28日起生效。",
+      "valid_until": null,
+      "sources": [
+        {
+          "name": "中央社",
+          "title": "foodpanda：28日起外送員基本報酬調升至47.1元",
+          "url": "https://www.cna.com.tw/news/afe/202612240190.aspx"
+        }
+      ],
+      "updated": null,
+      "first_published": "2026-12-24T17:08:00+08:00",
+      "published": "2026-12-24T17:08:00+08:00",
+      "archived": "2026-12-26T17:13:02+08:00",
+      "archive_reason": "過期：首次發布日已滿兩個日曆日"
+    },
+    {
+      "id": "tw-mol-labor-shortage-subsidy-1224",
+      "tab": "tw",
+      "category": "工作",
+      "status": "快訊・初步資訊",
+      "title": "勞動部發布產業缺工就業獎勵要點　跨部會認定職缺全時每月補助6,000元、最高10萬8,000元",
+      "summary": "據勞動部12月24日新聞稿與中央社報導，勞動部建立「產業缺工專案媒合機制」並發布「產業缺工就業獎勵實施要點」，擴大現行特定製造業與照服業以外之適用對象。凡連續失業滿30日、非自願離職或經公立就服中心推介至跨部會認定職缺並受僱滿30日者，全時受僱每人每月補助6,000元、部分工時每月3,000元，最長18個月、最高10萬8,000元。目前交通部公路局、內政部國土署與環境部資源循環署已提媒合需求研商中，定案後將於台灣就業通公告。",
+      "who": "連續失業滿30日、非自願離職，或由公立就服單位推介投入專案認定缺工產業的求職民眾。",
+      "what": "勞動部擴大缺工就業獎勵適用業別，全時每月補助6,000元、部分工時每月3,000元，最長18個月、最高10萬8,000元（據勞動部與中央社）。",
+      "when": "2026年12月24日發布實施；各部會專案職缺確認後公告於台灣就業通。",
+      "valid_until": null,
+      "sources": [
+        {
+          "name": "勞動部",
+          "title": "勞動部提供就業獎勵 鼓勵求職者投入缺工產業",
+          "url": "https://www.mol.gov.tw/1607/1632/1633/102820/"
+        },
+        {
+          "name": "中央社",
+          "title": "鼓勵求職者投入缺工產業　勞動部建跨部會媒合機制",
+          "url": "https://www.cna.com.tw/news/ahel/202612240130.aspx"
+        }
+      ],
+      "updated": null,
+      "first_published": "2026-12-24T17:08:00+08:00",
+      "published": "2026-12-24T17:08:00+08:00",
+      "archived": "2026-12-26T17:13:02+08:00",
+      "archive_reason": "過期：首次發布日已滿兩個日曆日"
+    },
+    {
+      "id": "tw-taoyuan-social-housing-social-workers-1222",
+      "tab": "tw",
+      "category": "生活",
+      "status": "快訊・初步資訊",
+      "title": "桃園社宅12月22日起擴大優先入住對象　市府社工納與護理師共享10%保障名額",
+      "summary": "據公視新聞12月24日報導，桃園市政府自12月22日起擴大社會住宅優先入住措施，除既有保留10%戶數予桃園境內醫院任職滿1年護理師外，再納入市府社會局及家防中心社工人員，兩類人員共享10%保障名額。桃園市住都處指出，申請社工須符合家戶月均所得不超過最低生活費3.5倍，入住採分級租金，未抽中保障戶者若符資格可續抽一般戶；2027年陸續完工招租之正光路公辦都更等5處社宅均適用。",
+      "who": "任職於桃園市政府社會局與家防中心之社工人員，以及桃園境內醫院任職滿1年之護理師。",
+      "what": "桃園市社工納入與護理師共享10%社會住宅優先保障名額，適用2027年陸續招租的5處新社宅（據公視新聞）。",
+      "when": "2026年12月22日起實施；正光路社宅等5處預計2027年陸續完工招租。",
+      "valid_until": null,
+      "sources": [
+        {
+          "name": "公視新聞",
+          "title": "桃園社宅擴大優先入住對象 社工、護理師共享10%保障名額",
+          "url": "https://news.pts.org.tw/article/841402"
+        }
+      ],
+      "updated": null,
+      "first_published": "2026-12-24T17:08:00+08:00",
+      "published": "2026-12-24T17:08:00+08:00",
+      "archived": "2026-12-26T17:13:02+08:00",
+      "archive_reason": "過期：首次發布日已滿兩個日曆日"
+    },
+    {
+      "id": "tw-kitchen-waste-pig-ban-0101",
+      "tab": "tw",
+      "category": "生活",
+      "status": "快訊・初步資訊",
+      "title": "2027年1月1日起全面禁止廚餘養豬　行政院要求落實聯合稽查與跨縣市去化聯防",
+      "summary": "據行政院12月24日新聞稿，行政院會聽取農業部與環境部報告後確認，自2027年1月1日起全國全面禁止廚餘養豬，以防堵非洲豬瘟疫情。行政院長卓榮泰指示農業部透過應變中心輔導豬農改用飼料、申請第二階段轉型補助及輔導黑豬產業與循環飼料工廠；同時啟動中央與地方「檢警環」聯合稽查防範違規餵養與棄置，並請環境部協助有去化落差的縣市進行區域調度聯防，優先資源化利用。",
+      "who": "全台養豬業者、餐飲與清運業者及各地方環保機關。",
+      "what": "全國自2027年元旦起全面禁止廚餘養豬，政府同步推動轉型補助、檢警環聯合稽查與跨縣市廚餘去化調度（據行政院）。",
+      "when": "2027年1月1日起全面實施。",
+      "valid_until": null,
+      "sources": [
+        {
+          "name": "行政院",
+          "title": "明年起全面禁止廚餘養豬 卓揆：積極輔導轉型、落實聯合稽查與區域聯防 加速邁向廚餘全循環資源化利用",
+          "url": "https://www.ey.gov.tw/Page/9277F759E41CCD91//a725de59-773b-4abf-b24e-da7b4c2b573f"
+        }
+      ],
+      "updated": null,
+      "first_published": "2026-12-24T17:08:00+08:00",
+      "published": "2026-12-24T17:08:00+08:00",
+      "archived": "2026-12-26T17:13:02+08:00",
+      "archive_reason": "過期：首次發布日已滿兩個日曆日"
+    },
+    {
+      "id": "tw-cdc-china-respiratory-mers-1224",
+      "tab": "tw",
+      "category": "健康醫療",
+      "status": "快訊・初步資訊",
+      "title": "疾管署澄清中國冬季呼吸道疫情以A型H1N1流感為主　新疆MERS維持3例無續發、國內疫情處低點",
+      "summary": "據衛生福利部疾管署12月24日新聞稿與中央社報導，針對網傳中國北方醫院就醫潮疑為不明病毒或MERS，疾管署引述中國疾控中心第50週（12月7日至13日）監測資料說明，當地冬季呼吸道檢出病原以流感占41.6%居首（約八成為A型H1N1），北方陽性率41.9%、南方33.7%。新疆烏魯木齊MERS確診仍為3例（1死），367名接觸者中281名已完成14天監測、尚無續發病例；WHO評估MERS全球公衛風險為中度，台灣目前流感與新冠疫情處低點持平。",
+      "who": "關注跨境呼吸道傳染病動態或計畫赴中國旅遊、出差之民眾。",
+      "what": "疾管署澄清中國就醫潮主因為冬季A型H1N1流感，新疆MERS維持3例且未見續發，國內流感及新冠處低點（據衛福部疾管署與中央社）。",
+      "when": "2026年12月24日發布說明（引述中國疾控中心第50週12月7日至13日監測資料）。",
+      "valid_until": null,
+      "sources": [
+        {
+          "name": "衛生福利部",
+          "title": "網傳「中國醫院爆滿」疾管署說明中國呼吸道疫情處高峰且以A型H1N1流感為主 新疆MERS並非不明病毒 國內則流感及新冠疫情處低點持平 疾管署持續監測",
+          "url": "https://www.mohw.gov.tw/cp-16-88888-1.html"
+        },
+        {
+          "name": "中央社",
+          "title": "中國瘋傳不明病毒醫院滿床　羅一鈞澄清流感居多",
+          "url": "https://www.cna.com.tw/news/ahel/202612240174.aspx"
+        }
+      ],
+      "updated": null,
+      "first_published": "2026-12-24T17:08:00+08:00",
+      "published": "2026-12-24T17:08:00+08:00",
+      "archived": "2026-12-26T17:13:02+08:00",
+      "archive_reason": "過期：首次發布日已滿兩個日曆日"
+    },
+    {
+      "id": "tw-ltc-evaluation-6years-1224",
+      "tab": "tw",
+      "category": "健康醫療",
+      "status": "快訊・初步資訊",
+      "title": "衛福部公告長照機構評鑑效期自4年延至6年　2027年完成改革、2029年啟用新制",
+      "summary": "據中央社12月24日報導，衛生福利部長石崇良於立法院衛環委員會說明，衛福部當日公告自2027年起將長照機構評鑑效期由4年延長至6年，住宿型、居家型與社區型機構均適用；惟曾被要求1至3年內改善或新設機構仍須如期評鑑。衛福部規劃2027年完成評鑑制度簡化改革、2028年試評、2029年正式上路。長照司副司長吳希文補充，原定2027年由中央評鑑的57家住宿型機構中，有20家屆期適用延長2年，其餘37家仍須受評。",
+      "who": "全台住宿型、居家型與社區型長照機構業者及使用長照服務家庭。",
+      "what": "長照機構評鑑效期由4年延至6年，預計2027年完成改革、2029年啟用新制（據中央社引述衛福部）。",
+      "when": "2026年12月24日公告；2027年起適用效期延長、2028年試評、2029年啟用新制。",
+      "valid_until": null,
+      "sources": [
+        {
+          "name": "中央社",
+          "title": "石崇良：長照機構評鑑效期延至6年　118年啟用評鑑新制",
+          "url": "https://www.cna.com.tw/news/aipl/202612240158.aspx"
+        }
+      ],
+      "updated": null,
+      "first_published": "2026-12-24T17:08:00+08:00",
+      "published": "2026-12-24T17:08:00+08:00",
+      "archived": "2026-12-26T17:13:02+08:00",
+      "archive_reason": "過期：首次發布日已滿兩個日曆日"
+    },
+    {
+      "id": "intl-us-china-trade-truce-6m-1223",
+      "tab": "intl",
+      "category": "財經",
+      "status": "快訊・初步資訊",
+      "title": "美中同意貿易休戰延長6個月　現行關稅水準凍結至2027年7月10日",
+      "summary": "據BBC與France 24報導，美國財政部長貝森特、貿易代表葛里爾及總統川普於12月23日宣布，美中雙方達成協議將貿易休戰延長6個月，現行關稅水準維持不變至2027年7月10日，暫免雙邊關稅再度升溫。美方聲明稱延長休戰可避免經濟遭受不必要干擾；中國商務部亦證實此協議，表示係落實兩國元首本月於邁阿密會晤的共識，雙方將共同維護經貿關係穩定。",
+      "who": "關注全球貿易關稅、跨國供應鏈與美中經貿動態之企業與民眾。",
+      "what": "美中雙方同意延長貿易休戰6個月，現行關稅水準凍結至2027年7月10日（據BBC與France 24）。",
+      "when": "2026年12月23日宣布；關稅凍結至2027年7月10日。",
+      "valid_until": null,
+      "sources": [
+        {
+          "name": "BBC",
+          "title": "US and China agree to extend trade truce by six months",
+          "url": "https://www.bbc.co.uk/news/articles/cwr55m6j35r9o?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "name": "France 24",
+          "title": "US and China extend trade truce by six months, freezing tariffs until July",
+          "url": "https://www.france24.com/en/americas/20261224-us-and-china-extend-trade-truce-by-six-months-freezing-tariffs-until-july"
+        }
+      ],
+      "updated": null,
+      "first_published": "2026-12-24T17:08:00+08:00",
+      "published": "2026-12-24T17:08:00+08:00",
+      "archived": "2026-12-26T17:13:02+08:00",
+      "archive_reason": "過期：首次發布日已滿兩個日曆日"
+    },
+    {
+      "id": "intl-kenya-ebola-free-1223",
+      "tab": "intl",
+      "category": "健康醫療",
+      "status": "快訊・初步資訊",
+      "title": "肯亞連續42天無新增病例　官方宣告伊波拉疫情結束",
+      "summary": "據BBC與France 24報導，肯亞衛生部於12月23日在奈洛比正式宣布境內伊波拉疫情結束。該國自最後一名確診病患出院以來，已完整度過42天法定監測期且無任何新增感染。此波疫情始於2026年10月6日，一名自剛果民主共和國經烏干達返抵奈洛比的肯亞商人發病數日後病逝，促使當局強化邊境檢疫措施。",
+      "who": "肯亞當地居民及關注東非傳染病疫情與跨國旅行健康資訊之民眾。",
+      "what": "肯亞衛生部宣告完成42天零新增監測期，正式解除境內伊波拉疫情（據BBC與France 24）。",
+      "when": "2026年12月23日正式宣布。",
+      "valid_until": null,
+      "sources": [
+        {
+          "name": "BBC",
+          "title": "Kenya declares itself free of Ebola after 42 days with no new cases",
+          "url": "https://www.bbc.co.uk/news/articles/cqm22902kn23o?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "name": "France 24",
+          "title": "Kenya declares end of Ebola outbreak after 42 days without new case",
+          "url": "https://www.france24.com/en/africa/20261223-kenya-declares-end-of-ebola-outbreak-after-42-days-without-new-case"
+        }
+      ],
+      "updated": null,
+      "first_published": "2026-12-24T17:08:00+08:00",
+      "published": "2026-12-24T17:08:00+08:00",
+      "archived": "2026-12-26T17:13:02+08:00",
+      "archive_reason": "過期：首次發布日已滿兩個日曆日"
+    },
+    {
+      "id": "intl-rio-tourist-tax-2027-03",
+      "tab": "intl",
+      "category": "生活",
+      "status": "快訊・初步資訊",
+      "title": "巴西里約熱內盧2027年3月起開徵旅遊稅　外國旅客每晚20雷亞爾、最多收7晚",
+      "summary": "據新加坡亞洲新聞台（CNA）12月24日報導，巴西里約熱內盧市於12月23日公布新法，決定自2027年3月起向當地住宿旅客徵收旅遊稅。外國旅客每晚須付20雷亞爾（約3.50美元），巴西居民不論國籍均減半收費，且所有旅客皆僅針對停留前7晚計費。市政府說明，該筆稅收將用於海灘清潔及觀光基礎設施維護。",
+      "who": "規劃自2027年3月起前往巴西里約熱內盧住宿之國際旅客與巴西居民。",
+      "what": "里約熱內盧新法規定2027年3月起開徵住宿旅遊稅，外國旅客每晚20雷亞爾、最多計收7晚（據CNA）。",
+      "when": "2026年12月23日公布法令；2027年3月起施行。",
+      "valid_until": null,
+      "sources": [
+        {
+          "name": "CNA Singapore",
+          "title": "Río de Janeiro to introduce tourist tax in 2027",
+          "url": "https://www.channelnewsasia.com/world/rio-de-janeiro-introduce-tourist-tax-2027-6735256"
+        }
+      ],
+      "updated": null,
+      "first_published": "2026-12-24T17:08:00+08:00",
+      "published": "2026-12-24T17:08:00+08:00",
+      "archived": "2026-12-26T17:13:02+08:00",
+      "archive_reason": "過期：首次發布日已滿兩個日曆日"
+    },
+    {
+      "id": "intl-cathay-fuel-surcharge-cut-0101",
+      "tab": "intl",
+      "category": "生活",
+      "status": "快訊・初步資訊",
+      "title": "國泰航空2027年元旦起再調降客運燃油附加費約18%　長程每航段降至975港元",
+      "summary": "據新加坡亞洲新聞台（CNA）與海峽時報報導，香港國泰航空於12月23日宣布，因應航空燃油價格自9月每桶190美元高點回落至約120美元，自2027年1月1日起再度下調客運燃油附加費，為12月內第二度降價。往返香港與北美、歐洲、中東、非洲及西南太平洋等長程航線，每航段由1,191港元降至975港元（約124美元），短中程航線亦同降約18%；往返香港與中國大陸航線則維持不變。",
+      "who": "預計於2027年1月1日起購買國泰航空機票之旅客。",
+      "what": "國泰航空調降多數航線客運燃油附加費約18%，長程每航段降至975港元，香港往返中國大陸維持不變（據CNA與海峽時報）。",
+      "when": "2026年12月23日宣布；2027年1月1日起生效。",
+      "valid_until": null,
+      "sources": [
+        {
+          "name": "CNA Singapore",
+          "title": "Cathay Pacific cuts fuel surcharges for second time in Dec as jet fuel prices ease",
+          "url": "https://www.channelnewsasia.com/east-asia/cathay-pacific-cuts-fuel-surcharges-second-time-in-dec-jet-fuel-prices-ease-6734156"
+        },
+        {
+          "name": "Straits Times",
+          "title": "Cathay Pacific cuts fuel surcharges for second time in December as jet fuel prices ease",
+          "url": "https://www.straitstimes.com/asia/east-asia/cathay-pacific-cuts-fuel-surcharges-for-second-time-in-december-as-jet-fuel-prices-ease"
+        }
+      ],
+      "updated": null,
+      "first_published": "2026-12-24T17:08:00+08:00",
+      "published": "2026-12-24T17:08:00+08:00",
+      "archived": "2026-12-26T17:13:02+08:00",
+      "archive_reason": "過期：首次發布日已滿兩個日曆日"
+    },
+    {
+      "id": "intl-philippines-lpg-tax-suspension-1223",
+      "tab": "intl",
+      "category": "財經",
+      "status": "快訊・初步資訊",
+      "title": "菲律賓簽署第32號行政命令　液化石油氣與煤油貨物稅續停徵最長3個月",
+      "summary": "據菲律賓媒體Rappler於12月24日報導，由於過去一個月杜拜原油平均價格達每桶87.44美元，超過法定80美元門檻，菲律賓總統小馬可仕於12月23日簽署第32號行政命令，宣布液化石油氣（LPG）與煤油貨物稅再停徵最長3個月，以減輕家戶燃料支出。此為當地2026年繼4月與9月後第三度暫停相關稅賦，但不適用於石化原料、車用動力之LPG及航空煤油。",
+      "who": "菲律賓家戶消費者與能源市場關注者。",
+      "what": "菲律賓總統簽署第32號行政命令，再度暫停液化石油氣與煤油貨物稅最長3個月（據Rappler）。",
+      "when": "2026年12月23日簽署；停徵期間最長3個月。",
+      "valid_until": null,
+      "sources": [
+        {
+          "name": "Rappler",
+          "title": "Marcos suspends LPG, kerosene excise taxes for third time in 2026",
+          "url": "https://www.rappler.com/business/lpg-kerosene-excise-tax-suspension-december-2026/"
+        }
+      ],
+      "updated": null,
+      "first_published": "2026-12-24T17:08:00+08:00",
+      "published": "2026-12-24T17:08:00+08:00",
+      "archived": "2026-12-26T17:13:02+08:00",
+      "archive_reason": "過期：首次發布日已滿兩個日曆日"
+    },
+    {
+      "id": "intl-nepal-flood-toll-4568-1224",
+      "tab": "intl",
+      "category": "安全",
+      "status": "快訊・初步資訊",
+      "title": "尼泊爾依法宣告數百名8月水患失蹤者死亡　罹難總數升至4,568人",
+      "summary": "據新加坡亞洲新聞台（CNA）與海峽時報12月24日報導，尼泊爾災害管理當局主管表示，在完成法定程序後，當局已正式宣告今年8月中尼邊境嚴重洪災中至少541名失蹤者死亡（其中包含38名外籍人士）。經本次更新後，這起尼泊爾自2015年強震以來最慘重天然災害的累計罹難人數上升至4,568人。",
+      "who": "關注南亞重大天災災情與救災進展之國際民眾。",
+      "what": "尼泊爾依法宣告至少541名8月洪災失蹤者死亡，累計罹難總數增至4,568人（據CNA與海峽時報）。",
+      "when": "2026年12月24日公布最新統計。",
+      "valid_until": null,
+      "sources": [
+        {
+          "name": "CNA Singapore",
+          "title": "Nepal flood death toll reaches 4,568 as hundreds missing declared dead",
+          "url": "https://www.channelnewsasia.com/asia/nepal-flood-death-toll-rises-4568-hundreds-missing-declared-dead-6735486"
+        },
+        {
+          "name": "Straits Times",
+          "title": "Nepal flood death toll reaches 4,568 as hundreds missing declared dead",
+          "url": "https://www.straitstimes.com/asia/nepal-flood-death-toll-reaches-4568-as-hundreds-missing-declared-dead"
+        }
+      ],
+      "updated": null,
+      "first_published": "2026-12-24T17:08:00+08:00",
+      "published": "2026-12-24T17:08:00+08:00",
+      "archived": "2026-12-26T17:13:02+08:00",
+      "archive_reason": "過期：首次發布日已滿兩個日曆日"
+    },
     {
       "id": "tw-taipower-recruit-2027-0105",
       "tab": "tw",

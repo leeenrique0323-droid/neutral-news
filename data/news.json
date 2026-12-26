@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-25T17:14:50+08:00",
+  "updated": "2026-12-26T17:14:00+08:00",
   "categories": [
     "政治",
     "財經",
@@ -9,6 +9,324 @@
     "安全"
   ],
   "items": [
+    {
+      "id": "tw-fda-glp1-safety-review-1226",
+      "tab": "tw",
+      "category": "健康醫療",
+      "status": "快訊・初步資訊",
+      "title": "GLP-1「瘦瘦針」疑涉視神經病變風險　食藥署啟動5成分42張藥證再評估",
+      "summary": "據中央社報導，衛福部食藥署發布風險溝通表，對GLP-1受體促效劑類「瘦瘦針」5種成分（dulaglutide、liraglutide、lixisenatide、semaglutide、tirzepatide）共42張藥證啟動安全性再評估，研議仿單修訂或風險管控，預計2027年3月完成。截至2026年12月23日，國內接獲14件疑似使用semaglutide或tirzepatide之眼部不良反應通報，含1件涉NAION視神經病變，因有併用藥物尚待院所說明，藥害救濟審議尚未審定。",
+      "who": "目前使用或擬經醫師處方使用GLP-1類控糖／減重藥品之民眾及處方醫療院所。",
+      "what": "食藥署對5種GLP-1成分、42張藥證啟動安全性再評估，研議仿單修訂或風險管控措施（據中央社）。",
+      "when": "已啟動評估，預計2027年3月完成；國內通報統計截至2026年12月23日。",
+      "valid_until": null,
+      "sources": [
+        {
+          "name": "中央社",
+          "title": "瘦瘦針恐傷視神經　食藥署啟動42張藥證安全性再評估",
+          "url": "https://www.cna.com.tw/news/ahel/202612260056.aspx"
+        }
+      ],
+      "updated": null,
+      "first_published": "2026-12-26T17:12:00+08:00",
+      "published": "2026-12-26T17:12:00+08:00"
+    },
+    {
+      "id": "tw-tra-132-liuying-derailment-1226",
+      "tab": "tw",
+      "category": "安全",
+      "status": "快訊・初步資訊",
+      "title": "台鐵132次新自強號台南柳營站出軌　1人送醫、暫採單線雙向慢行",
+      "summary": "據中央社報導，台鐵北上132次EMU3000型新自強號於2026年12月26日下午在台南市柳營站西正線（K322+700處）發生出軌事故。台南市消防局於下午3時9分獲報後派遣16車23人及2架無人機到場，通報為第9車廂（EM3275）轉向架出軌（台鐵內部初步通報稱第8車），車上1名65歲女性乘客因左下肋骨疼痛送醫且意識清醒，其餘旅客均未受傷受困，由台鐵派區間車協助轉乘。台鐵自下午3時30分成立一級應變小組，現場暫改由東正線單線雙向行車並限速時速5公里通過，事故原因尚待調查。",
+      "who": "12月26日搭乘台鐵西部幹線經台南柳營區間之旅客。",
+      "what": "132次新自強號於柳營站西正線出軌，1名乘客送醫，台鐵改採東正線單線雙向時速5公里慢行並以區間車接駁（據中央社）。",
+      "when": "2026年12月26日下午發生，單線雙向行車恢復時間待台鐵公告。",
+      "valid_until": null,
+      "sources": [
+        {
+          "name": "中央社",
+          "title": "台鐵新自強號第9車廂台南柳營站出軌　1人送醫",
+          "url": "https://www.cna.com.tw/news/asoc/202612260097.aspx"
+        },
+        {
+          "name": "中央社",
+          "title": "台鐵新自強號台南柳營站出軌　暫單線雙向行車",
+          "url": "https://www.cna.com.tw/news/ahel/202612260087.aspx"
+        }
+      ],
+      "updated": null,
+      "first_published": "2026-12-26T17:12:00+08:00",
+      "published": "2026-12-26T17:12:00+08:00"
+    },
+    {
+      "id": "tw-yangmingshan-snow-traffic-1226",
+      "tab": "tw",
+      "category": "安全",
+      "status": "快訊・初步資訊",
+      "title": "陽明山區有降雪機率　北市警規劃3階段彈性交管、管制點須掛雪鏈",
+      "summary": "據中央社報導，台北市政府警察局交通警察大隊12月26日表示，因中央氣象署預報26日晚間至27日上午寒流南下、陽明山區有機會降冰霰或下雪，警方將依北市府交通局通報及現場降雪狀況彈性啟動3階段交通管制：第1階段涵蓋陽金公路（101甲線至中湖戰備道）、第2階段為大屯山區、七星山區、擎天崗及冷水坑、第3階段為中山樓與前山公園至文化大學一帶。警方提醒，經仰德大道進入山區須憑通行證，車輛抵達管制點一律須加掛雪鏈方可續行，未持通行證改走替代道路者至管制點亦同。",
+      "who": "12月26日晚間至27日上午計畫駕車前往台北陽明山賞雪或通行之民眾。",
+      "what": "北市警依降雪情形分3階段彈性管制交通，行經管制點車輛一律須加掛雪鏈（據中央社）。",
+      "when": "2026年12月26日晚間至12月27日上午，依實際降雪與融雪情形彈性執行與解除。",
+      "valid_until": "2026-12-27",
+      "sources": [
+        {
+          "name": "中央社",
+          "title": "陽明山可能下雪　北市警規劃3階段交通管制",
+          "url": "https://www.cna.com.tw/news/aloc/202612260050.aspx"
+        }
+      ],
+      "updated": null,
+      "first_published": "2026-12-26T17:12:00+08:00",
+      "published": "2026-12-26T17:12:00+08:00"
+    },
+    {
+      "id": "tw-kitchen-waste-feed-traceability-1226",
+      "tab": "tw",
+      "category": "生活",
+      "status": "快訊・初步資訊",
+      "title": "廚餘轉製循環原料飼料　農業部與環境部採雙軌溯源管控並訂設廠標準",
+      "summary": "據中央社報導，配合2027年起全面禁止廚餘養豬，農業部與環境部達成共識，針對廚餘轉製「循環原料飼料」建立雙軌溯源管理：環境部負責廢棄物來源、清運與再利用申報，農業部掌理飼料製造、產量及產品流向。可收受料源限2類，分別為須上網申報並取得管制編號的動物性事業廢棄物，以及限集中供膳之學校、軍校、軍隊與監獄所產廚餘。依農業部「循環原料飼料工廠設廠標準」，廠內須實體區隔原料與成品動線，加熱設備須能持續攪拌並使物料中心達攝氏90度以上維持至少1小時，以符合世界動物衛生組織（WOAH）殺滅病原條件。",
+      "who": "台灣養豬業者、循環原料飼料設廠業者及集中供膳廚餘清運單位。",
+      "what": "農業部與環境部對循環原料飼料採雙軌溯源管控，限定2類料源並要求中心溫度90度以上維持1小時以上及動線區隔（據中央社）。",
+      "when": "配合2027年1月1日全面禁止廚餘養豬政策推動。",
+      "valid_until": null,
+      "sources": [
+        {
+          "name": "中央社",
+          "title": "廚餘製循環原料飼料　雙軌溯源管控降養豬防疫風險",
+          "url": "https://www.cna.com.tw/news/ahel/202612260052.aspx"
+        }
+      ],
+      "updated": null,
+      "first_published": "2026-12-26T17:12:00+08:00",
+      "published": "2026-12-26T17:12:00+08:00"
+    },
+    {
+      "id": "tw-kaohsiung-six-allowances-1226",
+      "tab": "tw",
+      "category": "生活",
+      "status": "快訊・初步資訊",
+      "title": "高雄市長賴瑞隆簽署首份公文　擬增6大津貼經費並送議會審追加預算",
+      "summary": "據中央社報導，高雄市長賴瑞隆12月26日視察大寮區社區照顧關懷據點時受訪指出，已於12月25日簽署就任後第一份公文，針對中央與地方合作之6大津貼補助增編相關經費，市府預估影響約10萬人、每人約增新台幣2,200餘元。同批簽署項目亦包含敬老卡更名為「至尊卡」並將點數調高至1萬5,000點，以及研議調升生育津貼、成長津貼與延托券等措施。賴瑞隆表示，相關社福追加預算將儘速送交高雄市議會審議，期盼於2027年2月至3月審查通過；全案仍須經議會審議定案。",
+      "who": "高雄市符合6大社福津貼資格之弱勢與受照顧家庭、65歲以上長者及育兒家庭。",
+      "what": "市長已簽署增編6大津貼經費（估約10萬人、每人約增2,200餘元）及敬老卡點數調增等追加預算方案，將送市議會審議（據中央社）。",
+      "when": "2026年12月25日簽署公文，力拚2027年2月至3月獲高雄市議會審查通過。",
+      "valid_until": null,
+      "sources": [
+        {
+          "name": "中央社",
+          "title": "賴瑞隆簽首份公文　6大津貼調增約10萬人受惠",
+          "url": "https://www.cna.com.tw/news/aloc/202612260053.aspx"
+        }
+      ],
+      "updated": null,
+      "first_published": "2026-12-26T17:12:00+08:00",
+      "published": "2026-12-26T17:12:00+08:00"
+    },
+    {
+      "id": "tw-tainan-bus-fire-suspend-1225",
+      "tab": "tw",
+      "category": "安全",
+      "status": "快訊・初步資訊",
+      "title": "台南興南客運柴油公車行駛中起火　20餘名乘客疏散、同批6輛停駛",
+      "summary": "據中央社報導，台南市政府交通局12月25日晚間說明，興南客運紅幹線一輛2012年出廠之柴油公車（非電動車）於當日下午4時25分行經中西區西門路時因不明原因起火，司機立即靠邊停車並疏散車上20餘名乘客，全數乘客無恙；駕駛與路口交通管制人員共2人因吸入濃煙預防性送醫。交通局指出，該批次共有7輛線上營運車輛，過往無重大事故紀錄，現已要求其餘6輛同批公車即刻停駛，待起火原因查明並完成改善後再評估復駛。",
+      "who": "搭乘台南市興南客運紅幹線及同批營運車輛之公車乘客。",
+      "what": "1輛2012年柴油公車起火，乘客均安、2人預防性送醫，台南市交通局令同批其餘6輛立即停駛檢修（據中央社）。",
+      "when": "2026年12月25日起停駛，直至原因釐清並完成改善。",
+      "valid_until": null,
+      "sources": [
+        {
+          "name": "中央社",
+          "title": "台南柴油公車起火緊急疏散　同批6輛立刻停駛",
+          "url": "https://www.cna.com.tw/news/asoc/202612250215.aspx"
+        }
+      ],
+      "updated": null,
+      "first_published": "2026-12-26T17:12:00+08:00",
+      "published": "2026-12-26T17:12:00+08:00"
+    },
+    {
+      "id": "intl-ecuador-landslides-1226",
+      "tab": "intl",
+      "category": "安全",
+      "status": "快訊・初步資訊",
+      "title": "厄瓜多北部豪雨引發土石流與洪災　至少17人罹難",
+      "summary": "據BBC與衛報（The Guardian）報導，受聖嬰現象相關極端強降雨影響，厄瓜多北部艾斯美拉達斯省（Esmeraldas）多處村落發生土石流與洪水，厄瓜多政府證實已造成至少17人死亡，搜救人員正持續於泥濘中尋人。基礎建設部長盧克（Roberto Luque）表示，官方已調度重型機具及抽水設備投入搶救與復原。厄瓜多政府本月稍早已因極端天候宣布全國進入緊急狀態，上週太平洋沿岸聖文森特（San Vicente）鎮暴洪亦奪走至少19條人命。",
+      "who": "厄瓜多北部艾斯美拉達斯省災區居民與救災單位。",
+      "what": "豪雨引發土石流與洪水造成至少17人罹難，官方投入重型機具與抽水設備搜救（據BBC、衛報）。",
+      "when": "2026年12月下旬通報。",
+      "valid_until": null,
+      "sources": [
+        {
+          "name": "BBC",
+          "title": "Rescuers search for survivors after deadly Ecuador landslides",
+          "url": "https://www.bbc.co.uk/news/videos/cklyyvr00yvpo?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "name": "The Guardian",
+          "title": "Ecuador landslides kill at least 17 as mudslide death toll in Peru climbs over 70",
+          "url": "https://www.theguardian.com/environment/2026/dec/26/ecuador-landslides-deadly-mudslide-deaths-peru"
+        }
+      ],
+      "updated": null,
+      "first_published": "2026-12-26T17:12:00+08:00",
+      "published": "2026-12-26T17:12:00+08:00"
+    },
+    {
+      "id": "intl-nz-christchurch-wildfire-1226",
+      "tab": "intl",
+      "category": "安全",
+      "status": "快訊・初步資訊",
+      "title": "紐西蘭南島基督城附近耶誕野火　至少19棟民宅全毀、逾600人撤離",
+      "summary": "據海峽時報（The Straits Times）報導，紐西蘭消防與緊急應變機構12月26日表示，南島基督城（Christchurch）以西約12公里的西梅爾頓（West Melton）一帶於12月25日耶誕節爆發野火，在強風與乾燥條件推助下已燒毀超過2,900公頃土地、摧毀至少19棟住宅，迫使超過600名居民緊急撤離。基督城市長已宣布進入緊急狀態；消防官員指出，目前火場封鎖線約有70%穩固，但風向若改變仍可能危及周邊民宅。",
+      "who": "紐西蘭南島基督城及西梅爾頓周邊受野火影響居民。",
+      "what": "野火延燒逾2,900公頃、至少19棟住宅全毀、逾600人撤離，當地宣布緊急狀態（據海峽時報）。",
+      "when": "2026年12月25日起火，12月26日持續控制中。",
+      "valid_until": null,
+      "sources": [
+        {
+          "name": "The Straits Times",
+          "title": "New Zealand wildfire destroys 19 homes, hundreds evacuated on Christmas",
+          "url": "https://www.straitstimes.com/asia/australianz/new-zealand-wildfire-destroys-19-homes-hundreds-evacuated-on-christmas"
+        }
+      ],
+      "updated": null,
+      "first_published": "2026-12-26T17:12:00+08:00",
+      "published": "2026-12-26T17:12:00+08:00"
+    },
+    {
+      "id": "intl-japan-heavy-snow-flights-1226",
+      "tab": "intl",
+      "category": "安全",
+      "status": "快訊・初步資訊",
+      "title": "日本北部與西部大雪發布暴風雪警報　逾100架次航班取消",
+      "summary": "據海峽時報（The Straits Times）報導，日本12月26日受大雪侵襲，北部地區發布暴風雪警報，地方氣象機構預警大雪、強風與巨浪將持續，並預估日本部分地區降雪延續至12月27日。惡劣天候導致當日逾100架次國內線航班停飛，其中日本航空（JAL）取消往返北海道及西部鳥取縣超過80架次，全日空（ANA）取消約30架次，多座機場湧現大批行程受阻的假期旅客。",
+      "who": "12月26日至27日往返日本北海道、鳥取縣等地之航空與地面旅客。",
+      "what": "大雪與暴風雪警報致日本航空取消逾80架次、全日空取消約30架次，合計逾100架次停飛（據海峽時報）。",
+      "when": "2026年12月26日發生，預報大雪持續至12月27日。",
+      "valid_until": "2026-12-27",
+      "sources": [
+        {
+          "name": "The Straits Times",
+          "title": "Heavy snow grounds more than 100 flights in Japan",
+          "url": "https://www.straitstimes.com/asia/east-asia/heavy-snow-grounds-more-than-100-flights-in-japan"
+        }
+      ],
+      "updated": null,
+      "first_published": "2026-12-26T17:12:00+08:00",
+      "published": "2026-12-26T17:12:00+08:00"
+    },
+    {
+      "id": "intl-korea-jeju-wind-flights-1225",
+      "tab": "intl",
+      "category": "安全",
+      "status": "快訊・初步資訊",
+      "title": "韓國濟州島強風警報　逾100架次航班取消、90架次延誤",
+      "summary": "據韓聯社（Yonhap）引述韓國地方與機場當局資料報導，濟州島12月25日因山區及東、西、中部地區強風警報與特報生效，空中交通嚴重受阻。截至當地時間晚間9時，累計取消逾100架次航班，包括國內線入境60架次、出境53架次以及國際線13架次（其中7架次為飛往濟州），另有90架次延誤；韓國最大航空公司大韓航空並自當日下午起暫停所有往返濟州之航班。",
+      "who": "12月25日往返韓國濟州國際機場之國內與國際旅客。",
+      "what": "強風致濟州機場逾100架次取消、90架次延誤，大韓航空當日下午起全面暫停往返濟州航班（據韓聯社）。",
+      "when": "2026年12月25日，統計截至當地時間晚間9時。",
+      "valid_until": null,
+      "sources": [
+        {
+          "name": "Yonhap",
+          "title": "More than 100 flights to, from Jeju canceled amid strong winds",
+          "url": "https://en.yna.co.kr/view/AEN20261225003900315"
+        }
+      ],
+      "updated": null,
+      "first_published": "2026-12-26T17:12:00+08:00",
+      "published": "2026-12-26T17:12:00+08:00"
+    },
+    {
+      "id": "intl-indonesia-rinjani-closure-0101",
+      "tab": "intl",
+      "category": "生活",
+      "status": "快訊・初步資訊",
+      "title": "印尼龍目島林賈尼山6條登山步道　2027年元旦起封閉3個月",
+      "summary": "據海峽時報（The Straits Times）報導，印尼林賈尼山國家公園管理局（Balai Taman Nasional Gunung Rinjani）發布公告指出，因應西努沙登加拉省可能出現極端氣候及相關氣象災害，並為協助國家公園生態系統休養復原，龍目島海拔3,726公尺的印尼第二高火山林賈尼山（Mount Rinjani）全數6條登山路線，將自2027年1月1日起全面暫停開放3個月，封閉期間至2027年3月31日止。",
+      "who": "計畫於2027年1月至3月前往印尼龍目島攀登林賈尼山之國內外登山旅客與旅遊業者。",
+      "what": "林賈尼山國家公園全部6條登山步道暫停開放3個月（據海峽時報）。",
+      "when": "2027年1月1日至2027年3月31日。",
+      "valid_until": null,
+      "sources": [
+        {
+          "name": "The Straits Times",
+          "title": "Indonesia to close its popular Mount Rinjani hiking trails for three months from Jan 1",
+          "url": "https://www.straitstimes.com/asia/se-asia/indonesia-to-close-its-popular-mount-rinjani-hiking-trails-for-three-months-from-jan-1"
+        }
+      ],
+      "updated": null,
+      "first_published": "2026-12-26T17:12:00+08:00",
+      "published": "2026-12-26T17:12:00+08:00"
+    },
+    {
+      "id": "intl-korea-jindo-tanker-oil-spill-1225",
+      "tab": "intl",
+      "category": "安全",
+      "status": "快訊・初步資訊",
+      "title": "韓國珍島海域兩艘油輪相撞　35名船員平安、裝載648公秉重油艙破裂外洩",
+      "summary": "據韓聯社（Yonhap）引述韓國官方說法報導，12月25日凌晨約4時20分，在韓國西南部珍島郡東巨次島以南約3.7公里海域，一艘4,060噸化學品船（載有17名船員）與一艘7,333噸成品油輪（載有18名船員）發生碰撞，兩船共35名船員皆未受傷並已下錨固定。然而，成品油輪船尾左舷一處據報裝載約648公秉船用重油的燃料艙破裂，導致重油外洩入海；韓國海洋警察廳已出動巡邏艇及除油船圍堵油污並清查實際洩漏量。",
+      "who": "韓國西南部珍島郡周邊海域漁業、航運及海洋環境單位。",
+      "what": "兩艘油輪相撞致成品油輪燃料艙破裂洩漏重油，35名船員均安，海警派船圍堵清查（據韓聯社）。",
+      "when": "2026年12月25日凌晨約4時20分發生，持續圍堵清理中。",
+      "valid_until": null,
+      "sources": [
+        {
+          "name": "Yonhap",
+          "title": "2 tankers collide off S. Korea's southwestern coast, causing oil spill",
+          "url": "https://en.yna.co.kr/view/AEN20261225001200315"
+        }
+      ],
+      "updated": null,
+      "first_published": "2026-12-26T17:12:00+08:00",
+      "published": "2026-12-26T17:12:00+08:00"
+    },
+    {
+      "id": "intl-libya-tripoli-airport-reopen-1225",
+      "tab": "intl",
+      "category": "生活",
+      "status": "快訊・初步資訊",
+      "title": "利比亞的黎波里國際機場關閉逾12年後重建重啟",
+      "summary": "據Africanews與法新社報導，利比亞首都的黎波里國際機場在格達費政權倒台後因武裝衝突嚴重毀損，停擺超過12年後已完成全面重建並重新開放。利比亞總理德貝巴（Abdulhamid Dbeibah）於12月24日晚間主持啟用典禮，多名政府官員與外國使節到場見證，德貝巴稱此基礎設施重啟是利比亞交通與旅遊業發展的重要里程碑。",
+      "who": "利比亞民眾、區域航空業者及往返的黎波里之旅客。",
+      "what": "因戰火關閉逾12年的的黎波里國際機場完成重建並正式重啟（據Africanews）。",
+      "when": "2026年12月24日晚間舉行啟用典禮。",
+      "valid_until": null,
+      "sources": [
+        {
+          "name": "Africanews",
+          "title": "'Important milestone': Libya's Tripoli airport reopens after 12 years",
+          "url": "https://www.africanews.com/2026/12/25/important-milestone-libyas-tripoli-airport-reopens-after-12-years/"
+        }
+      ],
+      "updated": null,
+      "first_published": "2026-12-26T17:12:00+08:00",
+      "published": "2026-12-26T17:12:00+08:00"
+    },
+    {
+      "id": "intl-ukraine-kyiv-missile-water-1226",
+      "tab": "intl",
+      "category": "安全",
+      "status": "快訊・初步資訊",
+      "title": "俄烏耶誕停火期滿後基輔遭飛彈襲擊　至少1死13傷、市區大範圍停水",
+      "summary": "據BBC報導，在美國斡旋的俄烏48小時耶誕停火期滿後不久，烏克蘭首都基輔遭俄羅斯夜間彈道飛彈襲擊。當地官員指出，空襲已造成至少1人喪生、13人受傷；基輔市長克里契科（Vitali Klitschko）表示，市內一處基礎設施遇襲受損，導致第聶伯河東岸全區及部分西岸地區居民供水中斷，不少市民於夜間躲入地下鐵車站避難。",
+      "who": "烏克蘭首都基輔受空襲與供水中斷影響之居民。",
+      "what": "耶誕停火期滿後俄羅斯彈道飛彈襲擊基輔，致至少1死13傷及大範圍停水（據BBC）。",
+      "when": "2026年12月25日夜間至26日通報。",
+      "valid_until": null,
+      "sources": [
+        {
+          "name": "BBC",
+          "title": "Russia strikes leave much of Kyiv without water after Christmas truce ends, says mayor",
+          "url": "https://www.bbc.co.uk/news/articles/cqlyyvv34eydo?at_medium=RSS&at_campaign=rss"
+        }
+      ],
+      "updated": null,
+      "first_published": "2026-12-26T17:12:00+08:00",
+      "published": "2026-12-26T17:12:00+08:00"
+    },
     {
       "id": "tw-skills-test-fee-hike-0101",
       "tab": "tw",
@@ -339,349 +657,6 @@
       "updated": null,
       "first_published": "2026-12-25T17:13:00+08:00",
       "published": "2026-12-25T17:13:00+08:00"
-    },
-    {
-      "id": "tw-2027-jan-new-policies-0101",
-      "tab": "tw",
-      "category": "生活",
-      "status": "快訊・初步資訊",
-      "title": "行政院通過2027年元旦新制　最低工資調至3萬900元、兒少成長津貼與育兒假同步上路",
-      "summary": "據行政院12月24日新聞稿與中央社報導，行政院會通過「2027年元月起實施之重大政策及惠民措施」。元旦起最低工資月薪升至3萬900元、時薪205元（約261萬餘人受惠）；軍公教待遇通案調增4%（約73萬人受惠）；0至18歲兒少每月發放5,000元成長津貼（約306.6萬人受惠，滿6歲起半現金、半專戶投資）。勞工產假延至14週、陪產檢及陪產假增至14天、育兒留停年齡提高至8歲以下並推6+3個月津貼，另調高綜所稅扣除額（約711萬戶減稅215億元）。",
-      "who": "全台受僱勞工、軍公教人員、育有0至18歲子女之家庭及綜合所得稅申報戶。",
-      "what": "2027年1月1日起調升最低工資與軍公教待遇、開辦0至18歲兒少成長津貼、擴大產假與育兒留停措施並調整綜所稅減稅額度（據行政院與中央社）。",
-      "when": "2027年1月1日起陸續實施；綜所稅扣除額調整適用於2027年5月申報。",
-      "valid_until": null,
-      "sources": [
-        {
-          "name": "行政院",
-          "title": "明年元月多項福國利民新措施上路 卓揆：讓國人獲得更多支持與照顧、共享經濟成長果實",
-          "url": "https://www.ey.gov.tw/Page/9277F759E41CCD91//01737ba8-3033-444a-bd57-9712cdef5e17"
-        },
-        {
-          "name": "中央社",
-          "title": "2027年元旦新制　最低工資破3萬、軍公教調薪與成長津貼上路",
-          "url": "https://www.cna.com.tw/news/aipl/202612240169.aspx"
-        }
-      ],
-      "updated": null,
-      "first_published": "2026-12-24T17:08:00+08:00",
-      "published": "2026-12-24T17:08:00+08:00"
-    },
-    {
-      "id": "tw-teacher-maternity-leave-72d-0101",
-      "tab": "tw",
-      "category": "工作",
-      "status": "快訊・初步資訊",
-      "title": "教師請假規則修正2027年元旦上路　產假延至72天、陪產檢及陪產假增為14天",
-      "summary": "據中央社12月24日引述教育部說明，配合立法院11月13日三讀《性別平等工作法》，教育部完成修正《教師請假規則》，自2027年1月1日起教師假別比照勞工：扣除例假日之產假（娩假）由42天增為72天、陪產檢及陪產假由7天倍增至14天，育兒留職停薪子女年齡上限由3歲提高至8歲以下，每名子女並可請60天育兒假（按日扣薪但得依法申請津貼）。另2027年起教師資格考改為每年辦理2次，公幼及非營利教保人員加薪4%，準公幼最低月薪增6,000元，一般私幼每人每月獲政府2,000元支持金。",
-      "who": "各級學校教師、有意報考教師資格考者及公私立幼兒園教保人員。",
-      "what": "教師產假延至72天、陪產檢及陪產假增為14天、育兒留停子女年齡提高至8歲以下，並同步調整教保人員薪資與支持金（據中央社引述教育部）。",
-      "when": "2027年1月1日正式施行。",
-      "valid_until": null,
-      "sources": [
-        {
-          "name": "中央社",
-          "title": "教師產假延長為72天　116年1月新制上路",
-          "url": "https://www.cna.com.tw/news/ahel/202612240108.aspx"
-        }
-      ],
-      "updated": null,
-      "first_published": "2026-12-24T17:08:00+08:00",
-      "published": "2026-12-24T17:08:00+08:00"
-    },
-    {
-      "id": "tw-foodpanda-base-pay-1228",
-      "tab": "tw",
-      "category": "工作",
-      "status": "快訊・初步資訊",
-      "title": "foodpanda宣布12月28日起調升外送員基本報酬　每單45元調至47.1元",
-      "summary": "據中央社12月24日報導，因應勞動部2027年最低工資調升，外送平台foodpanda宣布提前自2026年12月28日起調整外送員計酬標準：每筆訂單基本報酬由新台幣45元提高至47.1元，每分鐘報酬換算基準亦自每小時245元調整為256.25元依比例計算。平台並表示將維持達標與全能夥伴任務等獎勵機制，並視勞動市場變化檢視報酬結構。",
-      "who": "foodpanda外送合作夥伴。",
-      "what": "foodpanda外送員每筆訂單基本報酬由45元調高至47.1元，每分鐘報酬換算基準改按時薪256.25元比例計給（據中央社）。",
-      "when": "2026年12月28日起生效。",
-      "valid_until": null,
-      "sources": [
-        {
-          "name": "中央社",
-          "title": "foodpanda：28日起外送員基本報酬調升至47.1元",
-          "url": "https://www.cna.com.tw/news/afe/202612240190.aspx"
-        }
-      ],
-      "updated": null,
-      "first_published": "2026-12-24T17:08:00+08:00",
-      "published": "2026-12-24T17:08:00+08:00"
-    },
-    {
-      "id": "tw-mol-labor-shortage-subsidy-1224",
-      "tab": "tw",
-      "category": "工作",
-      "status": "快訊・初步資訊",
-      "title": "勞動部發布產業缺工就業獎勵要點　跨部會認定職缺全時每月補助6,000元、最高10萬8,000元",
-      "summary": "據勞動部12月24日新聞稿與中央社報導，勞動部建立「產業缺工專案媒合機制」並發布「產業缺工就業獎勵實施要點」，擴大現行特定製造業與照服業以外之適用對象。凡連續失業滿30日、非自願離職或經公立就服中心推介至跨部會認定職缺並受僱滿30日者，全時受僱每人每月補助6,000元、部分工時每月3,000元，最長18個月、最高10萬8,000元。目前交通部公路局、內政部國土署與環境部資源循環署已提媒合需求研商中，定案後將於台灣就業通公告。",
-      "who": "連續失業滿30日、非自願離職，或由公立就服單位推介投入專案認定缺工產業的求職民眾。",
-      "what": "勞動部擴大缺工就業獎勵適用業別，全時每月補助6,000元、部分工時每月3,000元，最長18個月、最高10萬8,000元（據勞動部與中央社）。",
-      "when": "2026年12月24日發布實施；各部會專案職缺確認後公告於台灣就業通。",
-      "valid_until": null,
-      "sources": [
-        {
-          "name": "勞動部",
-          "title": "勞動部提供就業獎勵 鼓勵求職者投入缺工產業",
-          "url": "https://www.mol.gov.tw/1607/1632/1633/102820/"
-        },
-        {
-          "name": "中央社",
-          "title": "鼓勵求職者投入缺工產業　勞動部建跨部會媒合機制",
-          "url": "https://www.cna.com.tw/news/ahel/202612240130.aspx"
-        }
-      ],
-      "updated": null,
-      "first_published": "2026-12-24T17:08:00+08:00",
-      "published": "2026-12-24T17:08:00+08:00"
-    },
-    {
-      "id": "tw-taoyuan-social-housing-social-workers-1222",
-      "tab": "tw",
-      "category": "生活",
-      "status": "快訊・初步資訊",
-      "title": "桃園社宅12月22日起擴大優先入住對象　市府社工納與護理師共享10%保障名額",
-      "summary": "據公視新聞12月24日報導，桃園市政府自12月22日起擴大社會住宅優先入住措施，除既有保留10%戶數予桃園境內醫院任職滿1年護理師外，再納入市府社會局及家防中心社工人員，兩類人員共享10%保障名額。桃園市住都處指出，申請社工須符合家戶月均所得不超過最低生活費3.5倍，入住採分級租金，未抽中保障戶者若符資格可續抽一般戶；2027年陸續完工招租之正光路公辦都更等5處社宅均適用。",
-      "who": "任職於桃園市政府社會局與家防中心之社工人員，以及桃園境內醫院任職滿1年之護理師。",
-      "what": "桃園市社工納入與護理師共享10%社會住宅優先保障名額，適用2027年陸續招租的5處新社宅（據公視新聞）。",
-      "when": "2026年12月22日起實施；正光路社宅等5處預計2027年陸續完工招租。",
-      "valid_until": null,
-      "sources": [
-        {
-          "name": "公視新聞",
-          "title": "桃園社宅擴大優先入住對象 社工、護理師共享10%保障名額",
-          "url": "https://news.pts.org.tw/article/841402"
-        }
-      ],
-      "updated": null,
-      "first_published": "2026-12-24T17:08:00+08:00",
-      "published": "2026-12-24T17:08:00+08:00"
-    },
-    {
-      "id": "tw-kitchen-waste-pig-ban-0101",
-      "tab": "tw",
-      "category": "生活",
-      "status": "快訊・初步資訊",
-      "title": "2027年1月1日起全面禁止廚餘養豬　行政院要求落實聯合稽查與跨縣市去化聯防",
-      "summary": "據行政院12月24日新聞稿，行政院會聽取農業部與環境部報告後確認，自2027年1月1日起全國全面禁止廚餘養豬，以防堵非洲豬瘟疫情。行政院長卓榮泰指示農業部透過應變中心輔導豬農改用飼料、申請第二階段轉型補助及輔導黑豬產業與循環飼料工廠；同時啟動中央與地方「檢警環」聯合稽查防範違規餵養與棄置，並請環境部協助有去化落差的縣市進行區域調度聯防，優先資源化利用。",
-      "who": "全台養豬業者、餐飲與清運業者及各地方環保機關。",
-      "what": "全國自2027年元旦起全面禁止廚餘養豬，政府同步推動轉型補助、檢警環聯合稽查與跨縣市廚餘去化調度（據行政院）。",
-      "when": "2027年1月1日起全面實施。",
-      "valid_until": null,
-      "sources": [
-        {
-          "name": "行政院",
-          "title": "明年起全面禁止廚餘養豬 卓揆：積極輔導轉型、落實聯合稽查與區域聯防 加速邁向廚餘全循環資源化利用",
-          "url": "https://www.ey.gov.tw/Page/9277F759E41CCD91//a725de59-773b-4abf-b24e-da7b4c2b573f"
-        }
-      ],
-      "updated": null,
-      "first_published": "2026-12-24T17:08:00+08:00",
-      "published": "2026-12-24T17:08:00+08:00"
-    },
-    {
-      "id": "tw-cdc-china-respiratory-mers-1224",
-      "tab": "tw",
-      "category": "健康醫療",
-      "status": "快訊・初步資訊",
-      "title": "疾管署澄清中國冬季呼吸道疫情以A型H1N1流感為主　新疆MERS維持3例無續發、國內疫情處低點",
-      "summary": "據衛生福利部疾管署12月24日新聞稿與中央社報導，針對網傳中國北方醫院就醫潮疑為不明病毒或MERS，疾管署引述中國疾控中心第50週（12月7日至13日）監測資料說明，當地冬季呼吸道檢出病原以流感占41.6%居首（約八成為A型H1N1），北方陽性率41.9%、南方33.7%。新疆烏魯木齊MERS確診仍為3例（1死），367名接觸者中281名已完成14天監測、尚無續發病例；WHO評估MERS全球公衛風險為中度，台灣目前流感與新冠疫情處低點持平。",
-      "who": "關注跨境呼吸道傳染病動態或計畫赴中國旅遊、出差之民眾。",
-      "what": "疾管署澄清中國就醫潮主因為冬季A型H1N1流感，新疆MERS維持3例且未見續發，國內流感及新冠處低點（據衛福部疾管署與中央社）。",
-      "when": "2026年12月24日發布說明（引述中國疾控中心第50週12月7日至13日監測資料）。",
-      "valid_until": null,
-      "sources": [
-        {
-          "name": "衛生福利部",
-          "title": "網傳「中國醫院爆滿」疾管署說明中國呼吸道疫情處高峰且以A型H1N1流感為主 新疆MERS並非不明病毒 國內則流感及新冠疫情處低點持平 疾管署持續監測",
-          "url": "https://www.mohw.gov.tw/cp-16-88888-1.html"
-        },
-        {
-          "name": "中央社",
-          "title": "中國瘋傳不明病毒醫院滿床　羅一鈞澄清流感居多",
-          "url": "https://www.cna.com.tw/news/ahel/202612240174.aspx"
-        }
-      ],
-      "updated": null,
-      "first_published": "2026-12-24T17:08:00+08:00",
-      "published": "2026-12-24T17:08:00+08:00"
-    },
-    {
-      "id": "tw-ltc-evaluation-6years-1224",
-      "tab": "tw",
-      "category": "健康醫療",
-      "status": "快訊・初步資訊",
-      "title": "衛福部公告長照機構評鑑效期自4年延至6年　2027年完成改革、2029年啟用新制",
-      "summary": "據中央社12月24日報導，衛生福利部長石崇良於立法院衛環委員會說明，衛福部當日公告自2027年起將長照機構評鑑效期由4年延長至6年，住宿型、居家型與社區型機構均適用；惟曾被要求1至3年內改善或新設機構仍須如期評鑑。衛福部規劃2027年完成評鑑制度簡化改革、2028年試評、2029年正式上路。長照司副司長吳希文補充，原定2027年由中央評鑑的57家住宿型機構中，有20家屆期適用延長2年，其餘37家仍須受評。",
-      "who": "全台住宿型、居家型與社區型長照機構業者及使用長照服務家庭。",
-      "what": "長照機構評鑑效期由4年延至6年，預計2027年完成改革、2029年啟用新制（據中央社引述衛福部）。",
-      "when": "2026年12月24日公告；2027年起適用效期延長、2028年試評、2029年啟用新制。",
-      "valid_until": null,
-      "sources": [
-        {
-          "name": "中央社",
-          "title": "石崇良：長照機構評鑑效期延至6年　118年啟用評鑑新制",
-          "url": "https://www.cna.com.tw/news/aipl/202612240158.aspx"
-        }
-      ],
-      "updated": null,
-      "first_published": "2026-12-24T17:08:00+08:00",
-      "published": "2026-12-24T17:08:00+08:00"
-    },
-    {
-      "id": "intl-us-china-trade-truce-6m-1223",
-      "tab": "intl",
-      "category": "財經",
-      "status": "快訊・初步資訊",
-      "title": "美中同意貿易休戰延長6個月　現行關稅水準凍結至2027年7月10日",
-      "summary": "據BBC與France 24報導，美國財政部長貝森特、貿易代表葛里爾及總統川普於12月23日宣布，美中雙方達成協議將貿易休戰延長6個月，現行關稅水準維持不變至2027年7月10日，暫免雙邊關稅再度升溫。美方聲明稱延長休戰可避免經濟遭受不必要干擾；中國商務部亦證實此協議，表示係落實兩國元首本月於邁阿密會晤的共識，雙方將共同維護經貿關係穩定。",
-      "who": "關注全球貿易關稅、跨國供應鏈與美中經貿動態之企業與民眾。",
-      "what": "美中雙方同意延長貿易休戰6個月，現行關稅水準凍結至2027年7月10日（據BBC與France 24）。",
-      "when": "2026年12月23日宣布；關稅凍結至2027年7月10日。",
-      "valid_until": null,
-      "sources": [
-        {
-          "name": "BBC",
-          "title": "US and China agree to extend trade truce by six months",
-          "url": "https://www.bbc.co.uk/news/articles/cwr55m6j35r9o?at_medium=RSS&at_campaign=rss"
-        },
-        {
-          "name": "France 24",
-          "title": "US and China extend trade truce by six months, freezing tariffs until July",
-          "url": "https://www.france24.com/en/americas/20261224-us-and-china-extend-trade-truce-by-six-months-freezing-tariffs-until-july"
-        }
-      ],
-      "updated": null,
-      "first_published": "2026-12-24T17:08:00+08:00",
-      "published": "2026-12-24T17:08:00+08:00"
-    },
-    {
-      "id": "intl-kenya-ebola-free-1223",
-      "tab": "intl",
-      "category": "健康醫療",
-      "status": "快訊・初步資訊",
-      "title": "肯亞連續42天無新增病例　官方宣告伊波拉疫情結束",
-      "summary": "據BBC與France 24報導，肯亞衛生部於12月23日在奈洛比正式宣布境內伊波拉疫情結束。該國自最後一名確診病患出院以來，已完整度過42天法定監測期且無任何新增感染。此波疫情始於2026年10月6日，一名自剛果民主共和國經烏干達返抵奈洛比的肯亞商人發病數日後病逝，促使當局強化邊境檢疫措施。",
-      "who": "肯亞當地居民及關注東非傳染病疫情與跨國旅行健康資訊之民眾。",
-      "what": "肯亞衛生部宣告完成42天零新增監測期，正式解除境內伊波拉疫情（據BBC與France 24）。",
-      "when": "2026年12月23日正式宣布。",
-      "valid_until": null,
-      "sources": [
-        {
-          "name": "BBC",
-          "title": "Kenya declares itself free of Ebola after 42 days with no new cases",
-          "url": "https://www.bbc.co.uk/news/articles/cqm22902kn23o?at_medium=RSS&at_campaign=rss"
-        },
-        {
-          "name": "France 24",
-          "title": "Kenya declares end of Ebola outbreak after 42 days without new case",
-          "url": "https://www.france24.com/en/africa/20261223-kenya-declares-end-of-ebola-outbreak-after-42-days-without-new-case"
-        }
-      ],
-      "updated": null,
-      "first_published": "2026-12-24T17:08:00+08:00",
-      "published": "2026-12-24T17:08:00+08:00"
-    },
-    {
-      "id": "intl-rio-tourist-tax-2027-03",
-      "tab": "intl",
-      "category": "生活",
-      "status": "快訊・初步資訊",
-      "title": "巴西里約熱內盧2027年3月起開徵旅遊稅　外國旅客每晚20雷亞爾、最多收7晚",
-      "summary": "據新加坡亞洲新聞台（CNA）12月24日報導，巴西里約熱內盧市於12月23日公布新法，決定自2027年3月起向當地住宿旅客徵收旅遊稅。外國旅客每晚須付20雷亞爾（約3.50美元），巴西居民不論國籍均減半收費，且所有旅客皆僅針對停留前7晚計費。市政府說明，該筆稅收將用於海灘清潔及觀光基礎設施維護。",
-      "who": "規劃自2027年3月起前往巴西里約熱內盧住宿之國際旅客與巴西居民。",
-      "what": "里約熱內盧新法規定2027年3月起開徵住宿旅遊稅，外國旅客每晚20雷亞爾、最多計收7晚（據CNA）。",
-      "when": "2026年12月23日公布法令；2027年3月起施行。",
-      "valid_until": null,
-      "sources": [
-        {
-          "name": "CNA Singapore",
-          "title": "Río de Janeiro to introduce tourist tax in 2027",
-          "url": "https://www.channelnewsasia.com/world/rio-de-janeiro-introduce-tourist-tax-2027-6735256"
-        }
-      ],
-      "updated": null,
-      "first_published": "2026-12-24T17:08:00+08:00",
-      "published": "2026-12-24T17:08:00+08:00"
-    },
-    {
-      "id": "intl-cathay-fuel-surcharge-cut-0101",
-      "tab": "intl",
-      "category": "生活",
-      "status": "快訊・初步資訊",
-      "title": "國泰航空2027年元旦起再調降客運燃油附加費約18%　長程每航段降至975港元",
-      "summary": "據新加坡亞洲新聞台（CNA）與海峽時報報導，香港國泰航空於12月23日宣布，因應航空燃油價格自9月每桶190美元高點回落至約120美元，自2027年1月1日起再度下調客運燃油附加費，為12月內第二度降價。往返香港與北美、歐洲、中東、非洲及西南太平洋等長程航線，每航段由1,191港元降至975港元（約124美元），短中程航線亦同降約18%；往返香港與中國大陸航線則維持不變。",
-      "who": "預計於2027年1月1日起購買國泰航空機票之旅客。",
-      "what": "國泰航空調降多數航線客運燃油附加費約18%，長程每航段降至975港元，香港往返中國大陸維持不變（據CNA與海峽時報）。",
-      "when": "2026年12月23日宣布；2027年1月1日起生效。",
-      "valid_until": null,
-      "sources": [
-        {
-          "name": "CNA Singapore",
-          "title": "Cathay Pacific cuts fuel surcharges for second time in Dec as jet fuel prices ease",
-          "url": "https://www.channelnewsasia.com/east-asia/cathay-pacific-cuts-fuel-surcharges-second-time-in-dec-jet-fuel-prices-ease-6734156"
-        },
-        {
-          "name": "Straits Times",
-          "title": "Cathay Pacific cuts fuel surcharges for second time in December as jet fuel prices ease",
-          "url": "https://www.straitstimes.com/asia/east-asia/cathay-pacific-cuts-fuel-surcharges-for-second-time-in-december-as-jet-fuel-prices-ease"
-        }
-      ],
-      "updated": null,
-      "first_published": "2026-12-24T17:08:00+08:00",
-      "published": "2026-12-24T17:08:00+08:00"
-    },
-    {
-      "id": "intl-philippines-lpg-tax-suspension-1223",
-      "tab": "intl",
-      "category": "財經",
-      "status": "快訊・初步資訊",
-      "title": "菲律賓簽署第32號行政命令　液化石油氣與煤油貨物稅續停徵最長3個月",
-      "summary": "據菲律賓媒體Rappler於12月24日報導，由於過去一個月杜拜原油平均價格達每桶87.44美元，超過法定80美元門檻，菲律賓總統小馬可仕於12月23日簽署第32號行政命令，宣布液化石油氣（LPG）與煤油貨物稅再停徵最長3個月，以減輕家戶燃料支出。此為當地2026年繼4月與9月後第三度暫停相關稅賦，但不適用於石化原料、車用動力之LPG及航空煤油。",
-      "who": "菲律賓家戶消費者與能源市場關注者。",
-      "what": "菲律賓總統簽署第32號行政命令，再度暫停液化石油氣與煤油貨物稅最長3個月（據Rappler）。",
-      "when": "2026年12月23日簽署；停徵期間最長3個月。",
-      "valid_until": null,
-      "sources": [
-        {
-          "name": "Rappler",
-          "title": "Marcos suspends LPG, kerosene excise taxes for third time in 2026",
-          "url": "https://www.rappler.com/business/lpg-kerosene-excise-tax-suspension-december-2026/"
-        }
-      ],
-      "updated": null,
-      "first_published": "2026-12-24T17:08:00+08:00",
-      "published": "2026-12-24T17:08:00+08:00"
-    },
-    {
-      "id": "intl-nepal-flood-toll-4568-1224",
-      "tab": "intl",
-      "category": "安全",
-      "status": "快訊・初步資訊",
-      "title": "尼泊爾依法宣告數百名8月水患失蹤者死亡　罹難總數升至4,568人",
-      "summary": "據新加坡亞洲新聞台（CNA）與海峽時報12月24日報導，尼泊爾災害管理當局主管表示，在完成法定程序後，當局已正式宣告今年8月中尼邊境嚴重洪災中至少541名失蹤者死亡（其中包含38名外籍人士）。經本次更新後，這起尼泊爾自2015年強震以來最慘重天然災害的累計罹難人數上升至4,568人。",
-      "who": "關注南亞重大天災災情與救災進展之國際民眾。",
-      "what": "尼泊爾依法宣告至少541名8月洪災失蹤者死亡，累計罹難總數增至4,568人（據CNA與海峽時報）。",
-      "when": "2026年12月24日公布最新統計。",
-      "valid_until": null,
-      "sources": [
-        {
-          "name": "CNA Singapore",
-          "title": "Nepal flood death toll reaches 4,568 as hundreds missing declared dead",
-          "url": "https://www.channelnewsasia.com/asia/nepal-flood-death-toll-rises-4568-hundreds-missing-declared-dead-6735486"
-        },
-        {
-          "name": "Straits Times",
-          "title": "Nepal flood death toll reaches 4,568 as hundreds missing declared dead",
-          "url": "https://www.straitstimes.com/asia/nepal-flood-death-toll-reaches-4568-as-hundreds-missing-declared-dead"
-        }
-      ],
-      "updated": null,
-      "first_published": "2026-12-24T17:08:00+08:00",
-      "published": "2026-12-24T17:08:00+08:00"
     }
   ]
 }
