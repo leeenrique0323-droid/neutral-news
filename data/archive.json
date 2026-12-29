@@ -1,6 +1,135 @@
 {
-  "updated": "2026-12-28T17:06:31+08:00",
+  "updated": "2026-12-29T17:05:07+08:00",
   "items": [
+    {
+      "id": "tw-cpc-oil-1228",
+      "tab": "tw",
+      "category": "財經",
+      "status": "完整版",
+      "title": "中油12月28日至2027年1月3日汽柴油不調整　國內油價33度凍漲",
+      "summary": "據中央社與經濟部新聞稿，台灣中油宣布2026年12月28日0時至2027年1月3日24時，汽柴油零售價不變：92無鉛每公升31.2元、95無鉛32.7元、98無鉛34.7元、超級柴油29.9元。這一期政府以擴大減徵貨物稅分擔汽油3.7元、柴油2.1元，中油再加碼1.4元與2.7元，合計每公升吸收汽油5.1元、柴油4.8元。中油表示，2月28日至12月27日已累計擴大吸收約385.8億元，國內油價共33度凍漲、6度緩漲。",
+      "who": "全台汽機車與柴油車輛用油民眾及運輸業者。",
+      "what": "中油汽柴油價格維持不變，92無鉛31.2元、95無鉛32.7元、98無鉛34.7元、超級柴油29.9元（據中央社、經濟部）。",
+      "when": "2026年12月28日0時至2027年1月3日24時。",
+      "valid_until": "2027-01-03",
+      "sources": [
+        {
+          "name": "中央社",
+          "title": "中油：12/28起汽柴油價格不調整　累計吸收385億元",
+          "url": "https://www.cna.com.tw/news/ahel/202612260116.aspx"
+        },
+        {
+          "name": "經濟部",
+          "title": "中油汽、柴油吸收5.1元及4.8元 12/28-1/3汽、柴油價格維持不調整",
+          "url": "https://www.moea.gov.tw/MNS/populace/news/News.aspx?kind=1&menu_id=40&news_id=124958"
+        }
+      ],
+      "related": [
+        {
+          "id": "tw-fuel-price-freeze-1221"
+        }
+      ],
+      "updated": null,
+      "first_published": "2026-12-27T17:12:00+08:00",
+      "published": "2026-12-27T17:12:00+08:00",
+      "archived": "2026-12-29T17:05:07+08:00",
+      "archive_reason": "過期：首次發布日已滿兩個日曆日"
+    },
+    {
+      "id": "tw-fda-dementia-drug-adr-1227",
+      "tab": "tw",
+      "category": "健康醫療",
+      "status": "快訊・初步資訊",
+      "title": "失智症新藥「欣智樂」接獲2件死亡通報　食藥署：與用藥關聯尚待釐清",
+      "summary": "據中央社與公視報導，衛福部食藥署藥品組簡任技正劉佳萍說明，用於早期阿茲海默症的新藥「欣智樂」與「樂意保」，截至2026年12月上旬分別有49件、16件疑似不良反應通報；欣智樂另有2件死亡通報，其中1件因用藥時序與併用藥品資料不足，尚無法判定是否與用藥有關，另1件仍在評估因果關係。食藥署指出，此類藥可能出現腦水腫、腦部微出血等類澱粉蛋白相關影像異常（ARIA），仿單已列警語並要求藥商執行風險管理計畫，病人治療前與治療期間應依醫囑做腦部MRI。通報採懷疑即通報，不代表已有因果關係。",
+      "who": "使用或考慮使用「欣智樂」「樂意保」的早期阿茲海默症病人、家屬與處方醫師。",
+      "what": "食藥署說明兩款失智症新藥共65件疑似不良反應通報，含欣智樂2件死亡通報，關聯性尚待釐清（據中央社、公視）。",
+      "when": "通報統計截至2026年12月上旬；食藥署於2026年12月27日說明。",
+      "valid_until": null,
+      "sources": [
+        {
+          "name": "中央社",
+          "title": "失智新藥2件死亡通報　食藥署：尚無法判定用藥關聯性",
+          "url": "https://www.cna.com.tw/news/ahel/202612270049.aspx"
+        },
+        {
+          "name": "公視新聞",
+          "title": "失智症新藥2件死亡通報 食藥署：需釐清是否與用藥有關",
+          "url": "https://news.pts.org.tw/article/841823"
+        }
+      ],
+      "updated": null,
+      "first_published": "2026-12-27T17:12:00+08:00",
+      "published": "2026-12-27T17:12:00+08:00",
+      "archived": "2026-12-29T17:05:07+08:00",
+      "archive_reason": "過期：首次發布日已滿兩個日曆日"
+    },
+    {
+      "id": "intl-drc-ebola-7000-1226",
+      "tab": "intl",
+      "category": "健康醫療",
+      "status": "快訊・初步資訊",
+      "title": "剛果民主共和國伊波拉疫情死亡逾7000人　確診近1萬4000例",
+      "summary": "剛果民主共和國這波伊波拉疫情死亡人數突破7000人。Anadolu引述非洲疾病管制暨預防中心（Africa CDC）資料，8個省累計確診近1萬4000例、7021人死亡，病死率約50.3%，仍有持續傳播，且逾6成死亡發生在治療中心以外。France 24引述該國政府資料指出，12月15日時為1萬3278例、6635人死亡。疫情於5月15日宣布，病毒為班迪布焦型，目前沒有核准的疫苗或療法；世界衛生組織12月24日表示，已有4個省至少42天沒有新病例。",
+      "who": "剛果民主共和國疫區民眾與防疫、醫療人員。",
+      "what": "累計近1萬4000例確診、7021人死亡，病死率約50.3%（Africa CDC資料，Anadolu報導）。",
+      "when": "數字於2026年12月26日公布；疫情自2026年5月15日宣布。",
+      "valid_until": null,
+      "sources": [
+        {
+          "name": "Anadolu Agency",
+          "title": "Ebola death toll in DR Congo exceeds 7,000",
+          "url": "https://www.aa.com.tr/en/africa/ebola-death-toll-in-dr-congo-exceeds-7-000/4172038"
+        },
+        {
+          "name": "France 24",
+          "title": "Ebola death toll tops 7,000 in record outbreak, government data shows",
+          "url": "https://www.france24.com/en/africa/20261226-ebola-death-toll-tops-7-000-in-record-outbreak-government-data-shows"
+        }
+      ],
+      "related": [
+        {
+          "id": "intl-drc-ebola-13000-1211"
+        },
+        {
+          "id": "intl-kenya-ebola-free-1223"
+        }
+      ],
+      "updated": null,
+      "first_published": "2026-12-27T17:12:00+08:00",
+      "published": "2026-12-27T17:12:00+08:00",
+      "archived": "2026-12-29T17:05:07+08:00",
+      "archive_reason": "過期：首次發布日已滿兩個日曆日"
+    },
+    {
+      "id": "intl-paraguay-floods-1226",
+      "tab": "intl",
+      "category": "安全",
+      "status": "快訊・初步資訊",
+      "title": "巴拉圭聖嬰相關洪災逾25人罹難　7500人城鎮阿爾韋迪預防性撤離",
+      "summary": "巴拉圭政府12月26日宣布，首都亞松森以南約150公里、約7500人的阿爾韋迪（Alberdi）全鎮預防性撤離，目前為自願性質；據AFP（CNA新加坡刊載），巴拉圭河水位持續上漲，該鎮幾乎被水包圍，唯一對外道路恐被切斷，撤離依政府宣布的「氣候災難」狀態執行。MercoPress引述EFE報導，與聖嬰現象有關的降雨已在巴拉圭造成逾25人死亡；巴西總統魯拉應巴拉圭政府請求，派出38名消防員組成的救援隊支援。",
+      "who": "巴拉圭河沿岸受洪水影響的居民，特別是阿爾韋迪鎮約7500名居民。",
+      "what": "阿爾韋迪全鎮預防性撤離（目前自願）；洪災已逾25人死亡（EFE，MercoPress報導）。",
+      "when": "撤離於2026年12月26日宣布。",
+      "valid_until": null,
+      "sources": [
+        {
+          "name": "CNA（新加坡）",
+          "title": "Paraguay evacuates town of 7,500 amid floods linked to El Nino",
+          "url": "https://www.channelnewsasia.com/world/paraguay-evacuate-town-flood-el-nino-6737751"
+        },
+        {
+          "name": "MercoPress",
+          "title": "Brazil sends humanitarian mission to Paraguay as floods kill more than 25",
+          "url": "https://en.mercopress.com/2026/12/26/brazil-sends-humanitarian-mission-to-paraguay-as-floods-kill-more-than-25"
+        }
+      ],
+      "updated": null,
+      "first_published": "2026-12-27T17:12:00+08:00",
+      "published": "2026-12-27T17:12:00+08:00",
+      "archived": "2026-12-29T17:05:07+08:00",
+      "archive_reason": "過期：首次發布日已滿兩個日曆日"
+    },
     {
       "id": "tw-fda-glp1-safety-review-1226",
       "tab": "tw",
