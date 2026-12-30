@@ -1,6 +1,177 @@
 {
-  "updated": "2026-12-29T17:05:07+08:00",
+  "updated": "2026-12-30T17:08:15+08:00",
   "items": [
+    {
+      "id": "tw-rent-subsidy-2ping-0101",
+      "tab": "tw",
+      "category": "財經",
+      "status": "完整版",
+      "title": "2027年租金補貼1月1日上午9時開放申請　新增租屋面積至少2坪、須為合法房屋",
+      "summary": "內政部國土管理署12月28日公告，2027年度（民國116年）租金補貼受理期間為1月1日上午9時至12月31日下午5時。新規定有兩項：每戶租屋面積須達2坪以上，已在領補貼者在原租約期間暫不適用，但續約、換約或搬家後就要符合；新舊申請戶都必須租合法房屋，建物要有保存登記或合法證明文件並具房屋稅籍。舊戶由系統帶入免重新申請，但租約今年底到期且原地續租者，要自行上傳2027年有效租約（據國土署、公視）。",
+      "who": "申請或已領取中央擴大租金補貼的租屋民眾。",
+      "what": "2027年度租金補貼開放受理，新增租屋面積至少2坪與須承租合法房屋兩項規定（據內政部國土管理署）。",
+      "when": "2027年1月1日上午9時至12月31日下午5時受理。",
+      "sources": [
+        {
+          "name": "公視新聞",
+          "title": "2027租金補貼元旦起開放申請 須承租合法房屋、最小面積2坪",
+          "url": "https://news.pts.org.tw/article/841931"
+        },
+        {
+          "name": "內政部",
+          "title": "116年度租金補貼元旦開放受理 減輕民眾租屋負擔 舊戶符合條件免重新申請 可同步上網查詢受理進度",
+          "url": "https://www.moi.gov.tw/News_Content.aspx?n=4&s=344125"
+        }
+      ],
+      "related": [
+        {
+          "id": "tw-rent-subsidy-116-0101"
+        }
+      ],
+      "updated": null,
+      "first_published": "2026-12-28T17:06:00+08:00",
+      "published": "2026-12-28T17:06:00+08:00",
+      "archived": "2026-12-30T17:08:15+08:00",
+      "archive_reason": "過期：首次發布日已滿兩個日曆日"
+    },
+    {
+      "id": "tw-nhi-drug-coverage-0101",
+      "tab": "tw",
+      "category": "健康醫療",
+      "status": "完整版",
+      "title": "健保2027年1月1日起擴大給付淋巴瘤、白血病、糖尿病與多囊腎用藥",
+      "summary": "衛福部12月28日發布，中央健康保險署自2027年1月1日起擴大多項藥品給付。癌症方面，含polatuzumab vedotin的Pola-R CHP組合用於未曾治療的成人瀰漫性大型B細胞淋巴瘤，健保署估每年約289人受惠；ponatinib擴及特定慢性骨髓性白血病與費城染色體陽性急性淋巴性白血病成人病人。第二型糖尿病用藥semaglutide的糖化血色素門檻由8.5%以上放寬為8.0%以上，估約2,600人；tolvaptan擴及18至55歲符合條件的多囊性腎臟病病人，估約358人。",
+      "who": "符合給付條件的血液癌症、第二型糖尿病與自體顯性多囊性腎臟病病人。",
+      "what": "健保署擴大4類藥品給付範圍或放寬給付條件（據衛福部）。",
+      "when": "2027年1月1日起。",
+      "sources": [
+        {
+          "name": "衛生福利部",
+          "title": "健保再擴大多項藥品給付 強化癌症及慢性病治療照護",
+          "url": "https://www.mohw.gov.tw/cp-16-88896-1.html"
+        }
+      ],
+      "updated": null,
+      "first_published": "2026-12-28T17:06:00+08:00",
+      "published": "2026-12-28T17:06:00+08:00",
+      "archived": "2026-12-30T17:08:15+08:00",
+      "archive_reason": "過期：首次發布日已滿兩個日曆日"
+    },
+    {
+      "id": "tw-youth-counseling-age12-0101",
+      "tab": "tw",
+      "category": "健康醫療",
+      "status": "快訊・初步資訊",
+      "title": "衛福部元旦新制　免費心理諮商下修至12歲、妊娠糖尿病產後追蹤納入給付",
+      "summary": "據中央社報導，衛福部12月28日說明2027年元旦新制。心理健康司表示，每人每年3次免費心理諮商的適用年齡，由15至45歲向下延伸到12歲起，預計投入4.3億元。健保署修訂孕產婦全程照護方案，新增妊娠糖尿病產後第1到第3年追蹤與轉診照護費，各支付400點，估1.4萬人受惠。社家署說明，兒少成長津貼專戶部分將多元配置投資，至少保障2年期定存利率；疾管署表示輪狀病毒疫苗公費接種細節12月30日說明。",
+      "who": "12至14歲兒少與家長、妊娠糖尿病產婦、領取兒少成長津貼的家庭。",
+      "what": "免費心理諮商年齡下修至12歲、新增妊娠糖尿病產後追蹤給付等元旦新制（據中央社引述衛福部各單位）。",
+      "when": "2027年1月起。",
+      "sources": [
+        {
+          "name": "中央社",
+          "title": "衛福元旦新制　兒少成長津貼撥專戶、3次免費心理諮商下修至12歲",
+          "url": "https://www.cna.com.tw/news/ahel/202612280088.aspx"
+        }
+      ],
+      "related": [
+        {
+          "id": "tw-2027-jan-new-policies-0101"
+        },
+        {
+          "id": "tw-rotavirus-vaccine-supply-1203"
+        }
+      ],
+      "updated": null,
+      "first_published": "2026-12-28T17:06:00+08:00",
+      "published": "2026-12-28T17:06:00+08:00",
+      "archived": "2026-12-30T17:08:15+08:00",
+      "archive_reason": "過期：首次發布日已滿兩個日曆日"
+    },
+    {
+      "id": "tw-taoyuan-airport-priority-lane-1231",
+      "tab": "tw",
+      "category": "生活",
+      "status": "快訊・初步資訊",
+      "title": "桃園機場出境優先通道12月31日起試辦　新增頭等艙、商務艙與航空公司貴賓",
+      "summary": "據中央社報導，桃園國際機場公司12月28日發布新聞稿，2026年12月31日至2027年1月31日在第一、第二航廈出境區試辦擴大優先通道，新增頭等艙、商務艙與航空公司認定貴賓3類旅客，限每天上午6時至10時部分指定航班。頭等艙與商務艙旅客刷登機證由系統判定，不必事先申請；航空公司貴賓待系統開通後適用。行動不便者、孕婦、2歲以下嬰幼兒等原有對象不變，機場公司估新增類別每天約600人次。",
+      "who": "桃園機場出境旅客。",
+      "what": "出境優先通道試辦新增3類旅客，原有適用對象維持不變（據中央社引述桃園國際機場公司）。",
+      "when": "2026年12月31日至2027年1月31日，每天上午6時至10時。",
+      "sources": [
+        {
+          "name": "中央社",
+          "title": "桃園機場優先通道增3類別　12/31起試辦每日估服務600人次",
+          "url": "https://www.cna.com.tw/news/ahel/202612280046.aspx"
+        }
+      ],
+      "updated": null,
+      "first_published": "2026-12-28T17:06:00+08:00",
+      "published": "2026-12-28T17:06:00+08:00",
+      "archived": "2026-12-30T17:08:15+08:00",
+      "archive_reason": "過期：首次發布日已滿兩個日曆日"
+    },
+    {
+      "id": "intl-us-strike-cuba-1228",
+      "tab": "intl",
+      "category": "安全",
+      "status": "快訊・初步資訊",
+      "title": "美軍空襲古巴哈瓦那軍事設施　古巴切斷與美國剩餘外交關係、要求安理會開會",
+      "summary": "美國總統川普12月28日宣布美軍空襲古巴首都哈瓦那的軍事設施與海軍船廠，稱目標是古巴的無人機與飛彈計畫，但未提出證據（據France 24）。古巴當局說攻擊損壞一處軍事設施、引發短暫火災，1人受傷；古巴隨後切斷與美國剩餘的外交關係，要求美國外交官離開哈瓦那（據France 24、CNA）。古巴駐聯合國大使要求安理會與聯合國大會召開緊急會議；聯合國秘書長古特瑞斯譴責攻擊違反國際法與聯合國憲章，川普則表示不知道有違反國際法的指控（據CNA引述路透）。",
+      "who": "古巴與加勒比海地區民眾。",
+      "what": "美軍空襲哈瓦那軍事設施，古巴切斷剩餘對美外交關係並要求聯合國開緊急會議（據France 24、CNA）。",
+      "when": "2026年12月28日（古巴時間凌晨）。",
+      "sources": [
+        {
+          "name": "CNA",
+          "title": "Trump says US military struck Cuba",
+          "url": "https://www.channelnewsasia.com/world/trump-us-military-strike-cuba-6739266"
+        },
+        {
+          "name": "Al Jazeera English",
+          "title": "Trump says US launched strike against Cuba",
+          "url": "https://www.aljazeera.com/news/2026/12/28/trump-says-us-launched-strike-against-cuba"
+        },
+        {
+          "name": "France 24",
+          "title": "US strikes Cuba in a major escalation leading to a diplomatic rupture",
+          "url": "https://www.france24.com/en/video/20261228-us-strikes-cuba-in-a-major-escalation-leading-to-a-diplomatic-rupture"
+        },
+        {
+          "name": "CNA",
+          "title": "Cuba calls for emergency meeting of UN Security Council after US strikes",
+          "url": "https://www.channelnewsasia.com/world/cuba-calls-emergency-meeting-un-security-council-after-us-strikes-6740096"
+        }
+      ],
+      "updated": "2026-12-29T17:05:00+08:00",
+      "first_published": "2026-12-28T17:06:00+08:00",
+      "published": "2026-12-28T17:06:00+08:00",
+      "archived": "2026-12-30T17:08:15+08:00",
+      "archive_reason": "過期：首次發布日已滿兩個日曆日"
+    },
+    {
+      "id": "intl-bolivia-heatwave-1228",
+      "tab": "intl",
+      "category": "安全",
+      "status": "快訊・初步資訊",
+      "title": "玻利維亞南部熱浪13人死亡　拉巴斯豪雨洪災9人罹難",
+      "summary": "據BBC報導，玻利維亞總統帕斯表示，與今年聖嬰現象有關的熱浪在南部塔里哈省造成13人死亡，當地過去一週氣溫達攝氏40度；官方通訊社ABI指出，其中8人在貝爾梅霍、5人在比亞蒙特斯，包括街友與有慢性病的長者。首都拉巴斯則因豪雨河水暴漲，帕斯說洪災造成9人死亡。拉巴斯省長雷維利亞表示約2,000戶受影響，當局已宣布災難狀態。",
+      "who": "玻利維亞塔里哈省與拉巴斯地區居民。",
+      "what": "熱浪與洪災分別造成13人與9人死亡（據BBC引述玻利維亞總統）。",
+      "when": "2026年12月下旬。",
+      "sources": [
+        {
+          "name": "BBC World",
+          "title": "El Niño-linked heatwave in Bolivia kills 13, president says",
+          "url": "https://www.bbc.co.uk/news/articles/c3y0085rxvlko"
+        }
+      ],
+      "updated": null,
+      "first_published": "2026-12-28T17:06:00+08:00",
+      "published": "2026-12-28T17:06:00+08:00",
+      "archived": "2026-12-30T17:08:15+08:00",
+      "archive_reason": "過期：首次發布日已滿兩個日曆日"
+    },
     {
       "id": "tw-cpc-oil-1228",
       "tab": "tw",
