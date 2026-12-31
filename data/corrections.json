@@ -424,6 +424,15 @@
       "url": "https://www.mohw.gov.tw/cp-16-88954-1.html",
       "what_was_wrong": "摘要寫「依兒少身分證尾數分流」，但衛福部新聞稿只寫依「身分證尾數」，未說明是兒少還是父母的尾數；「兒少」是本站自行加上的。",
       "correction": "刪除「兒少」二字，改為照衛福部原文寫「依身分證尾數分流」。"
+    },
+    {
+      "date": "2026-12-31",
+      "type": "事實更正",
+      "item_title": "軍公教撫育12歲以下子女　2027年1月1日起可申請每天少上班1小時不扣薪",
+      "item_id": "tw-civil-servant-childcare-hour-0101",
+      "url": "https://news.pts.org.tw/article/842487",
+      "what_was_wrong": "摘要把陳雅玲的職稱寫成「人事總處處長」。",
+      "correction": "依公視原文，陳雅玲是人事行政總處培訓考用處處長，已改正。"
     }
   ]
 }
