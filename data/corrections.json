@@ -433,6 +433,15 @@
       "url": "https://news.pts.org.tw/article/842487",
       "what_was_wrong": "摘要把陳雅玲的職稱寫成「人事總處處長」。",
       "correction": "依公視原文，陳雅玲是人事行政總處培訓考用處處長，已改正。"
+    },
+    {
+      "date": "2027-01-01",
+      "type": "用語調整",
+      "item_title": "普發現金1萬元：財長預估約458萬名年金與補助領取者1月26日直接入帳",
+      "item_id": "tw-cash-10000-deposit-0126",
+      "url": "https://news.ltn.com.tw/news/politics/breakingnews/5689299",
+      "what_was_wrong": "標題與摘要把約458萬人寫得像已確定的直接入帳人數。",
+      "correction": "依自由時報原文，這是財長「根據過往經驗」的估計，已改為「預估」並註明本次正式名單尚未公布。"
     }
   ]
 }
